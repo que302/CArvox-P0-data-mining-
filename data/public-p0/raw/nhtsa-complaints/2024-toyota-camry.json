@@ -1,0 +1,1049 @@
+{
+  "payload": {
+    "count": 45,
+    "message": "Results returned successfully",
+    "results": [
+      {
+        "components": "SERVICE BRAKES",
+        "crash": false,
+        "dateComplaintFiled": "06/26/2026",
+        "dateOfIncident": "05/05/2026",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11746841,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "A thumping noise on the driver's side can be heard at times when I encountered low spots. In addition, the rear brakes has grinding noise.  Hendricks Toyota of [XXX] were made of the issues there times. On XXX during the schedule maintenance I asked that the hubs be removed again to check the noise. A ride along test drive was conducted by a technician. Due to rainy conditions it was noted that I would have to reschedule the test.  The offical service records indicate the exact facts. I received a later email from the dealership stating they would not honor the return trip. A complaint was filed with the NC Attorney's General Office Consumer Protection. The dealership used deceptive practice and stated they had service the vehicle and never mentioned about the denied return for the inspection. They have been asked several times to remove the hubs but refused. As a 100% disabled veteran I relie on the vehicle for medical transportation and daily necessities to and from places. INFORMATION REDACTED PURSUANT TO THE FREEDOM OF INFORMATION ACT (FOIA), 5 U.S.C. 552(B)(6)",
+        "vin": "4t1t11ak1ru"
+      },
+      {
+        "components": "FUEL/PROPULSION SYSTEM",
+        "crash": false,
+        "dateComplaintFiled": "05/22/2026",
+        "dateOfIncident": "05/22/2026",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11739599,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The vehicle has an intermittent loss of power/hesitation during acceleration. The issue has occurred multiple times since the vehicle was purchased new and is still occurring at approximately 42,000 miles while under warranty. When accelerating from a stop or low speed, the vehicle sometimes has little to no power, feels like it stalls or fails to respond, and then suddenly kicks in and takes off. This creates a safety concern because the vehicle may not accelerate when entering traffic, crossing an intersection, turning, or merging, and then may surge unexpectedly.  The issue occurred again on May 22, 2026, at approximately 3:00 PM while leaving a grocery store parking lot. The dash camera footage exists, but the hesitation is difficult to see clearly on video. There were no known warning lights or messages displayed at the time. The vehicle is available for inspection upon request.  The issue has been reported to the dealership multiple times during service visits. The dealership has stated that the condition is part of the hybrid system/normal operation, but the concern has not been repaired or resolved. I believe this may involve the hybrid propulsion system, powertrain, throttle response, transmission/eCVT, inverter, or related software control system. The cause is currently unknown.",
+        "vin": "4t1k31ak6ru"
+      },
+      {
+        "components": "STEERING",
+        "crash": false,
+        "dateComplaintFiled": "05/13/2026",
+        "dateOfIncident": "05/13/2026",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11737695,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "2024 Toyota Camry in 50000+ miles.  While driving, a warning sign on dash stating Steering Power Low.  Steering was loosing power became hard to turn.  After few seconds, warning sign disappeared car went back normal.  It happened times in last few days.",
+        "vin": "4T1C11AK6RU"
+      },
+      {
+        "components": "SEATS",
+        "crash": false,
+        "dateComplaintFiled": "05/01/2026",
+        "dateOfIncident": "04/15/2026",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11735184,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The driver seat cushion shield failed, the internal plastic brackets and clips broke from normal everyday use. The power seat switches are mounted to the driver seat cushion shield. Since there was no support for the cushion shield, the knobs on the switches that control the power seat would \"pop off\" and fall under the seat making it impossible for some drivers (especially older and/or overweight drivers) to be able to move the seat back in order to escape the vehicle in an emergency thus trapping the driver.  This actually happened to me although it didn't happen during an emergency. The power seat knobs had \"popped off\" while I was driving and when I stopped and tried to get out, I couldn't move the seat back because there were no knobs and I was trapped for a while. I eventually wiggled myself free but if it was an emergency situation like a collision, I would have been trapped. The knobs popped off several times and I would just snap them back on but it was the flexing of the broken seat cushion shield that would push on the knobs from the inside and make them \"pop off\".  I took my car to the dealer for warranty repair, they refused to warranty the repair because \"EXTERNAL FORCE\" caused the failure. When I asked what \"EXTERNAL FORCE\" causes the failure, the service advisor stated that JUST BY SITTING IN THE DRIVER'S SEAT CAUSES THE DRIVER SEAT CUSHION FAILURE. There is definitely a structural deficiency in their design if the failure is due to everyday normal use.  Toyota has had TSB's on Tacoma and Tundra vehicles for their driver seat cushion shields cracking and they've upgraded parts to handle this problem. The problem on the Camry is potentially much more dangerous because the driver can become trapped because the power seat control knobs can pop off while driving.",
+        "vin": "4T1H31AK7RU"
+      },
+      {
+        "components": "STRUCTURE",
+        "crash": false,
+        "dateComplaintFiled": "03/31/2026",
+        "dateOfIncident": "09/26/2025",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11728223,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The contact owns a 2024 Toyota Camry. The contact stated that the carpeting on the driver's side foot well was coming unglued on the left side, close to the brake pedal. The vehicle was taken to a local dealer to have the carpet reglued. The vehicle was repaired; however, the carpet started to detach again from the vehicle's foot well, and the contact took the vehicle back to the same dealer and was advised that it was a known issue, and there was a Technical Service Bulletin: SB-0101-24 for the repair. The vehicle was repaired but the failure reoccurred. The manufacturer was informed of the failure. The failure mileage was approximately 20,000.",
+        "vin": "4T1S31AKXRU"
+      },
+      {
+        "components": "STRUCTURE,ENGINE,FUEL/PROPULSION SYSTEM",
+        "crash": false,
+        "dateComplaintFiled": "03/31/2026",
+        "dateOfIncident": "08/30/2025",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11728382,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "I purchased a certified preowned vehicle from Fowler Toyota in [XXX] , and after complaining multiple times about my engine being too loud, a musty smell in my trunk, the attempting to clean my trunk and me pointing out rust spots in the trunk and the smell returning multiple times, and a sulfur smell that continued to get worse month after month, they finally listened to me the 3rd week of November and discovered that this car that had a previous cosmetic accident to the rear of the car before being certified, indeed had a failing catalytic converter, a misaligned trunk as well as a busted strut among other issues. There was exhaust getting into my car, causing myself, headaches, my [XXX]  and [XXX]  to take a nap as soon as I would pick them up from school every day for the last month that I had it before they took it in November that all of this resolved after I was given a rental. I also periodically on a weekly basis, took my pregnant daughter to her doctors appointment so she was exposed as well. My husband occasionally rode with me also among other people. After 3 1/2 months of my car being \u201cfixed\u201d, it was returned to me and I was told it was in perfect condition and Toyota corporate had inspected it. Approximately 10 days after picking it up, I took a long drive out on a highway with traffic lights on my way back. I started to fall asleep. I feel like I had bricks on my eyelids and it was only 3:30 in the afternoon. I almost crashed into a wall on the side. I rolled my window down and instantly felt better. I purchased a carbon monoxide monitor and after three days it registered and went off at a level of 49. I tried to take it in after calling the dealer that day, but they did not have a car for me. They only had a 4Runner that I\u2019m not comfortable driving so I had to wait another 36 hours on a car. The next day, the carbon monoxide detector went off and registered at 315 only in a parking lot. No lights on my car are showing anything is wrong. INFORMATION REDACTED PURSUANT TO THE FREEDOM OF INFORMATION ACT (FOIA), 5 U.S.C. 552(B)(6)",
+        "vin": "4T1K61AK8RU"
+      },
+      {
+        "components": "STRUCTURE",
+        "crash": false,
+        "dateComplaintFiled": "03/14/2026",
+        "dateOfIncident": "03/06/2026",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11724253,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "We have purchased a used 2025 Toyota Camry from Elgin Toyota in Illinois on 2/28/2026. On Friday, March 6, 2026, at approximately 11:50 AM, my husband, [XXX] , left his place of employment (Amazon in [XXX] ). While traveling southbound on the interstate at highway speed, the rear bumper cover suddenly detached from the vehicle and flew off. He safely pulled off the interstate at approximately 12:26 PM and called me in a panic to explain what had happened. I immediately asked if he had struck any road debris or run over anything while driving. He confirmed that he had not. This occurred after the Highway XX exit in [XXX]  and before any [XXX]  exits on the interstate. When [XXX]  was still driving, he saw in his rear view mirror a semi-truck had run over the bumper cover, making it unsafe for him to retrieve any remaining pieces from the roadway. I instructed him to return home immediately and park the vehicle safely under our carport. Following this incident, I contacted two separate body shops to obtain repair estimates. Both shops expressed significant concern and stated they had never seen a bumper cover simply detach from a vehicle under normal driving conditions\u2014especially on a recently purchased vehicle that should have been inspected prior to sale. One body shop owner specifically advised that we contact the dealership immediately, as this type of issue should not occur if the vehicle had been properly inspected.  Frankly, I am extremely concerned and alarmed by this situation. We had been in possession of the vehicle for less than one week. If this had occurred during heavy traffic or rush hour, the detached bumper could have caused a serious accident or injury to other drivers on the interstate. For documentation purposes, I do have Ring camera footage showing the 2024 Toyota Camry leaving our home on the morning of March 6, 2026, at 6:19 AM with the bumper cover intact. Additional footage may also be available from XXXin [XXX]  showing [XXX]  INFORMATION REDACTED PURSUANT TO THE FREEDOM OF INFORMATION ACT (FOIA), 5 U.S.C. 552(B)(6)",
+        "vin": "4T1KZ1AK9RU"
+      },
+      {
+        "components": "STRUCTURE,UNKNOWN OR OTHER",
+        "crash": false,
+        "dateComplaintFiled": "03/13/2026",
+        "dateOfIncident": "03/13/2026",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11724222,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The moonroof spontaneously shattered when I was driving on the freeway which sounded like a gunshot. There were no external factors such as debris from other vehicles and the temperature outside was relevantly constant at about 78F. No other cars were close to me or in front of me. For almost the entire 2 years I had my car, nothing has ever damaged the moonroof glass. I do want to note an observation that may or may not be linked to the potential safety defect: I do recall hearing strange pebble-like noises occasionally on the freeway & off the freeway at speeds of 35-65 mph. It sounds like crumbs falling down the sides/top of the car in a horizontal pattern. I observed this as early as 1 month into ownership. Upon closer inspection after stopping to inspect my vehicle, the glass shows to have shattered/blew up & outward in cube shaped pieces and the pattern of the glass appears spiderweb-like, not originating from an impact point. The fracture pattern of the remaining glass appears to match a smooth edge breakage pattern which indicates stress failure due to a spontaneous glass breakage. The dealer has denied coverage due to the technician 'finding no evidence of structural damage.' Yet, my moonroof shattered upwards and there is not evidence of an impact crater. My car is still under warranty and under 2 years old and currently is only at about 20,500 miles. The dealership quoted me  2500185 diagnostic. I will be elevating to Toyota corporate to request a closer inspection.  Based on research, I discovered numerous reports of similar spontaneous sunroof failures in Toyota vehicles. The failure presents a high risk for public safety because the glass could fall into the eyes and face of the driver at highway speed. Additionally, drivers could be startled & swerve on the road at high & low speeds, on the freeway/streets. There were no warning signs/alerts. One moment I was driving to work on the quiet road & the next I heard what sounded like a gunshot.",
+        "vin": "4T1S11AK2RU"
+      },
+      {
+        "components": "SEAT BELTS",
+        "crash": false,
+        "dateComplaintFiled": "02/25/2026",
+        "dateOfIncident": "02/20/2026",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11720563,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The front passenger seat-belt lock failure to lock in place; resulting in faulting loud warning sounds; passenger at risk, unsafe. and not able to use passenger front seat during driving. There was no prior problem with the seat belt mechanism failure.  The vehicle is not under any warranty, or independent service center inspected the problem. The vehicle was recently purchased from Enterprise Car Sales.",
+        "vin": "4T1G11AK0RU"
+      },
+      {
+        "components": "POWER TRAIN",
+        "crash": false,
+        "dateComplaintFiled": "02/17/2026",
+        "dateOfIncident": "10/01/2025",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11718572,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "I have a 2024 Toyota Camry with a ua80 transmission and started having problems around 92000 miles and I'm starting to have a lot more at 109,000 miles which is a little ridiculous for a transmission that is way too early very concerned for my safety on a pretty new vehicle with not that many miles",
+        "vin": "4T1G11AK3RU"
+      },
+      {
+        "components": "STEERING,AIR BAGS,FORWARD COLLISION AVOIDANCE",
+        "crash": true,
+        "dateComplaintFiled": "02/04/2026",
+        "dateOfIncident": "01/24/2026",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 1,
+        "odiNumber": 11715530,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The car steered on its own without warning of Lane Departure",
+        "vin": "4T1G11AK4RU"
+      },
+      {
+        "components": "UNKNOWN OR OTHER",
+        "crash": false,
+        "dateComplaintFiled": "01/21/2026",
+        "dateOfIncident": "01/21/2026",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11712512,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "Glass sunroof exploded while driving.",
+        "vin": "4T1K61AK9RU"
+      },
+      {
+        "components": "AIR BAGS",
+        "crash": true,
+        "dateComplaintFiled": "01/08/2026",
+        "dateOfIncident": "12/14/2025",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11709742,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The entirety of the front of my car was destroyed and was deemed a total loss by insurance and repair shop. Yet, the air bags never went off. Everyone, including the police officers at the scene were surprised that it did not go off. The other vehicle in the incident had their airbags deployed. Due to my airbags not deploying, my head was shot forward and backwards. I went to the ER that night because my head had been in serious discomfort and pain. Additionally, to this day (1/8/26), my upper back and neck has been in pain and sore. There were no warnings and problems prior to the failure of the airbags being deployed.",
+        "vin": "4T1G11AK1RU"
+      },
+      {
+        "components": "SERVICE BRAKES, HYDRAULIC,VEHICLE SPEED CONTROL,LANE DEPARTURE",
+        "crash": false,
+        "dateComplaintFiled": "12/22/2025",
+        "dateOfIncident": "01/22/2024",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11706473,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The contact owns a 2024 Toyota Camry. The contact stated that while driving at various speeds, the braking system erroneously activated, causing the vehicle to decelerate unintendedly. The vehicle was taken to the local dealer, who was unable to determine the cause of the failure. The manufacturer was contacted, and a field representative was sent to the dealer to examine the vehicle. During the diagnostic test, the vehicle control history report stated that the accelerator pedal and brake pedal had been depressed simultaneously and was caused by driver error. The contact stated that driver error was not the cause of the failure. Additionally, while operating the vehicle, the Lane Departure feature malfunctioned, causing the vehicle to erroneously steer into the opposite lane of oncoming traffic. The cause of the failure was not yet determined. The vehicle was not repaired. The failure mileage was 5,555.",
+        "vin": "4T1C11AK5RU"
+      },
+      {
+        "components": "UNKNOWN OR OTHER,FORWARD COLLISION AVOIDANCE",
+        "crash": true,
+        "dateComplaintFiled": "12/13/2025",
+        "dateOfIncident": "11/03/2025",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11704882,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "I'm writing this for my father because he might not have the technical capacity to do this. He is [XXX]  old. He bought a car last year brand new from Toyota. It is a Hybrid Camry that has some options that allow the car to follow traffic, lane keep etc. On [XXX] he had a Hybrid System Malfunction that caused the car to accelerate while at a traffic light ready to turn left. The acceleration caused his car to collide with the car in front of him. He tried to press the brakes but was not able to do it fast enough. The car in front had no damage. His car has a lot of damage. The other driver drove off. His car was damaged so much that it was not drivable. There was radiator fluid on the road. This was on [XXX]. He took the car in immediately after back to the Toyota dealership. The car is still there. It has been almost 40 days now with no resolution. No car, no rental. The dealership is saying Toyota (the headquarters has to deal with it), and Toyota did a 3rd party inspection on Nov 11, 2025. And now they are saying they will do another Toyota inspection between 30 and 45 business days from the initial inspection. So that takes us into mid January 2026 with my dad stranded with no car or having to uber or pay out of pocket to rent a car. On top of that, the dealership now has told my dad he has to get the car off their lot or start accumulating fees. They performed an EDR report. Attachin below. I am also attaching several pictures of the error messages I got including proximity notification system malfunction. And other documents.  INFORMATION REDACTED PURSUANT TO THE FREEDOM OF INFORMATION ACT (FOIA), 5 U.S.C. 552(B)(6)",
+        "vin": "4T1C31AK7RU"
+      },
+      {
+        "components": "EXTERIOR LIGHTING",
+        "crash": false,
+        "dateComplaintFiled": "12/01/2025",
+        "dateOfIncident": "01/20/2024",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11702234,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The headlights do not project far enough down the road making it difficult to see at night. It almost appears as if the headlights are pointing down. This is a hugh safety issue. I brought my car in to the dealer and was told that my headlights match all other 2024 camry's and there is nothing that can be done unless Toyota issues a safety recall. I have researched this issue and found many complaints online.",
+        "vin": "4t1k31ak0ru"
+      },
+      {
+        "components": "TIRES",
+        "crash": false,
+        "dateComplaintFiled": "11/24/2025",
+        "dateOfIncident": "11/22/2025",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11701152,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          },
+          {
+            "manufacturer": "Bridgestone Americas Tire Operations",
+            "productMake": "FIRESTONE",
+            "productModel": "FT140",
+            "productYear": "9999",
+            "size": "205/55R17",
+            "type": "Tire"
+          }
+        ],
+        "summary": "The contact owns a 2024 Toyota Camry equipped with a Firestone FT140: Tire Size 205/65R16/95H. The contact stated that when they went to their vehicle, they noticed that the rear driver's side tire, which had recently been rotated from the front of the vehicle, was bulging outward near the rim. The contact stated that the tire was the original tire. The vehicle was not taken to the dealer. The tire was not repaired or replaced. The manufacturer was not made aware of the failure.  The failure mileage was approximately 14,893.",
+        "vin": "4T1H31AKXRU"
+      },
+      {
+        "components": "UNKNOWN OR OTHER",
+        "crash": false,
+        "dateComplaintFiled": "09/10/2025",
+        "dateOfIncident": "09/05/2025",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11686431,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "Rear camera is not aligned off by 8 inches. This is a safety hazard potential damage accident or loss of life please investigate. Dealership said nothing they can do until a recall is issued. Dealership hit bumper on routine service says nothing sure what happened",
+        "vin": "4T1K31AK9RU"
+      },
+      {
+        "components": "AIR BAGS",
+        "crash": true,
+        "dateComplaintFiled": "06/10/2025",
+        "dateOfIncident": "10/31/2021",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 1,
+        "odiNumber": 11665972,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The contact owned a 2024 Toyota Camry. The contact stated that while driving approximately 10 mph on the last lane during traffic, and depressed the brake pedal when another vehicle suddenly rear-ended their vehicle, causing them to rear-end the vehicle in front. The vehicle that rear-ended the contact was also rear-ended as a result of the crash, causing a second impact from the rear to the contact's vehicle. As a result, the contact's vehicle rear-ended the vehicle in front a second time. The incident involved 6 vehicles in total. The air bags failed to deploy. The contact received back injuries, and medical attention was sought. The contact did not receive reports that any other persons were injured. A police report was filed. The vehicle was able to be driven to the residency, but once parked, an unknown warning flashed on the instrument panel. The vehicle was inoperable. The vehicle was towed to the dealer, who, after inspecting the damage on the vehicle, determined that the vehicle was not worth being repaired, especially due to the extensive damage done to its front-end. The vehicle was 80% damaged and therefore considered totaled. The manufacturer was not informed of the failure. The failure mileage was  22,412.",
+        "vin": "4T1KZ1AK1RU"
+      },
+      {
+        "components": "SEAT BELTS",
+        "crash": false,
+        "dateComplaintFiled": "04/21/2025",
+        "dateOfIncident": "04/20/2025",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11655730,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The seat belt on the right side in the second row failed to work.  My son-in-law was sitting in that position when I, who was driving, began to proceed through an intersection when I thought  the light had turned green.  When I realized I was wrong, I slammed on the brakes.  His seatbelt did not arrest his forward movement, and he hit the back of the right front passenger seat.  Thank goodness I had only been going about 5 mph.  Also, the belt did not retract afterwards.  For the remaining two blocks of our trip, he had a few feet of slack seat belt in front of him.    I have not yet reported the issue to Toyota.",
+        "vin": "4T1F31AK7RU"
+      },
+      {
+        "components": "POWER TRAIN",
+        "crash": false,
+        "dateComplaintFiled": "03/31/2025",
+        "dateOfIncident": "08/01/2024",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11651845,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The vehicle allows the engine to be turned off, key removed, while the vehicle is still in drive with no warning lights or sounds. I have tested and the vehicle can roll away. Complained to the toyota dealership and they said the service tech consulted with toyota headquarters and determined no fix was possible because this is normal function of the the vehicle. However, this is a concerning safety hazard because the vehicle can roll. But also, is against the standards. Safety Standard (FMVSS) No. 114, Theft Protection and Rollaway Prevention, mandates that vehicles with an automatic transmission and a \"park\" position must have a key-locking system that prevents key removal unless the transmission is locked in \"park\" or becomes locked in \"park\" as a direct result of removing the key.",
+        "vin": "4T1C11AK1RU"
+      },
+      {
+        "components": "UNKNOWN OR OTHER",
+        "crash": false,
+        "dateComplaintFiled": "03/12/2025",
+        "dateOfIncident": "02/28/2025",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11647928,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The sunroof on my Camry would not close. I took it to Toyota in were they determined that the cables bound up in the track and the only fix was a new roof assembly. This is a safety risk because if the sunroof cannot close it allows the vehicle to be susceptible to outdoor elements as well as safety issues regarding theft. The problem was seen and confirmed by the Toyota dealership, in where they replaced the roof assembly in its entirety under warranty. There were no warning lights that were triggered by the roof become inoperable. They appeared the day I took it in to get serviced, February 28, 2025. The vehicle has only been inspected by the Toyota Dealership Service Center. We were told that there is no remedy to this issue, and that frequent use will ultimately lead to the roof assembly needing to be replaced again. A cost of $10,000 that was luckily covered under warranty. This is an insane amount of money, and the resolution of \"don't use your sunroof\" is laughable. When you purchase a car, it is to be able to use it in it's entirety. If I didn't want to use a sunroof, I would have purchase one with one. The dealership said they were not going to submit this as a possible recall.",
+        "vin": null
+      },
+      {
+        "components": "AIR BAGS,STRUCTURE,ENGINE",
+        "crash": false,
+        "dateComplaintFiled": "12/28/2024",
+        "dateOfIncident": "01/06/2024",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11632813,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The dealership and manufacturer will not provide mco on the vehicle they sold me as new. I think they\u2019re title cloning or washing and committing odometer fraud. They don\u2019t submit to the dmv actual details of make model",
+        "vin": "4T1C11AK1RU"
+      },
+      {
+        "components": "POWER TRAIN,VEHICLE SPEED CONTROL,ENGINE",
+        "crash": false,
+        "dateComplaintFiled": "12/08/2024",
+        "dateOfIncident": "03/08/2024",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11629544,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "vehicle does not always respond when the gas pedal is pushed. the engine revs and rpms increase, but gears don't catch. merging onto highways, or making turns into traffic are terrifying as i'm not sure if the car will go.",
+        "vin": "4T1C11AK1RU"
+      },
+      {
+        "components": "SUSPENSION,STRUCTURE,UNKNOWN OR OTHER",
+        "crash": false,
+        "dateComplaintFiled": "12/08/2024",
+        "dateOfIncident": "11/08/2024",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11629548,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "when in motion, the backseat windows can be lowered and the entire car is subject to the loudest WOOFWOOFWOOF combined with shaking, and excessive vibrating",
+        "vin": "4T1C11AK1RU"
+      },
+      {
+        "components": "ELECTRICAL SYSTEM,AIR BAGS",
+        "crash": false,
+        "dateComplaintFiled": "12/08/2024",
+        "dateOfIncident": "04/04/2024",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11629549,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "i believe my airbags are not going to function properly due to sensors or the airbags themselves. the dashboard warning light \"doesn't stay on long enough\" to indicate an issue per service tech and wouldn't be assesed. there are no independent locations that can pull any reports with my vin",
+        "vin": "4T1C11AK1RU"
+      },
+      {
+        "components": "SEAT BELTS,STRUCTURE,VISIBILITY/WIPER",
+        "crash": false,
+        "dateComplaintFiled": "12/08/2024",
+        "dateOfIncident": "10/01/2024",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11629550,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "seatbelt indicator lights and warning sounds malfunction - indicating passengers are in need of buckle even if they are buckled. intermittent functionality.  vision at night is incredibly reduced. headlights of other drivers are  hazy and auralike  - and i often have to put windows down in order to see (WHICH leads to the shaking and vibrating of vehicle in prior complaint|)",
+        "vin": "4T1C11AK1RU"
+      },
+      {
+        "components": "LANE DEPARTURE,BACK OVER PREVENTION",
+        "crash": false,
+        "dateComplaintFiled": "12/06/2024",
+        "dateOfIncident": "08/06/2024",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11629306,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The Blind Spot Warning and Rear Cross Traffic Alert systems went out on my new vehicle at about 3500 miles. There are warnings for both that come up on my dashboard. I brought my vehicle in for its 5000 mile check-up and asked Toyota to check into it. Their tech said the outage was caused by the vehicle being in a collision and they were going to charge me to repair the safety systems. The thing is that this vehicle has not been in a collision. I believe it was a faulty installation of the systems. I am not going to pay for something not caused by me when the vehicle is new and under full warranty. I am making this complaint so that maybe there are other vehicles with the same issue and we can get repairs covered by Toyota under a recall.",
+        "vin": "4T1S31AK4RU"
+      },
+      {
+        "components": "STRUCTURE",
+        "crash": false,
+        "dateComplaintFiled": "09/01/2024",
+        "dateOfIncident": "09/01/2024",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11612013,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "I am an Uber driver and most passengers normally sitting in the rear (passenger/right side), have issues opening the door while exiting the vehicle.  They generally pull the lever expecting the the door to open, but I always have to tell them to pull the lever while simultaneously pushing the door outwards (which is abnormal).    This problem has been ongoing since I purchased this vehicle new in December of 2023.    I reported this issue to my local Toyota dealership.",
+        "vin": "4T1R11AK9RU"
+      },
+      {
+        "components": "VISIBILITY/WIPER",
+        "crash": false,
+        "dateComplaintFiled": "08/17/2024",
+        "dateOfIncident": "05/03/2024",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11609170,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "Purchased a 2024 Camry SE with defective rear glass. Glass is uneven along the horizontal defroster lines creating a wavy effect. This greatly affects the visibility and clarity of vehicles in the rearview mirror. Vehicle was taken to the Toyota dealership and was told replacement would not be covered by warranty. My previous 2021 Camry did not have this issue and was an identical model, nor have I encountered this issue in other vehicles thus far. The lack of explanation or willingness to help from the dealership is frustrating as it is extremely annoying to deal with on a daily basis.",
+        "vin": "4T1G11AK2RU"
+      },
+      {
+        "components": "WHEELS",
+        "crash": false,
+        "dateComplaintFiled": "08/13/2024",
+        "dateOfIncident": "08/02/2024",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11608330,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "Friday, August 2, 2024 \u2013 While driving car on [XXX] in Portland, OR  major unknown problem surfaced.  Had car towed into dealership, paying a towing fee of $217.50.  Seven hundred nine (709) miles were on odometer.  Saturday, August 1, 2024 \u2013 Telephoned Royal Moore Toyota  and spoke with George Stavrakis \u2013 every lug nut on all four (4) wheels were loose and only finger tight.  Plus three (3) studs on right rear wheel were broken off.  New rim would be needed.  George stated that because I had my oil changed by Walmart that they (Walmart) must have loosed all the lug nuts.  I had watched Walmart service the vehicle the entire time and Walmart never touched the lug nuts.      Monday, August 5, 2024 \u2013 Our insurance agent informed me that that National Highway Traffic Safety Administration (NHTSA) had issued a recall (number 23V432000) for 2023 Toyota Camry XSE Hybrids because of significantly under torquing of the lug nuts.  We noted that although my car was a 2024 it was built in 2023.  INFORMATION REDACTED PURSUANT TO THE FREEDOM OF INFORMATION ACT (FOIA), 5 U.S.C. 552(B)(6)",
+        "vin": "4T1K31AK3RU"
+      },
+      {
+        "components": "STEERING,SUSPENSION,WHEELS",
+        "crash": false,
+        "dateComplaintFiled": "08/12/2024",
+        "dateOfIncident": "06/20/2024",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11608099,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "on June 20th, 2024, my vehicle started making a vibration and roaring sound at 3k miles at speeds as low as 35 MPH and gets louder the faster you go. the steering wheel also has a vibration. The noise and vibration get worse when you turn the wheel the left but when returned back to center it stops or is quitter and less vibration. when turning to the right it does not do it at all and will sometimes it does. I have taken it to the dealer 3 times now first time they said oh it just wind noise. second time they said we found the noise but don't know what the problem is. 3-time service manager rode with me, and he pointed out the sound and I said yes that sound. They then replaced both front wheel bearings. and they told me on pick up that the noise was completely gone. 2 minutes after leaving the noise was still there and even louder. Toyota seems to not able to fix the problem. This is a safety issue that needs to be addressee knowing that it involves the suspension in the front end of the vehicle.",
+        "vin": "4T1G11AK9RU"
+      },
+      {
+        "components": "EXTERIOR LIGHTING,STRUCTURE",
+        "crash": false,
+        "dateComplaintFiled": "08/04/2024",
+        "dateOfIncident": "07/25/2024",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11606351,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The side mirrors plastic is melted so is the plastic on the roof and the plastic between the rear and the front door is melted",
+        "vin": "4T1F31AK4RU"
+      },
+      {
+        "components": "TIRES",
+        "crash": false,
+        "dateComplaintFiled": "07/15/2024",
+        "dateOfIncident": "07/15/2024",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11602424,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          },
+          {
+            "manufacturer": "Hankook Tire America Corp.",
+            "productMake": "HANKOOK",
+            "productModel": "KINERGY",
+            "productYear": "9999",
+            "size": "235/45R18 94V",
+            "type": "Tire"
+          }
+        ],
+        "summary": "Tire size P 235/45 R 18 Factory installed on 2024 Toyota Camry, failed catastrophically at 3415 (+/- 5) miles.  Vehicle was traveling eastbound on I-40 in Knoxville, TN, when the tread separated completely after bilateral failure of the sidewalls about 2\" from the beads. Car stability and control were compromised, but fortunately, vehicle was pulled to the shoulder without incident. Tire warning light came on at some point before failure (exact time unknown).  Tire replacement cost is $300. Wheel suffered some damage but has not been assessed for repair cost. Replacement cost is estimated as $500.  Toyota dealer (Toyota Knoxville) inspected the tire and claimed it failed due to toad hazard. However, they are not tire experts, their inspection was casual, and they could not point to any specific damage from the supposed road hazard that would cause the catastrophic failure, and they have a conflict of interest in that they may be motivated to avoid warranty claims and sell new tires. The road-hazard scenario is implausible and unsupported by evidence.  Th",
+        "vin": "4T1F11BK0RU"
+      },
+      {
+        "components": "STRUCTURE",
+        "crash": false,
+        "dateComplaintFiled": "07/09/2024",
+        "dateOfIncident": "04/02/2024",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11600338,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          },
+          {
+            "manufacturer": "ODI Demo Co",
+            "productMake": "TBD",
+            "productModel": "TBD",
+            "productYear": "9999",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The vehicle was bought on January 6, 2024. Less than three months after driving, it was raining that day. I opened the sun visor of the sunroof and saw that the sunroof was leaking. After careful inspection, I found that the hardware of the sunroof was defective. The dealer refused to repair it or replace it for me, saying that it was a normal vehicle. I am afraid that due to quality problems, the sunroof will be blown off by the wind when driving on the highway, or rain will leak into the car, which will cause serious safety hazards. I need them to replace me with a new car.",
+        "vin": "4T1S31AK4RU"
+      },
+      {
+        "components": "TIRES",
+        "crash": false,
+        "dateComplaintFiled": "06/28/2024",
+        "dateOfIncident": "06/26/2024",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11597486,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          },
+          {
+            "manufacturer": "Bridgestone Americas Tire Operations",
+            "productMake": "BRIDGESTONE",
+            "productModel": "ECOPIA EP422 PLUS",
+            "productYear": "9999",
+            "size": "215/55R17",
+            "type": "Tire"
+          }
+        ],
+        "summary": "215/55-17     Driving a brand new 2024 Toyota Camry with the OEM Bridgestone Tires   on a smooth road at normal speed.   Tire exploded and went flat.   My safety and others were at risk but fortunately I was able to keep control of the car.    Bridgestone is unwilling to honor the warranty",
+        "vin": "4T1R11AK8RU"
+      },
+      {
+        "components": "SEATS",
+        "crash": false,
+        "dateComplaintFiled": "06/22/2024",
+        "dateOfIncident": "05/01/2024",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11595880,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "Front passenger seat back appears to be loose and squeaks if anyone occupies the seat.",
+        "vin": "4T1C31AK7RU"
+      },
+      {
+        "components": "UNKNOWN OR OTHER,BACK OVER PREVENTION",
+        "crash": false,
+        "dateComplaintFiled": "06/06/2024",
+        "dateOfIncident": "05/15/2024",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11592887,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "rcta alert signal is to low. I can not hear it at all. I turned in a 2015 avalon, that system , i would say was at medium level, easily indentifiable as an alert warning signal. I assume that the change of mounting position  from the shelf behind the back seat to the trunk or the warning device itself is the cause of the low volume.",
+        "vin": null
+      },
+      {
+        "components": "FORWARD COLLISION AVOIDANCE",
+        "crash": false,
+        "dateComplaintFiled": "05/01/2024",
+        "dateOfIncident": "02/08/2024",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11586331,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The contact owns a 2024 Toyota Camry. The contact stated while driving 65 MPH with the cruise control activated during a rainstorm, the Forward Collision Avoidance: Automatic Emergency Braking system activated, and the vehicle came to a complete stop. No warning lights were illuminated. The vehicle was taken to the dealer, who was unable to duplicate the failure. The vehicle was not repaired. The manufacturer was notified of the failure but provided no assistance. The failure mileage was 250.",
+        "vin": "4T1G11AK3RU"
+      },
+      {
+        "components": "FORWARD COLLISION AVOIDANCE",
+        "crash": false,
+        "dateComplaintFiled": "04/21/2024",
+        "dateOfIncident": "01/16/2024",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11584346,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "Only one incident almost caused an accident (there are a total of 5 different incidents that have happened however). I was pulling out of a parking lot into traffic. The light was green in the direction I was trying to travel, and there was traffic coming but they were far enough away that I could have safely turned into the lane and moved with traffic if the car would have accelerated as was expected. Instead, the collision system deemed that there was an impending collision about to happen and would not allow me to accelerate. On coming traffic had to swerve to avoid hitting me, which thankfully there was no car in the second lane and they were safely able to avoid hitting me.    The car was taken to the dealer and the form that is included was supplied to the dealer and subsequently to Toyota engineers. After 4 weeks, the dealer returned the car because Toyota engineers stated that the PCS system is acting as intended, and there is nothing wrong with the system",
+        "vin": "4T1KZ1AK2RU"
+      },
+      {
+        "components": "ELECTRICAL SYSTEM",
+        "crash": false,
+        "dateComplaintFiled": "04/10/2024",
+        "dateOfIncident": "12/08/2023",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11582225,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The contact owns a 2024 Toyota Camry. The contact stated that while driving the vehicle during the day at unknown speeds, the instrument panel lights failed to operate as intended, making it difficult to view. The vehicle was taken to the dealer where the contact was informed to contact the manufacturer for assistance. The vehicle was not repaired. The manufacturer was made aware of the failure. The failure mileage was approximately 300.",
+        "vin": "4T1C11AK6RU"
+      },
+      {
+        "components": "VISIBILITY",
+        "crash": false,
+        "dateComplaintFiled": "04/09/2024",
+        "dateOfIncident": "12/28/2023",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11581915,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The rear windshield is blurry (has a ripple effect) when viewing from the rear view mirror, or directly at the window. At night the problem is compounded where the reflection from the headlights behind you appear as \"ladder like\" lines in your view in the pattern of the defroster lines. The glare and view both in the daylight and at night is completely distracting to the driver.  The car was taken to the Toyota dealership where it was first believed to be a tint defect. The tint was removed and Toyota confirmed it was not the tint, but the actual rear glass was defective. They attempted to reapply the tint to be sure, but the problem still persists. They have not provided us with any options to replace the glass and have said that they were aware of complaints and that all 2024 Camry models are like this.   Toyota has confirmed there is an issue with the window. We have a case # open with them, but they have not provided a solution. This is a dangerous safety issue. During the day,  everything behind you appears \"wavy\". The glare especially at night is similar to someone driving behind you with their brights on then having to constantly readjust your eyes to focus forward.",
+        "vin": "4T1G11AK5RU"
+      },
+      {
+        "components": "STEERING,FORWARD COLLISION AVOIDANCE,LANE DEPARTURE",
+        "crash": false,
+        "dateComplaintFiled": "03/12/2024",
+        "dateOfIncident": "09/13/2023",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11576756,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "When using lane trace assist as part of the adaptive cruise control the vehicle will violently pull the steering wheel to the left or right out of the lane. This will occur even with vehicles in the lane it pulls to that are detected by the blind spot monitoring system. Brought to a Toyota dealership and they only verified 4 wheel alignment however this did not correct the issue.",
+        "vin": "4T1K31AKXRU"
+      },
+      {
+        "components": "STRUCTURE,ENGINE",
+        "crash": false,
+        "dateComplaintFiled": "02/25/2024",
+        "dateOfIncident": "12/29/2023",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11573871,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "There is a vibration sound that occurs when the brake is pressed or depressed.  When driving the sound is not present.  I brought it to the Smithtown Toyota dealership and they couldn\u2019t find anything and said they heard nothing in the video I sent.  After countless hours troubleshooting I traced the sound to the driver well area by the brake and gas pedal.  The sound and vibration seems to be transferring from the engine area.",
+        "vin": "4T1G11BK3RU"
+      },
+      {
+        "components": "TIRES",
+        "crash": false,
+        "dateComplaintFiled": "02/12/2024",
+        "dateOfIncident": "02/04/2024",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11571535,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          },
+          {
+            "manufacturer": "Bridgestone Americas Tire Operations",
+            "productMake": "BRIDGESTONE",
+            "productModel": "TURANZA EL440BW",
+            "productYear": "9999",
+            "size": "235/45R18 94V",
+            "type": "Tire"
+          }
+        ],
+        "summary": "The contact owns 2024 Toyota Camry equipped with Bridgestone Tires, Lire Line: Turanza EL440, Tire Size: 235/45/R18, DOT Number: 7XFU431JB2. The contact stated that there was a large bulge on the sidewall of the front passenger's side tire, and there was a small bulge on the sidewall of the rear driver's side tire. Additionally, there was a crease from the front to the back of the rear passenger's side tire. The dealer was notified of the failure and confirmed that the failure was related to an unknown voluntary recall. The tires were not replaced. The manufacturer was notified of the failure, but no assistance was provided. The tire failure mileage was approximately 200. The vehicle failure mileage was approximately 200.",
+        "vin": "4T1T11AK0RU"
+      }
+    ]
+  },
+  "seed_vehicle": {
+    "make": "Toyota",
+    "model": "Camry",
+    "year": 2024
+  },
+  "source": {
+    "content_type": "application/json;charset=UTF-8",
+    "fetched_at": "2026-07-04T05:57:51+00:00",
+    "sha256": "af01edfbacbd8a2651bef7fe78ea3309e54b6006cda518b12d98681b9c0755af",
+    "status": 200,
+    "url": "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=Toyota&model=Camry&modelYear=2024"
+  }
+}

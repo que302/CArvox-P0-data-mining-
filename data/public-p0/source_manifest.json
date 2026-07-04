@@ -1,0 +1,314 @@
+{
+  "artifacts": {
+    "evidence/public_p0_gate_evidence.json": "fd6987b8476f48caeafd4219f9a1ec399c67edf687d9788eba4d58e2f46880e5",
+    "normalized/epa_vehicle_test_data_seed.json": "95ea9a9a7c7cd6df009f91779cbd4652bfb4a0582ffe57c061b1a4f54e034f3a",
+    "normalized/safety_signals_seed.json": "300a7438011aee089627b27022bdd4f828be6377a2cdca9c5ae7871b358eaed5",
+    "normalized/vehicle_identity_seed.json": "d3c6776662c72ae619755c54fac1f0e3aa5fa5819fa1ab1a8a056480dae43850"
+  },
+  "generated_at": "2026-07-04T05:57:50+00:00",
+  "records": [
+    {
+      "content_type": "application/json",
+      "fetched_at": "2026-07-04T05:57:50+00:00",
+      "output_path": "data/public-p0/raw/vpic/2024-toyota-camry.json",
+      "row_count": 27,
+      "source": "NHTSA vPIC",
+      "source_sha256": "c072316b9f1ecbfc578a0354f334136510358032dd338203db36a9b0214fe08a",
+      "status": 200,
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/GetModelsForMakeYear/make/Toyota/modelyear/2024?format=json"
+    },
+    {
+      "content_type": "application/json;charset=UTF-8",
+      "fetched_at": "2026-07-04T05:57:51+00:00",
+      "output_path": "data/public-p0/raw/nhtsa-recalls/2024-toyota-camry.json",
+      "row_count": 1,
+      "source": "NHTSA recalls",
+      "source_sha256": "b5ab72f3f19f7e06bfaa29210978245ccfd6cc98ca2112207c8fcc0d15e7d603",
+      "status": 200,
+      "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=Toyota&model=Camry&modelYear=2024"
+    },
+    {
+      "content_type": "application/json;charset=UTF-8",
+      "fetched_at": "2026-07-04T05:57:51+00:00",
+      "output_path": "data/public-p0/raw/nhtsa-complaints/2024-toyota-camry.json",
+      "row_count": 45,
+      "source": "NHTSA complaints",
+      "source_sha256": "af01edfbacbd8a2651bef7fe78ea3309e54b6006cda518b12d98681b9c0755af",
+      "status": 200,
+      "url": "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=Toyota&model=Camry&modelYear=2024"
+    },
+    {
+      "content_type": "application/json",
+      "fetched_at": "2026-07-04T05:57:51+00:00",
+      "output_path": "data/public-p0/raw/fueleconomy-options/2024-toyota-camry.json",
+      "row_count": 1,
+      "source": "FuelEconomy.gov options",
+      "source_sha256": "ddc5e32149931de9851e8c237e9ee98076f69df5a2707851add5078f6cebea41",
+      "status": 200,
+      "url": "https://www.fueleconomy.gov/ws/rest/vehicle/menu/options?year=2024&make=Toyota&model=Camry"
+    },
+    {
+      "content_type": "application/json",
+      "fetched_at": "2026-07-04T05:57:52+00:00",
+      "output_path": "data/public-p0/raw/fueleconomy-vehicles/2024-toyota-camry-47085.json",
+      "row_count": 1,
+      "source": "FuelEconomy.gov vehicle",
+      "source_sha256": "e2445c6991d3ef8ad0e47890e512e43130250c577a20852698f7b3479ee0398e",
+      "status": 200,
+      "url": "https://www.fueleconomy.gov/ws/rest/vehicle/47085"
+    },
+    {
+      "content_type": "application/json",
+      "fetched_at": "2026-07-04T05:57:52+00:00",
+      "output_path": "data/public-p0/raw/vpic/2024-honda-accord.json",
+      "row_count": 104,
+      "source": "NHTSA vPIC",
+      "source_sha256": "f2a6ef553ba1e30a79bfa20cd936cb13c3903634b9f8f2e561fbd4df3ba9fcdc",
+      "status": 200,
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/GetModelsForMakeYear/make/Honda/modelyear/2024?format=json"
+    },
+    {
+      "content_type": "application/json;charset=UTF-8",
+      "fetched_at": "2026-07-04T05:57:53+00:00",
+      "output_path": "data/public-p0/raw/nhtsa-recalls/2024-honda-accord.json",
+      "row_count": 3,
+      "source": "NHTSA recalls",
+      "source_sha256": "bc62325b09aebb37a19fb25c15f07888296797970aadce34c8d2f987939757e5",
+      "status": 200,
+      "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=Honda&model=Accord&modelYear=2024"
+    },
+    {
+      "body_excerpt": "{\"count\":0,\"message\":\"Results returned successfully\",\"results\":[]}",
+      "content_type": "application/json;charset=UTF-8",
+      "error": "HTTP 400: Bad Request",
+      "fetched_at": "2026-07-04T05:57:53+00:00",
+      "output_path": "data/public-p0/raw/nhtsa-complaints/2024-honda-accord.json",
+      "row_count": 0,
+      "source": "NHTSA complaints",
+      "source_sha256": "14614809c0b6f8c0eae087cf0f0e1f7e825b00bae8f60d5e26cbf06415e89334",
+      "status": 400,
+      "url": "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=Honda&model=Accord&modelYear=2024"
+    },
+    {
+      "content_type": "application/json",
+      "fetched_at": "2026-07-04T05:57:54+00:00",
+      "output_path": "data/public-p0/raw/fueleconomy-options/2024-honda-accord.json",
+      "row_count": 1,
+      "source": "FuelEconomy.gov options",
+      "source_sha256": "9daec8c58504aa08b01174e304cb30b03c6ef7836a84dacb62f3bf5a80b6d36f",
+      "status": 200,
+      "url": "https://www.fueleconomy.gov/ws/rest/vehicle/menu/options?year=2024&make=Honda&model=Accord"
+    },
+    {
+      "content_type": "application/json",
+      "fetched_at": "2026-07-04T05:57:54+00:00",
+      "output_path": "data/public-p0/raw/fueleconomy-vehicles/2024-honda-accord-47103.json",
+      "row_count": 1,
+      "source": "FuelEconomy.gov vehicle",
+      "source_sha256": "af3dfe540ab66a66633ac135ed6c97d505cf38ab418d841a8c3168c85814551a",
+      "status": 200,
+      "url": "https://www.fueleconomy.gov/ws/rest/vehicle/47103"
+    },
+    {
+      "content_type": "application/json",
+      "fetched_at": "2026-07-04T05:57:55+00:00",
+      "output_path": "data/public-p0/raw/vpic/2024-nissan-altima.json",
+      "row_count": 18,
+      "source": "NHTSA vPIC",
+      "source_sha256": "530973ac04059fe633ce598b91e208ca3fc5948fa33e89249bd3589fde621c92",
+      "status": 200,
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/GetModelsForMakeYear/make/Nissan/modelyear/2024?format=json"
+    },
+    {
+      "content_type": "application/json;charset=UTF-8",
+      "fetched_at": "2026-07-04T05:57:55+00:00",
+      "output_path": "data/public-p0/raw/nhtsa-recalls/2024-nissan-altima.json",
+      "row_count": 1,
+      "source": "NHTSA recalls",
+      "source_sha256": "1b78260fb49ee5bcb5efb93aedaacea47b56d7b43fa45d1a2bdfc90d034667a2",
+      "status": 200,
+      "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=Nissan&model=Altima&modelYear=2024"
+    },
+    {
+      "content_type": "application/json;charset=UTF-8",
+      "fetched_at": "2026-07-04T05:57:56+00:00",
+      "output_path": "data/public-p0/raw/nhtsa-complaints/2024-nissan-altima.json",
+      "row_count": 39,
+      "source": "NHTSA complaints",
+      "source_sha256": "88302997e0076206f3bbf32388357e33aa5c1d7e80899c138b02da0fa6ac5b17",
+      "status": 200,
+      "url": "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=Nissan&model=Altima&modelYear=2024"
+    },
+    {
+      "content_type": "application/json",
+      "fetched_at": "2026-07-04T05:57:56+00:00",
+      "output_path": "data/public-p0/raw/fueleconomy-options/2024-nissan-altima.json",
+      "row_count": 1,
+      "source": "FuelEconomy.gov options",
+      "source_sha256": "13a553e40ef4c99e2335dacd4e8ab29950cd23019417dfe9b5332fca130d4d8d",
+      "status": 200,
+      "url": "https://www.fueleconomy.gov/ws/rest/vehicle/menu/options?year=2024&make=Nissan&model=Altima"
+    },
+    {
+      "content_type": "application/json",
+      "fetched_at": "2026-07-04T05:57:57+00:00",
+      "output_path": "data/public-p0/raw/fueleconomy-vehicles/2024-nissan-altima-47081.json",
+      "row_count": 1,
+      "source": "FuelEconomy.gov vehicle",
+      "source_sha256": "3dbdd09b03d6889a39613f23d5c3afe94604ee4ff9aeac504a35178dd35796c3",
+      "status": 200,
+      "url": "https://www.fueleconomy.gov/ws/rest/vehicle/47081"
+    },
+    {
+      "content_type": "application/json",
+      "fetched_at": "2026-07-04T05:57:57+00:00",
+      "output_path": "data/public-p0/raw/vpic/2024-subaru-outback.json",
+      "row_count": 9,
+      "source": "NHTSA vPIC",
+      "source_sha256": "7363129bb04f70c8aa4b21a75cfc3ca86756bba1c43d800cea31c7543665896c",
+      "status": 200,
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/GetModelsForMakeYear/make/Subaru/modelyear/2024?format=json"
+    },
+    {
+      "body_excerpt": "{\"Count\":0,\"Message\":\"Results returned successfully\",\"results\":[]}",
+      "content_type": "application/json;charset=UTF-8",
+      "error": "HTTP 400: Bad Request",
+      "fetched_at": "2026-07-04T05:57:58+00:00",
+      "output_path": "data/public-p0/raw/nhtsa-recalls/2024-subaru-outback.json",
+      "row_count": 0,
+      "source": "NHTSA recalls",
+      "source_sha256": "74147c27e8c00a68fa4708025f0aa95a3dbb3bea68b4d5417efb2bef19d1e786",
+      "status": 400,
+      "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=Subaru&model=Outback&modelYear=2024"
+    },
+    {
+      "content_type": "application/json;charset=UTF-8",
+      "fetched_at": "2026-07-04T05:57:58+00:00",
+      "output_path": "data/public-p0/raw/nhtsa-complaints/2024-subaru-outback.json",
+      "row_count": 2,
+      "source": "NHTSA complaints",
+      "source_sha256": "1084e1e93f4bbfbf8f6f61650b7244ec83ff1965358f3a84901452daae72d6f8",
+      "status": 200,
+      "url": "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=Subaru&model=Outback&modelYear=2024"
+    },
+    {
+      "content_type": "application/json",
+      "fetched_at": "2026-07-04T05:57:59+00:00",
+      "output_path": "data/public-p0/raw/fueleconomy-options/2024-subaru-outback.json",
+      "row_count": 0,
+      "source": "FuelEconomy.gov options",
+      "source_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "status": 200,
+      "url": "https://www.fueleconomy.gov/ws/rest/vehicle/menu/options?year=2024&make=Subaru&model=Outback"
+    },
+    {
+      "content_type": "application/json",
+      "fetched_at": "2026-07-04T05:57:59+00:00",
+      "output_path": "data/public-p0/raw/vpic/2024-hyundai-elantra.json",
+      "row_count": 18,
+      "source": "NHTSA vPIC",
+      "source_sha256": "a1476070fa865dac117cd737202f1cba7d196e96e31c711ac61e51470289dade",
+      "status": 200,
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/GetModelsForMakeYear/make/Hyundai/modelyear/2024?format=json"
+    },
+    {
+      "content_type": "application/xhtml+xml;charset=UTF-8",
+      "fetched_at": "2026-07-04T05:57:59+00:00",
+      "output_path": "data/public-p0/raw/nhtsa-recalls/2024-hyundai-elantra.json",
+      "row_count": 1,
+      "source": "NHTSA recalls",
+      "source_sha256": "725ec82a9b53097ef3f65678cc1e8281c18b90a42e432d7a5aa270f415f73fd1",
+      "status": 200,
+      "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=Hyundai&model=Elantra&modelYear=2024"
+    },
+    {
+      "content_type": "application/json;charset=UTF-8",
+      "fetched_at": "2026-07-04T05:58:00+00:00",
+      "output_path": "data/public-p0/raw/nhtsa-complaints/2024-hyundai-elantra.json",
+      "row_count": 52,
+      "source": "NHTSA complaints",
+      "source_sha256": "0b107e561ee7f59608ef30b842dee7c672dfcdbc4cfacfb276573bf1287facbf",
+      "status": 200,
+      "url": "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=Hyundai&model=Elantra&modelYear=2024"
+    },
+    {
+      "content_type": "application/json",
+      "fetched_at": "2026-07-04T05:58:00+00:00",
+      "output_path": "data/public-p0/raw/fueleconomy-options/2024-hyundai-elantra.json",
+      "row_count": 3,
+      "source": "FuelEconomy.gov options",
+      "source_sha256": "e9ac4ce5ed67dab6f683592c6a6c20efea5572fa6f8dbdb61f91074e80aeb2e5",
+      "status": 200,
+      "url": "https://www.fueleconomy.gov/ws/rest/vehicle/menu/options?year=2024&make=Hyundai&model=Elantra"
+    },
+    {
+      "content_type": "application/json",
+      "fetched_at": "2026-07-04T05:58:01+00:00",
+      "output_path": "data/public-p0/raw/fueleconomy-vehicles/2024-hyundai-elantra-47570.json",
+      "row_count": 1,
+      "source": "FuelEconomy.gov vehicle",
+      "source_sha256": "ee883d7e8d93c718afbe7f4ef4e4ae4ef705be00103ba88168a89337f0514f0a",
+      "status": 200,
+      "url": "https://www.fueleconomy.gov/ws/rest/vehicle/47570"
+    },
+    {
+      "content_type": "application/json",
+      "fetched_at": "2026-07-04T05:58:01+00:00",
+      "output_path": "data/public-p0/raw/fueleconomy-vehicles/2024-hyundai-elantra-47074.json",
+      "row_count": 1,
+      "source": "FuelEconomy.gov vehicle",
+      "source_sha256": "285e05fb85b48a26d2118d66513795862c09786ea938423887323026cab4da6c",
+      "status": 200,
+      "url": "https://www.fueleconomy.gov/ws/rest/vehicle/47074"
+    },
+    {
+      "content_type": "application/json",
+      "fetched_at": "2026-07-04T05:58:02+00:00",
+      "output_path": "data/public-p0/raw/fueleconomy-vehicles/2024-hyundai-elantra-47075.json",
+      "row_count": 1,
+      "source": "FuelEconomy.gov vehicle",
+      "source_sha256": "f10f63d0001a5170564320c499abc49a80e39603db2f03546bfead1af4cddca2",
+      "status": 200,
+      "url": "https://www.fueleconomy.gov/ws/rest/vehicle/47075"
+    },
+    {
+      "content_type": "application/x-zip-compressed",
+      "fetched_at": "2026-07-04T05:58:06+00:00",
+      "output_path": "data/public-p0/raw/epa-vehicle-test-data/launch-seed-filtered.json",
+      "row_count": 26,
+      "source": "EPA/FuelEconomy vehicle test data",
+      "source_archive_member": "vehicles.csv",
+      "source_sha256": "83ee4bf48e65e8e962e55952e0bfbdc6ab94d4bf63f42e2d38aa39143d6f1ecc",
+      "source_total_row_count": 49995,
+      "status": 200,
+      "url": "https://www.fueleconomy.gov/feg/epadata/vehicles.csv.zip"
+    }
+  ],
+  "seed_vehicles": [
+    {
+      "make": "Toyota",
+      "model": "Camry",
+      "year": 2024
+    },
+    {
+      "make": "Honda",
+      "model": "Accord",
+      "year": 2024
+    },
+    {
+      "make": "Nissan",
+      "model": "Altima",
+      "year": 2024
+    },
+    {
+      "make": "Subaru",
+      "model": "Outback",
+      "year": 2024
+    },
+    {
+      "make": "Hyundai",
+      "model": "Elantra",
+      "year": 2024
+    }
+  ]
+}

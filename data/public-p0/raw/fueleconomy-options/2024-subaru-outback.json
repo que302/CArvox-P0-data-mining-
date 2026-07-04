@@ -1,0 +1,15 @@
+{
+  "payload": null,
+  "seed_vehicle": {
+    "make": "Subaru",
+    "model": "Outback",
+    "year": 2024
+  },
+  "source": {
+    "content_type": "application/json",
+    "fetched_at": "2026-07-04T05:57:59+00:00",
+    "sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "status": 200,
+    "url": "https://www.fueleconomy.gov/ws/rest/vehicle/menu/options?year=2024&make=Subaru&model=Outback"
+  }
+}

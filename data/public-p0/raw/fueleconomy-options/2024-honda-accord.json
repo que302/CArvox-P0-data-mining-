@@ -1,0 +1,20 @@
+{
+  "payload": {
+    "menuItem": {
+      "text": "Auto (variable gear ratios), 4 cyl, 1.5 L, Turbo",
+      "value": "47103"
+    }
+  },
+  "seed_vehicle": {
+    "make": "Honda",
+    "model": "Accord",
+    "year": 2024
+  },
+  "source": {
+    "content_type": "application/json",
+    "fetched_at": "2026-07-04T05:57:54+00:00",
+    "sha256": "9daec8c58504aa08b01174e304cb30b03c6ef7836a84dacb62f3bf5a80b6d36f",
+    "status": 200,
+    "url": "https://www.fueleconomy.gov/ws/rest/vehicle/menu/options?year=2024&make=Honda&model=Accord"
+  }
+}

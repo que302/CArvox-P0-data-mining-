@@ -1,0 +1,1894 @@
+[
+  {
+    "complaint_count": 45,
+    "complaints_sample": [
+      {
+        "components": "SERVICE BRAKES",
+        "crash": false,
+        "dateComplaintFiled": "06/26/2026",
+        "dateOfIncident": "05/05/2026",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11746841,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "A thumping noise on the driver's side can be heard at times when I encountered low spots. In addition, the rear brakes has grinding noise.  Hendricks Toyota of [XXX] were made of the issues there times. On XXX during the schedule maintenance I asked that the hubs be removed again to check the noise. A ride along test drive was conducted by a technician. Due to rainy conditions it was noted that I would have to reschedule the test.  The offical service records indicate the exact facts. I received a later email from the dealership stating they would not honor the return trip. A complaint was filed with the NC Attorney's General Office Consumer Protection. The dealership used deceptive practice and stated they had service the vehicle and never mentioned about the denied return for the inspection. They have been asked several times to remove the hubs but refused. As a 100% disabled veteran I relie on the vehicle for medical transportation and daily necessities to and from places. INFORMATION REDACTED PURSUANT TO THE FREEDOM OF INFORMATION ACT (FOIA), 5 U.S.C. 552(B)(6)",
+        "vin": "4t1t11ak1ru"
+      },
+      {
+        "components": "FUEL/PROPULSION SYSTEM",
+        "crash": false,
+        "dateComplaintFiled": "05/22/2026",
+        "dateOfIncident": "05/22/2026",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11739599,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The vehicle has an intermittent loss of power/hesitation during acceleration. The issue has occurred multiple times since the vehicle was purchased new and is still occurring at approximately 42,000 miles while under warranty. When accelerating from a stop or low speed, the vehicle sometimes has little to no power, feels like it stalls or fails to respond, and then suddenly kicks in and takes off. This creates a safety concern because the vehicle may not accelerate when entering traffic, crossing an intersection, turning, or merging, and then may surge unexpectedly.  The issue occurred again on May 22, 2026, at approximately 3:00 PM while leaving a grocery store parking lot. The dash camera footage exists, but the hesitation is difficult to see clearly on video. There were no known warning lights or messages displayed at the time. The vehicle is available for inspection upon request.  The issue has been reported to the dealership multiple times during service visits. The dealership has stated that the condition is part of the hybrid system/normal operation, but the concern has not been repaired or resolved. I believe this may involve the hybrid propulsion system, powertrain, throttle response, transmission/eCVT, inverter, or related software control system. The cause is currently unknown.",
+        "vin": "4t1k31ak6ru"
+      },
+      {
+        "components": "STEERING",
+        "crash": false,
+        "dateComplaintFiled": "05/13/2026",
+        "dateOfIncident": "05/13/2026",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11737695,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "2024 Toyota Camry in 50000+ miles.  While driving, a warning sign on dash stating Steering Power Low.  Steering was loosing power became hard to turn.  After few seconds, warning sign disappeared car went back normal.  It happened times in last few days.",
+        "vin": "4T1C11AK6RU"
+      },
+      {
+        "components": "SEATS",
+        "crash": false,
+        "dateComplaintFiled": "05/01/2026",
+        "dateOfIncident": "04/15/2026",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11735184,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The driver seat cushion shield failed, the internal plastic brackets and clips broke from normal everyday use. The power seat switches are mounted to the driver seat cushion shield. Since there was no support for the cushion shield, the knobs on the switches that control the power seat would \"pop off\" and fall under the seat making it impossible for some drivers (especially older and/or overweight drivers) to be able to move the seat back in order to escape the vehicle in an emergency thus trapping the driver.  This actually happened to me although it didn't happen during an emergency. The power seat knobs had \"popped off\" while I was driving and when I stopped and tried to get out, I couldn't move the seat back because there were no knobs and I was trapped for a while. I eventually wiggled myself free but if it was an emergency situation like a collision, I would have been trapped. The knobs popped off several times and I would just snap them back on but it was the flexing of the broken seat cushion shield that would push on the knobs from the inside and make them \"pop off\".  I took my car to the dealer for warranty repair, they refused to warranty the repair because \"EXTERNAL FORCE\" caused the failure. When I asked what \"EXTERNAL FORCE\" causes the failure, the service advisor stated that JUST BY SITTING IN THE DRIVER'S SEAT CAUSES THE DRIVER SEAT CUSHION FAILURE. There is definitely a structural deficiency in their design if the failure is due to everyday normal use.  Toyota has had TSB's on Tacoma and Tundra vehicles for their driver seat cushion shields cracking and they've upgraded parts to handle this problem. The problem on the Camry is potentially much more dangerous because the driver can become trapped because the power seat control knobs can pop off while driving.",
+        "vin": "4T1H31AK7RU"
+      },
+      {
+        "components": "STRUCTURE",
+        "crash": false,
+        "dateComplaintFiled": "03/31/2026",
+        "dateOfIncident": "09/26/2025",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11728223,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The contact owns a 2024 Toyota Camry. The contact stated that the carpeting on the driver's side foot well was coming unglued on the left side, close to the brake pedal. The vehicle was taken to a local dealer to have the carpet reglued. The vehicle was repaired; however, the carpet started to detach again from the vehicle's foot well, and the contact took the vehicle back to the same dealer and was advised that it was a known issue, and there was a Technical Service Bulletin: SB-0101-24 for the repair. The vehicle was repaired but the failure reoccurred. The manufacturer was informed of the failure. The failure mileage was approximately 20,000.",
+        "vin": "4T1S31AKXRU"
+      },
+      {
+        "components": "STRUCTURE,ENGINE,FUEL/PROPULSION SYSTEM",
+        "crash": false,
+        "dateComplaintFiled": "03/31/2026",
+        "dateOfIncident": "08/30/2025",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11728382,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "I purchased a certified preowned vehicle from Fowler Toyota in [XXX] , and after complaining multiple times about my engine being too loud, a musty smell in my trunk, the attempting to clean my trunk and me pointing out rust spots in the trunk and the smell returning multiple times, and a sulfur smell that continued to get worse month after month, they finally listened to me the 3rd week of November and discovered that this car that had a previous cosmetic accident to the rear of the car before being certified, indeed had a failing catalytic converter, a misaligned trunk as well as a busted strut among other issues. There was exhaust getting into my car, causing myself, headaches, my [XXX]  and [XXX]  to take a nap as soon as I would pick them up from school every day for the last month that I had it before they took it in November that all of this resolved after I was given a rental. I also periodically on a weekly basis, took my pregnant daughter to her doctors appointment so she was exposed as well. My husband occasionally rode with me also among other people. After 3 1/2 months of my car being \u201cfixed\u201d, it was returned to me and I was told it was in perfect condition and Toyota corporate had inspected it. Approximately 10 days after picking it up, I took a long drive out on a highway with traffic lights on my way back. I started to fall asleep. I feel like I had bricks on my eyelids and it was only 3:30 in the afternoon. I almost crashed into a wall on the side. I rolled my window down and instantly felt better. I purchased a carbon monoxide monitor and after three days it registered and went off at a level of 49. I tried to take it in after calling the dealer that day, but they did not have a car for me. They only had a 4Runner that I\u2019m not comfortable driving so I had to wait another 36 hours on a car. The next day, the carbon monoxide detector went off and registered at 315 only in a parking lot. No lights on my car are showing anything is wrong. INFORMATION REDACTED PURSUANT TO THE FREEDOM OF INFORMATION ACT (FOIA), 5 U.S.C. 552(B)(6)",
+        "vin": "4T1K61AK8RU"
+      },
+      {
+        "components": "STRUCTURE",
+        "crash": false,
+        "dateComplaintFiled": "03/14/2026",
+        "dateOfIncident": "03/06/2026",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11724253,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "We have purchased a used 2025 Toyota Camry from Elgin Toyota in Illinois on 2/28/2026. On Friday, March 6, 2026, at approximately 11:50 AM, my husband, [XXX] , left his place of employment (Amazon in [XXX] ). While traveling southbound on the interstate at highway speed, the rear bumper cover suddenly detached from the vehicle and flew off. He safely pulled off the interstate at approximately 12:26 PM and called me in a panic to explain what had happened. I immediately asked if he had struck any road debris or run over anything while driving. He confirmed that he had not. This occurred after the Highway XX exit in [XXX]  and before any [XXX]  exits on the interstate. When [XXX]  was still driving, he saw in his rear view mirror a semi-truck had run over the bumper cover, making it unsafe for him to retrieve any remaining pieces from the roadway. I instructed him to return home immediately and park the vehicle safely under our carport. Following this incident, I contacted two separate body shops to obtain repair estimates. Both shops expressed significant concern and stated they had never seen a bumper cover simply detach from a vehicle under normal driving conditions\u2014especially on a recently purchased vehicle that should have been inspected prior to sale. One body shop owner specifically advised that we contact the dealership immediately, as this type of issue should not occur if the vehicle had been properly inspected.  Frankly, I am extremely concerned and alarmed by this situation. We had been in possession of the vehicle for less than one week. If this had occurred during heavy traffic or rush hour, the detached bumper could have caused a serious accident or injury to other drivers on the interstate. For documentation purposes, I do have Ring camera footage showing the 2024 Toyota Camry leaving our home on the morning of March 6, 2026, at 6:19 AM with the bumper cover intact. Additional footage may also be available from XXXin [XXX]  showing [XXX]  INFORMATION REDACTED PURSUANT TO THE FREEDOM OF INFORMATION ACT (FOIA), 5 U.S.C. 552(B)(6)",
+        "vin": "4T1KZ1AK9RU"
+      },
+      {
+        "components": "STRUCTURE,UNKNOWN OR OTHER",
+        "crash": false,
+        "dateComplaintFiled": "03/13/2026",
+        "dateOfIncident": "03/13/2026",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11724222,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The moonroof spontaneously shattered when I was driving on the freeway which sounded like a gunshot. There were no external factors such as debris from other vehicles and the temperature outside was relevantly constant at about 78F. No other cars were close to me or in front of me. For almost the entire 2 years I had my car, nothing has ever damaged the moonroof glass. I do want to note an observation that may or may not be linked to the potential safety defect: I do recall hearing strange pebble-like noises occasionally on the freeway & off the freeway at speeds of 35-65 mph. It sounds like crumbs falling down the sides/top of the car in a horizontal pattern. I observed this as early as 1 month into ownership. Upon closer inspection after stopping to inspect my vehicle, the glass shows to have shattered/blew up & outward in cube shaped pieces and the pattern of the glass appears spiderweb-like, not originating from an impact point. The fracture pattern of the remaining glass appears to match a smooth edge breakage pattern which indicates stress failure due to a spontaneous glass breakage. The dealer has denied coverage due to the technician 'finding no evidence of structural damage.' Yet, my moonroof shattered upwards and there is not evidence of an impact crater. My car is still under warranty and under 2 years old and currently is only at about 20,500 miles. The dealership quoted me  2500185 diagnostic. I will be elevating to Toyota corporate to request a closer inspection.  Based on research, I discovered numerous reports of similar spontaneous sunroof failures in Toyota vehicles. The failure presents a high risk for public safety because the glass could fall into the eyes and face of the driver at highway speed. Additionally, drivers could be startled & swerve on the road at high & low speeds, on the freeway/streets. There were no warning signs/alerts. One moment I was driving to work on the quiet road & the next I heard what sounded like a gunshot.",
+        "vin": "4T1S11AK2RU"
+      },
+      {
+        "components": "SEAT BELTS",
+        "crash": false,
+        "dateComplaintFiled": "02/25/2026",
+        "dateOfIncident": "02/20/2026",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11720563,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The front passenger seat-belt lock failure to lock in place; resulting in faulting loud warning sounds; passenger at risk, unsafe. and not able to use passenger front seat during driving. There was no prior problem with the seat belt mechanism failure.  The vehicle is not under any warranty, or independent service center inspected the problem. The vehicle was recently purchased from Enterprise Car Sales.",
+        "vin": "4T1G11AK0RU"
+      },
+      {
+        "components": "POWER TRAIN",
+        "crash": false,
+        "dateComplaintFiled": "02/17/2026",
+        "dateOfIncident": "10/01/2025",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11718572,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "I have a 2024 Toyota Camry with a ua80 transmission and started having problems around 92000 miles and I'm starting to have a lot more at 109,000 miles which is a little ridiculous for a transmission that is way too early very concerned for my safety on a pretty new vehicle with not that many miles",
+        "vin": "4T1G11AK3RU"
+      },
+      {
+        "components": "STEERING,AIR BAGS,FORWARD COLLISION AVOIDANCE",
+        "crash": true,
+        "dateComplaintFiled": "02/04/2026",
+        "dateOfIncident": "01/24/2026",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 1,
+        "odiNumber": 11715530,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The car steered on its own without warning of Lane Departure",
+        "vin": "4T1G11AK4RU"
+      },
+      {
+        "components": "UNKNOWN OR OTHER",
+        "crash": false,
+        "dateComplaintFiled": "01/21/2026",
+        "dateOfIncident": "01/21/2026",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11712512,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "Glass sunroof exploded while driving.",
+        "vin": "4T1K61AK9RU"
+      },
+      {
+        "components": "AIR BAGS",
+        "crash": true,
+        "dateComplaintFiled": "01/08/2026",
+        "dateOfIncident": "12/14/2025",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11709742,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The entirety of the front of my car was destroyed and was deemed a total loss by insurance and repair shop. Yet, the air bags never went off. Everyone, including the police officers at the scene were surprised that it did not go off. The other vehicle in the incident had their airbags deployed. Due to my airbags not deploying, my head was shot forward and backwards. I went to the ER that night because my head had been in serious discomfort and pain. Additionally, to this day (1/8/26), my upper back and neck has been in pain and sore. There were no warnings and problems prior to the failure of the airbags being deployed.",
+        "vin": "4T1G11AK1RU"
+      },
+      {
+        "components": "SERVICE BRAKES, HYDRAULIC,VEHICLE SPEED CONTROL,LANE DEPARTURE",
+        "crash": false,
+        "dateComplaintFiled": "12/22/2025",
+        "dateOfIncident": "01/22/2024",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11706473,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The contact owns a 2024 Toyota Camry. The contact stated that while driving at various speeds, the braking system erroneously activated, causing the vehicle to decelerate unintendedly. The vehicle was taken to the local dealer, who was unable to determine the cause of the failure. The manufacturer was contacted, and a field representative was sent to the dealer to examine the vehicle. During the diagnostic test, the vehicle control history report stated that the accelerator pedal and brake pedal had been depressed simultaneously and was caused by driver error. The contact stated that driver error was not the cause of the failure. Additionally, while operating the vehicle, the Lane Departure feature malfunctioned, causing the vehicle to erroneously steer into the opposite lane of oncoming traffic. The cause of the failure was not yet determined. The vehicle was not repaired. The failure mileage was 5,555.",
+        "vin": "4T1C11AK5RU"
+      },
+      {
+        "components": "UNKNOWN OR OTHER,FORWARD COLLISION AVOIDANCE",
+        "crash": true,
+        "dateComplaintFiled": "12/13/2025",
+        "dateOfIncident": "11/03/2025",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11704882,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "I'm writing this for my father because he might not have the technical capacity to do this. He is [XXX]  old. He bought a car last year brand new from Toyota. It is a Hybrid Camry that has some options that allow the car to follow traffic, lane keep etc. On [XXX] he had a Hybrid System Malfunction that caused the car to accelerate while at a traffic light ready to turn left. The acceleration caused his car to collide with the car in front of him. He tried to press the brakes but was not able to do it fast enough. The car in front had no damage. His car has a lot of damage. The other driver drove off. His car was damaged so much that it was not drivable. There was radiator fluid on the road. This was on [XXX]. He took the car in immediately after back to the Toyota dealership. The car is still there. It has been almost 40 days now with no resolution. No car, no rental. The dealership is saying Toyota (the headquarters has to deal with it), and Toyota did a 3rd party inspection on Nov 11, 2025. And now they are saying they will do another Toyota inspection between 30 and 45 business days from the initial inspection. So that takes us into mid January 2026 with my dad stranded with no car or having to uber or pay out of pocket to rent a car. On top of that, the dealership now has told my dad he has to get the car off their lot or start accumulating fees. They performed an EDR report. Attachin below. I am also attaching several pictures of the error messages I got including proximity notification system malfunction. And other documents.  INFORMATION REDACTED PURSUANT TO THE FREEDOM OF INFORMATION ACT (FOIA), 5 U.S.C. 552(B)(6)",
+        "vin": "4T1C31AK7RU"
+      },
+      {
+        "components": "EXTERIOR LIGHTING",
+        "crash": false,
+        "dateComplaintFiled": "12/01/2025",
+        "dateOfIncident": "01/20/2024",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11702234,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The headlights do not project far enough down the road making it difficult to see at night. It almost appears as if the headlights are pointing down. This is a hugh safety issue. I brought my car in to the dealer and was told that my headlights match all other 2024 camry's and there is nothing that can be done unless Toyota issues a safety recall. I have researched this issue and found many complaints online.",
+        "vin": "4t1k31ak0ru"
+      },
+      {
+        "components": "TIRES",
+        "crash": false,
+        "dateComplaintFiled": "11/24/2025",
+        "dateOfIncident": "11/22/2025",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11701152,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          },
+          {
+            "manufacturer": "Bridgestone Americas Tire Operations",
+            "productMake": "FIRESTONE",
+            "productModel": "FT140",
+            "productYear": "9999",
+            "size": "205/55R17",
+            "type": "Tire"
+          }
+        ],
+        "summary": "The contact owns a 2024 Toyota Camry equipped with a Firestone FT140: Tire Size 205/65R16/95H. The contact stated that when they went to their vehicle, they noticed that the rear driver's side tire, which had recently been rotated from the front of the vehicle, was bulging outward near the rim. The contact stated that the tire was the original tire. The vehicle was not taken to the dealer. The tire was not repaired or replaced. The manufacturer was not made aware of the failure.  The failure mileage was approximately 14,893.",
+        "vin": "4T1H31AKXRU"
+      },
+      {
+        "components": "UNKNOWN OR OTHER",
+        "crash": false,
+        "dateComplaintFiled": "09/10/2025",
+        "dateOfIncident": "09/05/2025",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11686431,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "Rear camera is not aligned off by 8 inches. This is a safety hazard potential damage accident or loss of life please investigate. Dealership said nothing they can do until a recall is issued. Dealership hit bumper on routine service says nothing sure what happened",
+        "vin": "4T1K31AK9RU"
+      },
+      {
+        "components": "AIR BAGS",
+        "crash": true,
+        "dateComplaintFiled": "06/10/2025",
+        "dateOfIncident": "10/31/2021",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 1,
+        "odiNumber": 11665972,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The contact owned a 2024 Toyota Camry. The contact stated that while driving approximately 10 mph on the last lane during traffic, and depressed the brake pedal when another vehicle suddenly rear-ended their vehicle, causing them to rear-end the vehicle in front. The vehicle that rear-ended the contact was also rear-ended as a result of the crash, causing a second impact from the rear to the contact's vehicle. As a result, the contact's vehicle rear-ended the vehicle in front a second time. The incident involved 6 vehicles in total. The air bags failed to deploy. The contact received back injuries, and medical attention was sought. The contact did not receive reports that any other persons were injured. A police report was filed. The vehicle was able to be driven to the residency, but once parked, an unknown warning flashed on the instrument panel. The vehicle was inoperable. The vehicle was towed to the dealer, who, after inspecting the damage on the vehicle, determined that the vehicle was not worth being repaired, especially due to the extensive damage done to its front-end. The vehicle was 80% damaged and therefore considered totaled. The manufacturer was not informed of the failure. The failure mileage was  22,412.",
+        "vin": "4T1KZ1AK1RU"
+      },
+      {
+        "components": "SEAT BELTS",
+        "crash": false,
+        "dateComplaintFiled": "04/21/2025",
+        "dateOfIncident": "04/20/2025",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11655730,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The seat belt on the right side in the second row failed to work.  My son-in-law was sitting in that position when I, who was driving, began to proceed through an intersection when I thought  the light had turned green.  When I realized I was wrong, I slammed on the brakes.  His seatbelt did not arrest his forward movement, and he hit the back of the right front passenger seat.  Thank goodness I had only been going about 5 mph.  Also, the belt did not retract afterwards.  For the remaining two blocks of our trip, he had a few feet of slack seat belt in front of him.    I have not yet reported the issue to Toyota.",
+        "vin": "4T1F31AK7RU"
+      },
+      {
+        "components": "POWER TRAIN",
+        "crash": false,
+        "dateComplaintFiled": "03/31/2025",
+        "dateOfIncident": "08/01/2024",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11651845,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The vehicle allows the engine to be turned off, key removed, while the vehicle is still in drive with no warning lights or sounds. I have tested and the vehicle can roll away. Complained to the toyota dealership and they said the service tech consulted with toyota headquarters and determined no fix was possible because this is normal function of the the vehicle. However, this is a concerning safety hazard because the vehicle can roll. But also, is against the standards. Safety Standard (FMVSS) No. 114, Theft Protection and Rollaway Prevention, mandates that vehicles with an automatic transmission and a \"park\" position must have a key-locking system that prevents key removal unless the transmission is locked in \"park\" or becomes locked in \"park\" as a direct result of removing the key.",
+        "vin": "4T1C11AK1RU"
+      },
+      {
+        "components": "UNKNOWN OR OTHER",
+        "crash": false,
+        "dateComplaintFiled": "03/12/2025",
+        "dateOfIncident": "02/28/2025",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11647928,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The sunroof on my Camry would not close. I took it to Toyota in were they determined that the cables bound up in the track and the only fix was a new roof assembly. This is a safety risk because if the sunroof cannot close it allows the vehicle to be susceptible to outdoor elements as well as safety issues regarding theft. The problem was seen and confirmed by the Toyota dealership, in where they replaced the roof assembly in its entirety under warranty. There were no warning lights that were triggered by the roof become inoperable. They appeared the day I took it in to get serviced, February 28, 2025. The vehicle has only been inspected by the Toyota Dealership Service Center. We were told that there is no remedy to this issue, and that frequent use will ultimately lead to the roof assembly needing to be replaced again. A cost of $10,000 that was luckily covered under warranty. This is an insane amount of money, and the resolution of \"don't use your sunroof\" is laughable. When you purchase a car, it is to be able to use it in it's entirety. If I didn't want to use a sunroof, I would have purchase one with one. The dealership said they were not going to submit this as a possible recall.",
+        "vin": null
+      },
+      {
+        "components": "AIR BAGS,STRUCTURE,ENGINE",
+        "crash": false,
+        "dateComplaintFiled": "12/28/2024",
+        "dateOfIncident": "01/06/2024",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11632813,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The dealership and manufacturer will not provide mco on the vehicle they sold me as new. I think they\u2019re title cloning or washing and committing odometer fraud. They don\u2019t submit to the dmv actual details of make model",
+        "vin": "4T1C11AK1RU"
+      },
+      {
+        "components": "POWER TRAIN,VEHICLE SPEED CONTROL,ENGINE",
+        "crash": false,
+        "dateComplaintFiled": "12/08/2024",
+        "dateOfIncident": "03/08/2024",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11629544,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "vehicle does not always respond when the gas pedal is pushed. the engine revs and rpms increase, but gears don't catch. merging onto highways, or making turns into traffic are terrifying as i'm not sure if the car will go.",
+        "vin": "4T1C11AK1RU"
+      },
+      {
+        "components": "SUSPENSION,STRUCTURE,UNKNOWN OR OTHER",
+        "crash": false,
+        "dateComplaintFiled": "12/08/2024",
+        "dateOfIncident": "11/08/2024",
+        "fire": false,
+        "manufacturer": "Toyota Motor Corporation",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11629548,
+        "products": [
+          {
+            "manufacturer": "Toyota Motor Corporation",
+            "productMake": "TOYOTA",
+            "productModel": "CAMRY",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "when in motion, the backseat windows can be lowered and the entire car is subject to the loudest WOOFWOOFWOOF combined with shaking, and excessive vibrating",
+        "vin": "4T1C11AK1RU"
+      }
+    ],
+    "make": "Toyota",
+    "model": "Camry",
+    "recall_count": 1,
+    "recalls": [
+      {
+        "Component": "SEATS",
+        "Consequence": "A head restraint bracket that is insufficiently welded may not properly restrain an occupant during a crash, increasing the risk of injury.",
+        "Make": "TOYOTA",
+        "Manufacturer": "Toyota Motor Engineering & Manufacturing",
+        "Model": "CAMRY",
+        "ModelYear": "2024",
+        "NHTSACampaignNumber": "24V128000",
+        "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153), or go to www.nhtsa.gov.",
+        "Remedy": "Dealers will replace the 60% rear seat-back frame sub-assembly, free of charge.  Owner notification letters were mailed April 19, 2024.  Owners may contact Toyota customer service at 1-800-331-4331.  Toyota's numbers for this recall are 24TB04 and 24TA04.",
+        "ReportReceivedDate": "21/02/2024",
+        "Summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023-2024 Camry and Camry Hybrid vehicles. The second-row center and right-side seats may have insufficiently welded head restraint brackets.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 202, \"Head Restraints.\"",
+        "overTheAirUpdate": false,
+        "parkIt": false,
+        "parkOutSide": false
+      }
+    ],
+    "source_lineage": [
+      "NHTSA recalls",
+      "NHTSA complaints"
+    ],
+    "vehicle_key": "2024-toyota-camry",
+    "year": 2024
+  },
+  {
+    "complaint_count": 0,
+    "complaints_sample": [],
+    "make": "Honda",
+    "model": "Accord",
+    "recall_count": 3,
+    "recalls": [
+      {
+        "Component": "SEAT BELTS:FRONT",
+        "Consequence": "A seat belt pretensioner missing a rivet will not properly restrain the occupant, increasing the risk of injury during a crash.",
+        "Make": "HONDA",
+        "Manufacturer": "Honda (American Honda Motor Co.)",
+        "Model": "ACCORD",
+        "ModelYear": "2024",
+        "NHTSACampaignNumber": "23V782000",
+        "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153), or go to www.nhtsa.gov.",
+        "Remedy": "Dealers will inspect and replace the seat belt pretensioner assemblies as necessary, free of charge.  Owner notification letters were mailed January 8, 2024.  Owners may contact Honda customer service at 1-888-234-2138.  Honda's numbers for this recall are MG7 and NG5.",
+        "ReportReceivedDate": "21/11/2023",
+        "Summary": "Honda (American Honda Motor Co.) is recalling certain 2023-2024 Accord and HR-V vehicles.  The front seat belt pretensioners may be missing the rivet that secures the quick connector and wire plate.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard numbers 208, \"Occupant Crash Protection,\" 209, \"Seat Belt Assembles,\" and 210, \"Seat Belt Assembly Anchorages.\"",
+        "overTheAirUpdate": false,
+        "parkIt": false,
+        "parkOutSide": false
+      },
+      {
+        "Component": "FUEL SYSTEM, GASOLINE:DELIVERY:FUEL PUMP",
+        "Consequence": "A fuel leak in the presence of an ignition source can increase the risk of a fire.",
+        "Make": "HONDA",
+        "Manufacturer": "Honda (American Honda Motor Co.)",
+        "Model": "ACCORD",
+        "ModelYear": "2024",
+        "NHTSACampaignNumber": "24V763000",
+        "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153) or go to nhtsa.gov.",
+        "Remedy": "Dealers will inspect and replace the high-pressure fuel pump as necessary, free of charge.  Owner letters were mailed February 20, 2025.  Owners may contact Honda customer service at 1-888-234-2138.  Honda's number for this recall is PJW.",
+        "ReportReceivedDate": "14/10/2024",
+        "Summary": "Honda (American Honda Motor Co.) is recalling certain 2023-2024 Honda Accord, Accord Hybrid, 2023-2025 Honda CR-V Hybrid, and 2025 Honda Civic and Civic Hybrid vehicles.  The high-pressure fuel pump may crack and leak fuel.",
+        "overTheAirUpdate": false,
+        "parkIt": false,
+        "parkOutSide": false
+      },
+      {
+        "Component": "SEATS:CRITICAL FASTENERS",
+        "Consequence": "An unsecured driver's seat may not adequately restrain the driver during a crash, increasing the risk of injury.",
+        "Make": "HONDA",
+        "Manufacturer": "Honda (American Honda Motor Co.)",
+        "Model": "ACCORD",
+        "ModelYear": "2024",
+        "NHTSACampaignNumber": "24V859000",
+        "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153) or go to nhtsa.gov.",
+        "Remedy": "Dealers will replace the driver's seat cushion frame, free of charge.  Owner notification letters were mailed January 6, 2025.  Owners may contact Honda customer service at 1-888-234-2138.",
+        "ReportReceivedDate": "14/11/2024",
+        "Summary": "Honda (American Honda Motor Co.) is recalling certain 2023-2024 Honda Accord, Accord Hybrid, Civic Sedan, Civic Hatchback, Pilot, and 2024 HR-V, Acura Integra and Acura Integra Type S vehicles.  The driver's seat cushion frame may not have been tightened properly, which can result in an unsecured seat.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 207, \"Seating Systems.\"",
+        "overTheAirUpdate": false,
+        "parkIt": false,
+        "parkOutSide": false
+      }
+    ],
+    "source_lineage": [
+      "NHTSA recalls",
+      "NHTSA complaints"
+    ],
+    "vehicle_key": "2024-honda-accord",
+    "year": 2024
+  },
+  {
+    "complaint_count": 39,
+    "complaints_sample": [
+      {
+        "components": "SEATS",
+        "crash": false,
+        "dateComplaintFiled": "06/02/2026",
+        "dateOfIncident": "04/21/2026",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11741526,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "Component/System Failure: Front driver's seatback cover assembly (Nissan Part Number: 87650-9HB2B). The factory structural stitching on the center backrest panel is actively unraveling and separating. The component is available for inspection upon request. \u200b Safety Risk: The seatback cover serves as the structural envelope for the Supplemental Restraint System (SRS) Side-Impact Airbag. Because the structural factory stitching has failed, the engineered tension of the airbag housing unit is compromised. A unravelling cover cannot ensure the precise breakaway path required for the side airbag to deploy correctly. This structural defect poses a severe safety liability, risking delayed deployment, non-deployment, or improper trajectory of a critical safety restraint during a collision.  \u200bInspections by Others & Dealer Confirmation: The physical separation of the stitching was presented to and verified by an authorized manufacturer dealership (Hubler Nissan) on April 21, 2026. The dealership acknowledged the physical failure of the stitching but refused to perform a factory-certified repair. Nissan's warranty claims the restraint system is covered for 60,000 miles, yet the dealership officially advised me to take the vehicle to a third-party, non-certified local shop (\"Dr. Vinyl\") to repair the structural housing of an active explosive device. This creates an unacceptable safety liability for both the vehicle occupants and Nissan. \u200b Warning Lamps & Prior History: No active dashboard SRS warning lamps are illuminated, as the fault is a physical structural breakdown rather than an electrical failure. The issue first appeared prior to 36,000 miles and continues to progressively worsen.",
+        "vin": "1N4BL4EV9RN"
+      },
+      {
+        "components": "VISIBILITY/WIPER",
+        "crash": false,
+        "dateComplaintFiled": "06/02/2026",
+        "dateOfIncident": "05/29/2026",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11741615,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "I came home to the glass shattered on the rear windshield of the car.  It was buckled up but in pieces. Some of the class has been removed.  If driving and this happened it could have caused an accident.  Called dealer they said to file a case with Nissan",
+        "vin": "1N4BL4DV3RN"
+      },
+      {
+        "components": "BACK OVER PREVENTION",
+        "crash": false,
+        "dateComplaintFiled": "05/14/2026",
+        "dateOfIncident": "08/01/2025",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11737880,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "When the vehicle is put in reverse, the screen for the rear camera goes completely blank. This is a known defect with many Nissan vehicles, to which Nissan has issued numerous recalls to address this exact issue. However, the year, make, and model of my vehicle has not been included in any of Nissan\u2019s recalls.",
+        "vin": "1n4bl4ew2rn"
+      },
+      {
+        "components": "SEATS",
+        "crash": false,
+        "dateComplaintFiled": "04/16/2026",
+        "dateOfIncident": "04/11/2026",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 1,
+        "odiNumber": 11731594,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The contact owns a 2024 Nissan Altima. The contact stated that while driving at 65 MPH, the contact received third-degree burns to the buttocks from the driver\u2019s side seat warmer. The contact was in a wheelchair due to the burns, and medical attention was required. A dealer was contacted and requested to open the vehicle seats. The vehicle was not taken to an independent mechanic or dealer to be diagnosed or repaired. The manufacturer was not notified of the failure. The approximate failure mileage was 15,073.",
+        "vin": "1N4BL4CW7RN"
+      },
+      {
+        "components": "FORWARD COLLISION AVOIDANCE",
+        "crash": false,
+        "dateComplaintFiled": "04/13/2026",
+        "dateOfIncident": "04/06/2026",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11730742,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The contact owns a 2024 Nissan Altima. The contact stated that while her daughter was driving at undisclosed speeds, the brakes erroneously activated, and the vehicle felt as if it was sliding while driving in the rain. The Forward Collision Avoidance warning light was illuminated. The local dealer was not contacted. The vehicle was not diagnosed or repaired. The manufacturer was contacted, but no assistance was provided due to the address. The failure mileage was unknown.",
+        "vin": "1N4BL4DV8RN"
+      },
+      {
+        "components": "SERVICE BRAKES,FORWARD COLLISION AVOIDANCE",
+        "crash": true,
+        "dateComplaintFiled": "03/09/2026",
+        "dateOfIncident": "02/02/2025",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11723152,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The vehicle was unknowingly purchased with an improperly assembled braking system from which is formally known as Koeppel Nissan. The braking assembly failed during operation, resulting in loss of proper braking capability and causing a collision. The braking failure created a serious safety risk to the myself (the driver) and others on the roadway.  There were no warning lights, dashboard messages, or other indicators prior to the braking failure.  The issue with the braking assembly was not identified at the time of purchase and when the vehicle was returned to Koeppel Nissan to have cosmetic damages fixed. A request was made to thoroughly check of the braking system. After repairs, Koeppel Nissan assured there were no issues with braking system.  It was discovered months afterward by Thruway Nissan dealership that the rear rotor pads were mismatched and the driver rear pad was installed upside down. The issue was viewed by a Thruway Nissan service technician, who identified the improper braking assembly.  The vehicle has not yet been inspected by Nissan Motor Corporation Consumer Affairs for this issue but has been reported.   The vehicle and the braking system components are available for inspection upon request.",
+        "vin": "1N4BL4CW0RN"
+      },
+      {
+        "components": "ELECTRICAL SYSTEM",
+        "crash": false,
+        "dateComplaintFiled": "03/09/2026",
+        "dateOfIncident": "01/02/2026",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11723155,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The driver\u2019s seat heater malfunctioned and produced excessive heat while activated during normal vehicle operation. The heat became extremely intense at a low temperature and resulted in burns to the driver\u2019s midsection, lower back, and upper buttocks.  I, the driver sustained physical injuries including burning sensations, skin irritation, and visible discoloration marks in the affected areas. The excessive heat occurred without warning and created a safety hazard to the driver while operating the vehicle.  There were no warning lights, messages, or alerts indicating a problem with the seat heating system prior to the incident.  The vehicle has not yet been inspected by Nissan Motor Corporation Consumer Affairs. An inspection appointment originally scheduled for February 24, 2026 was rescheduled to March 12, 2026.  The vehicle and seat heating components are available for inspection upon request.",
+        "vin": "1N4BL4CW0RN"
+      },
+      {
+        "components": "STRUCTURE,WHEELS",
+        "crash": false,
+        "dateComplaintFiled": "03/02/2026",
+        "dateOfIncident": "03/01/2026",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11721602,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "Yesterday at around 9:10 AM I was driving home southbound on the New Jersey Parkway around exit 89. It was a clear day. It was about 43\u00b0, the sun was out. I was doing the speed limit which was 65 mph. I heard a loud bang and then my moonroof spontaneously exploded and all of the glass fell on me and in the car, luckily I was not hurt. I leased this vehicle a little over two years ago. Ever since I have driven it, I have stated to the dealership in writing and on the phone that I feel it is not right and unsafe. I have had three Popped tires in under a year , granted they were from potholes, but I have been complaining about the tires. I have said repeatedly they don\u2019t feel right there is something wrong with them and they\u2019re not even safe for the road because if you hit anything, it immediately pops out the side wall. They are clearly too thin, and not safe for driving even locally. There is a class action lawsuit against Nissan for spontaneous moonroof explosions and there are tons of people talking about online the inadequacies of the Bridgestone tires on the 2024 Nissan Altima.",
+        "vin": "1N4BL4CV2RN"
+      },
+      {
+        "components": "SEAT BELTS,STRUCTURE,SEATS",
+        "crash": false,
+        "dateComplaintFiled": "02/10/2026",
+        "dateOfIncident": "03/04/2024",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11717034,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "On [XXX] I purchased a brand-new 2024 Nissan Altima SR from Vaden Nissan located at 10421 Abercorn Street, Savannah, GA 31419, Phone 912-920-5600; with approximately 25 miles on the odometer. On the day of purchase, the vehicle emitted a noticeable mold odor inside the cabin.  The vehicle was returned to the dealership on March 11, 2024, due to the mold odor. It was again returned on March 13, 2024, after water was discovered inside the trunk area of the vehicle.  At the time of sale and shortly thereafter, water was present inside the trunk area, and the vehicle continued to exhibit water intrusion. The water intrusion appears to be associated with defective weatherstripping or sealing, which allowed moisture to enter the vehicle.   On March 19, 2024, the dealership returned the vehicle to me with visible mold present inside the vehicle. The mold condition was observable at the time it was returned to consumer use. The vehicle was not professionally remediated for mold contaminated before being released back to consumer possession.  A professional mold inspection later identified over 100,000 mold spores and at least ten (10) different types of mold inside the vehicle.  Although the source of water intrusion was reportedly repaired on October 25, 2024, the vehicle remains inoperative and unsafe due to mold contamination. The mold condition persists despite repair attempts.  I remain in possession of the vehicle, which cannot be safely driven or occupied.  The manufacturer was notified of the water intrusion and mold contamination; however, the safety issue remains unresolved.  I respectfully request that NHTSA review this matter to determine whether the water intrusion and resulting mold contamination present a broader safety concern and whether the handling and return of the vehicle to consumer use was appropriate given the visible mold condition.INFORMATION REDACTED PURSUANT TO THE FREEDOM OF INFORMATION ACT (FOIA), 5 U.S.C. 552(B)(6)",
+        "vin": "1N4AL4CV5RN"
+      },
+      {
+        "components": "ELECTRICAL SYSTEM,SERVICE BRAKES,ENGINE",
+        "crash": false,
+        "dateComplaintFiled": "01/24/2026",
+        "dateOfIncident": "01/24/2026",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11713144,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "MY 2024 Nissan Altima, with approximately 13,000 miles stalled while driving in 10 degree Fahrenheit weather with snow on the road. My speed was around 45 MPH. The vehicle immediately stalled and all the lights on the dashboard went on. The warning flashed something about an engine error. The brakes seized up while in snowy weather and with cars very close behind me. Easily could have caused an accident and was a pretty scary event. The car is maintained well and have very low mileage and is taken care of well. I slowed down and then another error screen popped up saying to immediately take care for service. While I was attempted to slow down with brake pedal super hard to push; I attempted to put car in neutral with my hazard lights on by now. Car started again while I was coasting about 20 mph, with engine light showing. I immediately took it to the closest dealership to me for service and left it there. This is completely unacceptable behavior for a new car of this type and I never experience anything ever like this with my old 2012 Nissan Altima. This could have caused a very bad accident had I not been driving and my wife or something else not as calm as me were to be driving. I suggest investigating this because I have read about recalls for this type of thing on previous models of Nissans. Currently vehicle is parked at dealership for service on 1-24-2026.",
+        "vin": "1N4BL4BV2RN"
+      },
+      {
+        "components": "POWER TRAIN,ENGINE",
+        "crash": false,
+        "dateComplaintFiled": "12/06/2025",
+        "dateOfIncident": "11/22/2025",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11703430,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "Problems with the engine and transmission.",
+        "vin": "1N4BL4CV9RN"
+      },
+      {
+        "components": "SERVICE BRAKES,ENGINE",
+        "crash": true,
+        "dateComplaintFiled": "12/04/2025",
+        "dateOfIncident": "11/26/2025",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11702955,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "This incident happened twice in one week first with 2023 Nissan Sentra then replaced with a 2024 Nissan Altima both rented from Enterprise. I was traveling down the street from my house, a two-lane, steep hillside road, which I\u2019ve traveled up and down for 30 years. I stopped behind a parked car on the right side of the road to let another car come up the hill and pass by before I continued down.   As I continued down the hill, the car just began to accelerate and I could not stop it, I tried to break, but no response and the car kept accelerating for about 50 feet before crashing into.  the granite hillside, lifting the car so it landed perpendicular to the road, setting off all airbags and blocking all traffic completely. Thankfully there was no other damage to other cars, homes or people, which was a minor miracle.To reach such an impact speed in such short distance suggests some kind of mechanical failure.  My insurance paid for a replacement rental, a 2024 Altima and on my first drive down the hill, in the exact same spot, the steepest of the road, the exact thing happened, rapid acceleration and no breaks.",
+        "vin": "1N4BL4DV8RN"
+      },
+      {
+        "components": "BACK OVER PREVENTION",
+        "crash": false,
+        "dateComplaintFiled": "11/01/2025",
+        "dateOfIncident": "09/02/2025",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11696924,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The rear back up camera will go blank at times, or it will display in pink or orange.  It is not reliable as sometimes it works and other times it does not.",
+        "vin": "1N4BL4EW8RN"
+      },
+      {
+        "components": "UNKNOWN OR OTHER,ENGINE",
+        "crash": false,
+        "dateComplaintFiled": "09/30/2025",
+        "dateOfIncident": "09/21/2025",
+        "fire": true,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11690465,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "Driving on the freeway and I noticed smoke coming from under the hood so I pulled over and didn't know what caused the fire",
+        "vin": "1N4BL4BV2RN"
+      },
+      {
+        "components": "TIRES",
+        "crash": false,
+        "dateComplaintFiled": "09/28/2025",
+        "dateOfIncident": "06/03/2025",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11690138,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          },
+          {
+            "manufacturer": "Hankook Tire America Corp.",
+            "productMake": "HANKOOK",
+            "productModel": "KINERGY GT",
+            "productYear": "9999",
+            "size": "235/50R19H",
+            "type": "Tire"
+          }
+        ],
+        "summary": "The tire got only 20000 miles the first tire got bubble the  other 3 tire after 5000 miles got bubble to on the sidewall. The date on the tire is 0324 . The tire look brand new. But the problem with the side wall looks like air got between the layers of the tire.",
+        "vin": "1N4BL4EW2RN"
+      },
+      {
+        "components": "STEERING",
+        "crash": false,
+        "dateComplaintFiled": "09/06/2025",
+        "dateOfIncident": "08/19/2025",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11685504,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "Just purchased a pre-owned 2024 Nissan Altima SR mileage 23637. Driving home from the dealership, steering wheel had intermittent vibration which continues to this day. Brought to dealership on September 3, 2025 and they were unable to duplicate problem at that time. Rescheduled new appointment to re-evaluate problem for September 11, 2025. Our safety is compromised by the strong possibility of the collapse of the steering wheel while driving as other recalled Altima cars in 2024 models. Trying to prevent a potential accident and loss of life.  Respectfully, concerned driver",
+        "vin": "1N4BL4CW2RN"
+      },
+      {
+        "components": "SEAT BELTS,SEATS",
+        "crash": false,
+        "dateComplaintFiled": "07/07/2025",
+        "dateOfIncident": "04/12/2025",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11671783,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "Rear seatbelt sensors in my 2024 Nissan Altima repeatedly beep and show an unbuckled warning, even when the back seat is unoccupied and with zero belongings. This started around 2 months ago. This causes a distraction while driving and may indicate a malfunctioning occupant detection system.",
+        "vin": "1N4BL4CV9RN"
+      },
+      {
+        "components": "STRUCTURE",
+        "crash": false,
+        "dateComplaintFiled": "06/04/2025",
+        "dateOfIncident": "03/01/2025",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11664855,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The contact owns a 2024 Nissan Altima. The contact stated that on several occasions while the vehicle was parked, the contact observed water draining from the driver\u2019s side door when the door was opened. The vehicle was taken to a dealer where it was diagnosed that the there was a leak in the driver's rear seat through the seat belt and possible the door weld body. The contact stated that the carpet floor, front spacer, and trim assembly needed to be replaced. The vehicle was repaired but the failure persisted. The manufacturer was notified of the failure. The failure mileage was unknown.",
+        "vin": "1N4BL4CV2RN"
+      },
+      {
+        "components": "STEERING,SUSPENSION",
+        "crash": false,
+        "dateComplaintFiled": "05/16/2025",
+        "dateOfIncident": "05/16/2025",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11661441,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "I have a 2024 Nissan Altima and I have having a problem when I turn that there is a click on the a passenger side.  Before I go to the car shop, I believe this may be the recall the was issued for certain vehicles and I would like my car reviewed for the recall.  Please advise how I can how my car looked at for the recall.  [XXX] , Raleigh NC [XXX]  INFORMATION REDACTED PURSUANT TO THE FREEDOM OF INFORMATION ACT (FOIA), 5 U.S.C. 552(B)(6)",
+        "vin": "1N4BL4DV2RN"
+      },
+      {
+        "components": "AIR BAGS",
+        "crash": true,
+        "dateComplaintFiled": "05/13/2025",
+        "dateOfIncident": "05/08/2025",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11660779,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "On [XXX], I was involved in a major accident while driving my 2024 Nissan Altima SV. I was traveling at approximately 20 mph when another vehicle hit my vehicle from front right coming at a speed of not less than 80 mph. The impact was significant enough that it totaled my car. The accident took place near [XXX] .   Despite the severity of the collision, none of the airbags deployed\u2014including the front and side curtain airbags. I and front passenger were wearing seatbelts at the time. The lack of airbag deployment in a crash of this magnitude presents a serious safety concern and a potential defect in the SRS.   The vehicle is still under its original factory warranty, and there were no warning lights or prior faults reported in the airbag system before the crash. This raises serious concerns about the reliability of the vehicle\u2019s safety systems. It is still not yet inspected by Nissan yet.   I\u2019m reporting this in the interest of public safety and to urge investigation into the possibility of a defective airbag system in this vehicle. I am also in communication with Nissan, for this. I believe this matter deserves full investigation and potential recall action if other vehicles may be affected. INFORMATION REDACTED PURSUANT TO THE FREEDOM OF INFORMATION ACT (FOIA), 5 U.S.C. 552(B)(6)",
+        "vin": "1N4BL4DV7RN"
+      },
+      {
+        "components": "STEERING,UNKNOWN OR OTHER,FUEL/PROPULSION SYSTEM",
+        "crash": false,
+        "dateComplaintFiled": "02/27/2025",
+        "dateOfIncident": "08/01/2024",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11645313,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "When I first start the car the engine revs and the tachometer or the RPM reader stays above 2 while reving for over a minute which is too long.   The needle eventually goes to 1 but it seems like when I change gears to drive it \"hits hard\" then almost skids out and almost glides at times.  It doesn't happen every single time but it happens often enough where I don't feel safe driving.  The steering when I back out of a space also feels like it is \"skipping\".  I don't know how to really describe it but it is worrisome",
+        "vin": "1N4BL4DV0RN"
+      },
+      {
+        "components": "UNKNOWN OR OTHER",
+        "crash": false,
+        "dateComplaintFiled": "01/08/2025",
+        "dateOfIncident": "01/07/2025",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11634995,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "Yesterday, halfway through the freeway, I stopped speeding up and the troubleshooting lights turned on at the CVT at Lus from Check Engine, I was able to step aside and the transmission box stopped working and I had to request towing service to the dealership and today they called me to tell me they need to replace the transmission.",
+        "vin": "1N4BL4CW3RN"
+      },
+      {
+        "components": "STEERING",
+        "crash": true,
+        "dateComplaintFiled": "12/23/2024",
+        "dateOfIncident": "12/14/2024",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 1,
+        "odiNumber": 11632195,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "Steering becomes tight and \u201cfeels to lock up\u201d with no control. Happened 2 times previously, 3rd time resulted in a crash.",
+        "vin": "1N4BL4CV6RN"
+      },
+      {
+        "components": "TIRES",
+        "crash": false,
+        "dateComplaintFiled": "12/09/2024",
+        "dateOfIncident": "12/09/2024",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11629796,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          },
+          {
+            "manufacturer": "UNKNOWN MANUFACTURER",
+            "productMake": "UNKNOWN",
+            "productModel": "UNKNOWN",
+            "productYear": "9999",
+            "size": null,
+            "type": "Tire"
+          }
+        ],
+        "summary": "Small hair leak from side wall of back passenger tire",
+        "vin": "1N4BL4DV7RN"
+      },
+      {
+        "components": "UNKNOWN OR OTHER",
+        "crash": false,
+        "dateComplaintFiled": "12/01/2024",
+        "dateOfIncident": "11/07/2024",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11628161,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The sound of the horn is so low/faint that it can be barely be heard which can ultimately lead to a \u201cmajor\u201d accident.  I implore you to issue a recall in order for the manufacturer to replace the inferior horns.",
+        "vin": "1N4BL4CV5RN"
+      }
+    ],
+    "make": "Nissan",
+    "model": "Altima",
+    "recall_count": 1,
+    "recalls": [
+      {
+        "Component": "STEERING:RACK AND PINION",
+        "Consequence": "A loss of steering control or steering lock-up can increase the risk of a crash.",
+        "Make": "NISSAN",
+        "Manufacturer": "Nissan North America, Inc.",
+        "Model": "ALTIMA",
+        "ModelYear": "2024",
+        "NHTSACampaignNumber": "23V882000",
+        "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153), or go to www.nhtsa.gov.",
+        "Remedy": "Dealers will replace the steering gear assembly, free of charge.  Owner notification letters were mailed February 9, 2024.  Owners may contact Nissan customer service at 1-800-867-7669.  Nissan's number for this recall is PC997.",
+        "ReportReceivedDate": "21/12/2023",
+        "Summary": "Nissan North America, Inc. (Nissan) is recalling certain 2024 Altima vehicles.  The bolts connecting the electronic power steering unit to the steering rack may loosen, resulting in a loss of steering control or steering lock-up.",
+        "overTheAirUpdate": false,
+        "parkIt": false,
+        "parkOutSide": false
+      }
+    ],
+    "source_lineage": [
+      "NHTSA recalls",
+      "NHTSA complaints"
+    ],
+    "vehicle_key": "2024-nissan-altima",
+    "year": 2024
+  },
+  {
+    "complaint_count": 2,
+    "complaints_sample": [
+      {
+        "components": "EQUIPMENT",
+        "crash": false,
+        "dateComplaintFiled": "10/21/2024",
+        "dateOfIncident": "10/21/2024",
+        "fire": false,
+        "manufacturer": "Subaru of America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11621051,
+        "products": [
+          {
+            "manufacturer": "Subaru of America, Inc.",
+            "productMake": "SUBARU",
+            "productModel": "OUTBACK",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The contact owns a 2024 Subaru Outback. The contact stated that after the purchase of the vehicle, the dealer informed the contact to schedule an appointment to install the trailer hitch harness. The contact was informed by the dealer that the vehicle could tow a capacity of 3,500 lbs. The contact wanted to attach a camper to the trailer hitch. The contact was then informed by the dealer when the dealer attempted to install the hitch harness that the vehicle did not have any trailer brakes to which the tow harness could not be installed. The vehicle was not diagnosed or repaired. The manufacturer was made aware of the failure and informed the contact that the dealer would not install the trailer brakes and referred the contact to an independent mechanic for further assistance. The approximate failure mileage was 3,395.",
+        "vin": "4S4BTGUD5R3"
+      },
+      {
+        "components": "VISIBILITY/WIPER",
+        "crash": false,
+        "dateComplaintFiled": "05/27/2023",
+        "dateOfIncident": "05/27/2023",
+        "fire": false,
+        "manufacturer": "Subaru of America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11524134,
+        "products": [
+          {
+            "manufacturer": "Subaru of America, Inc.",
+            "productMake": "SUBARU",
+            "productModel": "OUTBACK",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The moon roof shattered.  Have not even had the vehicle two days yet.  It was fine yesterday (5/26/2023).  Went out this afternoon (5/27/2023) and found the moon roof completely shattered and fractured.  There is a hole near the rear center and fractures covering the entire moon roof window.  We had not even operated the moon roof.  This vehicle has less than 100 miles on it.  Called the dealership and was told to call my insurance company because I could not prove it was caused by a defect.",
+        "vin": "4S4BTGLDXR3"
+      }
+    ],
+    "make": "Subaru",
+    "model": "Outback",
+    "recall_count": 0,
+    "recalls": [],
+    "source_lineage": [
+      "NHTSA recalls",
+      "NHTSA complaints"
+    ],
+    "vehicle_key": "2024-subaru-outback",
+    "year": 2024
+  },
+  {
+    "complaint_count": 52,
+    "complaints_sample": [
+      {
+        "components": "STEERING,ELECTRICAL SYSTEM,EXTERIOR LIGHTING",
+        "crash": false,
+        "dateComplaintFiled": "06/08/2026",
+        "dateOfIncident": "05/08/2026",
+        "fire": false,
+        "manufacturer": "Hyundai Motor America",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11742737,
+        "products": [
+          {
+            "manufacturer": "Hyundai Motor America",
+            "productMake": "HYUNDAI",
+            "productModel": "ELANTRA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The contact owns a 2024 Hyundai Elantra. The contact stated that while driving 40 MPH, the tachometer, the odometer, and the power steering became inoperable, nearly causing the contact to drive off the road. Additionally, the turn signal lights were not functioning. All the warning lights were illuminated after the failure. The vehicle was taken to the local dealer, who was unable to duplicate the failure after a 100-mile test drive and returned the vehicle unrepaired. The failure persisted, requiring an AAA tow back to the dealer, who again failed to duplicate the failure during a 3-mile test drive. An independent mechanic informed the contact that the diagnostic trouble codes needed to be reset with a vehicle scanner. The vehicle was not repaired. The failure mileage was approximately 21,000.",
+        "vin": "KMHLS4DG0RU"
+      },
+      {
+        "components": "POWER TRAIN,ENGINE",
+        "crash": false,
+        "dateComplaintFiled": "06/02/2026",
+        "dateOfIncident": "03/25/2026",
+        "fire": false,
+        "manufacturer": "Hyundai Motor America",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11741490,
+        "products": [
+          {
+            "manufacturer": "Hyundai Motor America",
+            "productMake": "HYUNDAI",
+            "productModel": "ELANTRA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The contact owns a 2024 Hyundai Elantra.    The contact stated that while driving, check engine light illuminated, with a loss of power when accelerating. The vehicle was taken to the dealer where it was diagnosed with power train failure and received diagnostic code  P040100.  The vehicle was repaired; however, the issue persisted.  The vehicle was returned to the dealer multiple times but still continued  The manufacturer was notified of the failure.  The approximate failure mileage was 43,000.",
+        "vin": "KMHLM4DG9RU"
+      },
+      {
+        "components": "UNKNOWN OR OTHER",
+        "crash": false,
+        "dateComplaintFiled": "05/19/2026",
+        "dateOfIncident": "05/14/2026",
+        "fire": false,
+        "manufacturer": "Hyundai Motor America",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11738761,
+        "products": [
+          {
+            "manufacturer": "Hyundai Motor America",
+            "productMake": "HYUNDAI",
+            "productModel": "ELANTRA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "While driving on the freeway heard a loud boom and realized that the moonroof on the car had shattered.",
+        "vin": "KMHLR4DF3RU"
+      },
+      {
+        "components": "UNKNOWN OR OTHER",
+        "crash": false,
+        "dateComplaintFiled": "04/28/2026",
+        "dateOfIncident": "10/01/2025",
+        "fire": false,
+        "manufacturer": "Hyundai Motor America",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11734323,
+        "products": [
+          {
+            "manufacturer": "Hyundai Motor America",
+            "productMake": "HYUNDAI",
+            "productModel": "ELANTRA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The vehicle horns worked intermittently during the first year, but don't work at all now. When the alarm operates, the lights will flash, but there is no sound from the horns. Based on feedback from owners' forums, there is an issue with the horn relay surface-mounted to the underhood fuse panel.  This requires replacement of the fuse panel. Not having an operational horn is a safety issue for other motorists and me, as well as wildlife.",
+        "vin": "KMHLS4DG5RU"
+      },
+      {
+        "components": "STEERING,WHEELS,SERVICE BRAKES",
+        "crash": false,
+        "dateComplaintFiled": "03/26/2026",
+        "dateOfIncident": "03/23/2026",
+        "fire": false,
+        "manufacturer": "Hyundai Motor America",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11727255,
+        "products": [
+          {
+            "manufacturer": "Hyundai Motor America",
+            "productMake": "HYUNDAI",
+            "productModel": "ELANTRA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The vehicle experienced significant vibration at highway speeds and during braking within the first 6 months of ownership. The issue was confirmed by a dealership, and the rotors were resurfaced as a corrective action.  The problem has now returned, and the rear brakes have worn down to metal-on-metal at approximately 35,000 miles. The rear brake pads are also unevenly worn, while the front brake pads remain in good condition. Multiple service representatives have stated they cannot explain this level of uneven rear brake wear.  The brake defect causes strong vibration that impacts steering control and vehicle stability, especially at highway speeds and while slowing down. This creates a safety concern due to reduced braking performance and loss of consistent vehicle control.  The issue has been confirmed by dealerships, but the root cause has not been identified or properly resolved. No warning lights or alerts were provided prior to the failure.  The vehicle is currently unsafe to drive due to the condition of the brakes.",
+        "vin": "KMHLS4DG8RU"
+      },
+      {
+        "components": "VEHICLE SPEED CONTROL",
+        "crash": false,
+        "dateComplaintFiled": "02/19/2026",
+        "dateOfIncident": "02/08/2026",
+        "fire": false,
+        "manufacturer": "Hyundai Motor America",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11719249,
+        "products": [
+          {
+            "manufacturer": "Hyundai Motor America",
+            "productMake": "HYUNDAI",
+            "productModel": "ELANTRA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "ON FEBUARY 8 TH 2026 WAS DRIVEING ON HIGHWAY AT 65MPH SPEED  AND CAR SUDENLY WAS DROPPING SPEED AND CHECK ENGINE LIGHT CAME ON  CAR WOULD NOT PICK UP SPEED KEPT ON DROPPING  SO I PULLED OVER THE CLOSET PLACE WAS SCARY  IF IT HAD STALLED IN MIDDLE OF HIGHWAY COULD HAVE BEEN IN MAJOR ACCIDENT COULD HAVE BEEN INJURES OR KILLED  LUCKLY WAS ABLE TO PULL OVER AT LOWER SPEED STALLING AT GAS STATION CALLED FOR HELP HUNDAI NEW CAR PURCHASED BRAND NEW  IN 2024  WAS  PROMISED TOWING WILL COME 2 HOUR WENT BUY AND NOW TOW TRUCK AND CALLED AGAIN ONLY TO FIND OUT NO TOW TRUCKS ARE AVAILABLE  I WAS TOLD TOA RRANGE MY OWN TOW TRUCK TO GET REINBURSTMENT  2 HOUR LATER IN SEVERE COLD  IT HAS BEEN  OVER 10 DAYS AND DEALER HAS NOT DIAGONISED  IT SAID THEY ARE BACKED UP I HAVE NO TRANSPORTATION UPON GOOGLING FOUND MANY PEOPLE HAD SAME PROBLEM AND SOME HAD REPEATED PROBLEM AFTER SERVICED  I BELIVE IF YOU CAN HELP  HOPE IT IS NOT A LEMON CAR  I BOUGHT THIS CAR FOR MY SON FOR SAFTEY  FEATURES ONLY TO KNOW THIS IS MORE PROBLEM  NPOT SATIFIED WITH CAR OR SERVICE ATTENTION GIVEN TO ME ALL I GOT IS RUN AROUND AND NO ANSWER AND NO CAR  AND NO LOANER CAR  THANK  YOU VERY MUCH",
+        "vin": "KMHLN4DJXRU"
+      },
+      {
+        "components": "UNKNOWN OR OTHER",
+        "crash": false,
+        "dateComplaintFiled": "02/04/2026",
+        "dateOfIncident": "10/01/2025",
+        "fire": false,
+        "manufacturer": "Hyundai Motor America",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11715702,
+        "products": [
+          {
+            "manufacturer": "Hyundai Motor America",
+            "productMake": "HYUNDAI",
+            "productModel": "ELANTRA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "My Elantra has 25000 miles and has had issues with an inoperative horn. It appears that the horn pad switch/clockspring has an intermittent contact issue. It has progressed to the point where the horn is inoperative now. My vehicle is under factory warranty, so I will need to return the vehicle to the dealership to correct this problem. My goal is to leave a record of the failure of this critical safety device.",
+        "vin": "KMHLS4DG5RU"
+      },
+      {
+        "components": "LANE DEPARTURE",
+        "crash": false,
+        "dateComplaintFiled": "12/30/2025",
+        "dateOfIncident": "12/30/2025",
+        "fire": false,
+        "manufacturer": "Hyundai Motor America",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11707856,
+        "products": [
+          {
+            "manufacturer": "Hyundai Motor America",
+            "productMake": "HYUNDAI",
+            "productModel": "ELANTRA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "This happens frequently and has probably happened at least 6 or 7 times since I purchased the car last month. Digital warning alert appears on dash for no reason saying \u201cConsider Taking a Break\u201d even though i consistently keep my car in my lane. The warning is both distracting and annoying, and there is no way on this vehicle to turn it off.",
+        "vin": "KMHLM4DG6RU"
+      },
+      {
+        "components": "LANE DEPARTURE",
+        "crash": false,
+        "dateComplaintFiled": "12/22/2025",
+        "dateOfIncident": "12/19/2025",
+        "fire": false,
+        "manufacturer": "Hyundai Motor America",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11706638,
+        "products": [
+          {
+            "manufacturer": "Hyundai Motor America",
+            "productMake": "HYUNDAI",
+            "productModel": "ELANTRA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "I randomly get warning lights that my camera is disabled for Lane Departure Warning, Blind Spot Warning, Forward Collision warning, Lane Assist Warning.  Each warning message I get comes one after the other stating CAMERA disabled.   After a few minutes of driving, all the orange lights disappear and it seems to reset itself to normal.  This has happened on three random occassions.  I took it immediately to Hyundai of Bay Ridge but they said they were not able to duplicate the problem.  I also mentioned to them that my dashboard and Infotainment system constantly dims then brightens for no reason whatsoever.  Sometimes, it dims for two seconds, then goes bright again, sometimes it dims for much longer.  This happens everyday and it doesnt matter if it is a bright sunny afternoon or an early morning.  It constantly dims then brightens.  The dealer keeps saying they can't find anything wrong because diagnostics shows everything is ok with their computer. I feel like they are simply sweeping this under the rug because it is a leased vehicle and I am concerned for my safety should I suddenly lose power.",
+        "vin": "KMHLM4DG2RU"
+      },
+      {
+        "components": "ELECTRICAL SYSTEM",
+        "crash": false,
+        "dateComplaintFiled": "12/08/2025",
+        "dateOfIncident": "11/08/2025",
+        "fire": false,
+        "manufacturer": "Hyundai Motor America",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11703722,
+        "products": [
+          {
+            "manufacturer": "Hyundai Motor America",
+            "productMake": "HYUNDAI",
+            "productModel": "ELANTRA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The vehicle has less than 2,000 miles on it being a 2024 model (hybrid limited) and on more than 2 occasions without warning the car will be dead while parked. No accessories left plugged in to cause drainage, no warning from the MyHyundai bluelink app, and the dealers are completely clueless. The vehicle gets driven every day, and in order to \"fix\" the issue temporarily, i have to unlock the car manually using the physical key, and press the 12V reset button.   That wont last long before the backup battery dies too.",
+        "vin": "Kmhln4dj0ru"
+      },
+      {
+        "components": "VEHICLE SPEED CONTROL,UNKNOWN OR OTHER,ENGINE",
+        "crash": false,
+        "dateComplaintFiled": "12/06/2025",
+        "dateOfIncident": "12/04/2025",
+        "fire": false,
+        "manufacturer": "Hyundai Motor America",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11703440,
+        "products": [
+          {
+            "manufacturer": "Hyundai Motor America",
+            "productMake": "HYUNDAI",
+            "productModel": "ELANTRA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The Gas pedal, would not work as I was trying to accelerate when going from the ramp onto the freeway. The pedal had no pump in it, it just went all the way down as I was trying to press and the car started slowing down. I had to pull over on the side of the freeway and restart the car for the pedal to start working again. I came to the dealership the next day on 12/5/25, at around 5:45pm in which I was scheduled to come back at 8am on 12/6/25. My safety was at risk, because the car lost pedal power for me to pickup speed as I merged onto the freeway. I brought it in for inspection, at the dealership I purchased it from. There were not any signals or displays that came on during the incident.",
+        "vin": "KMHLS4DG9RU"
+      },
+      {
+        "components": "SERVICE BRAKES,FORWARD COLLISION AVOIDANCE",
+        "crash": false,
+        "dateComplaintFiled": "11/25/2025",
+        "dateOfIncident": "11/25/2025",
+        "fire": false,
+        "manufacturer": "Hyundai Motor America",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11701567,
+        "products": [
+          {
+            "manufacturer": "Hyundai Motor America",
+            "productMake": "HYUNDAI",
+            "productModel": "ELANTRA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "When I am using cruise control, my car will just randomly slam on its breaks. I have taken my car into the dealer multiple times, and they have written it off everytime. They have said it\u2019s \u201cdirect sunlight\u201d yet I can prove it\u2019s not happening in the sunlight. It happened again today when it was cloudy. It\u2019s also happened before the sun came up in the morning. I have even filed a case with Hyundai directly, and they said if they can\u2019t get it to mimic it, then they can\u2019t do anything about it. But it\u2019s so random, sometimes it happens 50 miles from home, other times it\u2019s 300 miles from home. Always willing to let anyone inspect my vehicle to help solve this issue. I\u2019ve been taking it to my dealer for a full year until I found out I needed to come put it here. It\u2019s random, it won\u2019t happen in the same spot twice. But every time it\u2019s done it, there is never a vehicle in front of me. My assumption is there is a defect with the adaptive cruise control. I\u2019ve talked with Hyundai and they claim they\u2019ve never heard of this happening to anyone, yet when I google it, there are MULTIPLE forums with people stating this exact thing is happening to them. SAFETY issue is it slams on the brakes so hard I\u2019ll go from 80 to 65 before I can get the cruise control off. If someone is behind me when it does this, they will slam into me.when I\u2019m dropping 15 mph quickly, that vehicle behind me will hit me like I\u2019m a stopped object.  No warning lights before it happens. This has been happening since I bought my vehicle at 0moled to now where I have 34k miles",
+        "vin": "Kmhlp4dg4ru"
+      },
+      {
+        "components": "ELECTRICAL SYSTEM,LANE DEPARTURE,FORWARD COLLISION AVOIDANCE",
+        "crash": false,
+        "dateComplaintFiled": "11/21/2025",
+        "dateOfIncident": "11/14/2025",
+        "fire": false,
+        "manufacturer": "Hyundai Motor America",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11700790,
+        "products": [
+          {
+            "manufacturer": "Hyundai Motor America",
+            "productMake": "HYUNDAI",
+            "productModel": "ELANTRA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "hat component or system failed or malfunctioned, and is it available for inspection upon request? The Amplifier   How was your safety or the safety of others put at risk? The amp controls the noises for blind spot sensors, rear cross traffic alerts and all the sound in the vehicle.   Has the problem been reproduced or confirmed by a dealer or independent service center? Yes  Has the vehicle or component been inspected by the manufacturer, police, insurance representatives or others? It has been inspected by the dealership at Germain Hyundai of Columbus and is currently being repaired.   Were there any warning lamps, messages or other symptoms of the problem prior to the failure, and when did they first appear? No. The sound just went out without warning.",
+        "vin": "KMHLR4DF7RU"
+      },
+      {
+        "components": "STEERING,ELECTRICAL SYSTEM,UNKNOWN OR OTHER",
+        "crash": false,
+        "dateComplaintFiled": "11/15/2025",
+        "dateOfIncident": "10/21/2024",
+        "fire": false,
+        "manufacturer": "Hyundai Motor America",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11699588,
+        "products": [
+          {
+            "manufacturer": "Hyundai Motor America",
+            "productMake": "HYUNDAI",
+            "productModel": "ELANTRA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "Horn is not working. After I hit 10k miles it suddenly no longer has worked, I am currently at 34250k miles and received a recall letter from hyundai themselves in case of any issues with the car but I don't have the paper. I went to dealer one time to give it a look but they were not working with me and treated me disrespectful so I gave up and been driving with no horn in car.",
+        "vin": "KMHLM4DG1RU"
+      },
+      {
+        "components": "EXTERIOR LIGHTING,FORWARD COLLISION AVOIDANCE",
+        "crash": false,
+        "dateComplaintFiled": "10/30/2025",
+        "dateOfIncident": "10/30/2025",
+        "fire": false,
+        "manufacturer": "Hyundai Motor America",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11696505,
+        "products": [
+          {
+            "manufacturer": "Hyundai Motor America",
+            "productMake": "HYUNDAI",
+            "productModel": "ELANTRA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "All of the electric warning lights turn on and the power steering goes out while I am driving.",
+        "vin": "KMHLM4DG3RU"
+      },
+      {
+        "components": "WHEELS",
+        "crash": true,
+        "dateComplaintFiled": "10/29/2025",
+        "dateOfIncident": "10/18/2025",
+        "fire": false,
+        "manufacturer": "Hyundai Motor America",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 1,
+        "odiNumber": 11696465,
+        "products": [
+          {
+            "manufacturer": "Hyundai Motor America",
+            "productMake": "HYUNDAI",
+            "productModel": "ELANTRA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "Partner was traveling at or under the posted speed limit, when the front passenger tire \"blew.\" He lost control of the vehicle and was thrown into a home. Car is a total loss. The home is damaged, and he suffered injuries. There were no warning lights or alarms. This was a certified pre-owned, purchased 2 months prior. Milage was at 17737 when the incident occurred, 16242 at purchase. The same tire was reported as being replaced due to a flat by the dealership, before my purchase. The incident is under investigation by the insurance company. Contacted the dealer, they said that \"tires blow\" at any time, new or used. Instructed us to report it to Hyundai; the insurance company did that, and Hyundai stated there is no known issue with the vehicle. Tire make is Kumho brand, solus TA3 to the best of my knowledge.   A police report was filed, and it was deemed related to a malfunction; the driver was not cited. Speed, drugs, and alcohol were not a contributing factor.",
+        "vin": "KMHLM4DG7RU"
+      },
+      {
+        "components": "UNKNOWN OR OTHER",
+        "crash": false,
+        "dateComplaintFiled": "10/25/2025",
+        "dateOfIncident": "10/11/2025",
+        "fire": false,
+        "manufacturer": "Hyundai Motor America",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11695597,
+        "products": [
+          {
+            "manufacturer": "Hyundai Motor America",
+            "productMake": "HYUNDAI",
+            "productModel": "ELANTRA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "2024 Hyundai Elantra horn failed, and has to be replaced at under 20,000 miles. Safety of myself and occupants was put at risk when another oncoming vehicle was not paying attention and veered in my lane going 75 mph and my horn would not work to call their attention back to the road. No warning light was on or notified me. The dealer confirmed and claimed it was a recall because they keep going out for a lot of people\u2026 but there\u2019s no recall listed online. Extremely unsafe, and vehicle will not pass inspection without horn.",
+        "vin": "KMHLM4DG0RU"
+      },
+      {
+        "components": "EXTERIOR LIGHTING",
+        "crash": false,
+        "dateComplaintFiled": "10/22/2025",
+        "dateOfIncident": "12/23/2023",
+        "fire": false,
+        "manufacturer": "Hyundai Motor America",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11695151,
+        "products": [
+          {
+            "manufacturer": "Hyundai Motor America",
+            "productMake": "HYUNDAI",
+            "productModel": "ELANTRA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The mounted brake light went out 3 days after my purchase. It worked again after i turned the off the car and turned it back on. However, this kept happening that past two years. I noticed it has to do something with the wiring. It is a dangerous issue and will be sending it to the dealership.    This keeps happening while i am driving the car.",
+        "vin": "KMHLM4DG0RU"
+      },
+      {
+        "components": "UNKNOWN OR OTHER",
+        "crash": false,
+        "dateComplaintFiled": "10/10/2025",
+        "dateOfIncident": "10/09/2025",
+        "fire": false,
+        "manufacturer": "Hyundai Motor America",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11692566,
+        "products": [
+          {
+            "manufacturer": "Hyundai Motor America",
+            "productMake": "HYUNDAI",
+            "productModel": "ELANTRA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The horn on my Hyundai Elantra stopped working twice in 2025.  My recent visit to the dealership on 10/9/25 resulted in finding out the assembly is taking on water causing a shortcut.  This is a reoccurring problem, the attendant told me.  He tried to assure me repairs will be covered under my 5 year warranty.  That doesn\u2019t reassure me of anything because a nonfunctional horn is a safety issue and should result in a recall.  Please let me know what you are going to make this defect go away.",
+        "vin": "KMHLS4DG8RU"
+      },
+      {
+        "components": "LANE DEPARTURE",
+        "crash": false,
+        "dateComplaintFiled": "09/23/2025",
+        "dateOfIncident": "09/02/2025",
+        "fire": false,
+        "manufacturer": "Hyundai Motor America",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11689275,
+        "products": [
+          {
+            "manufacturer": "Hyundai Motor America",
+            "productMake": "HYUNDAI",
+            "productModel": "ELANTRA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The car flashes the warning on screen \"consider taking a break\" while turning down the radio for no reason. This calls your attention away from driving causing an unsafe condition",
+        "vin": "KMHLR4DF5RU"
+      },
+      {
+        "components": "STEERING,POWER TRAIN,VEHICLE SPEED CONTROL",
+        "crash": false,
+        "dateComplaintFiled": "08/21/2025",
+        "dateOfIncident": "08/21/2025",
+        "fire": false,
+        "manufacturer": "Hyundai Motor America",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11682274,
+        "products": [
+          {
+            "manufacturer": "Hyundai Motor America",
+            "productMake": "HYUNDAI",
+            "productModel": "ELANTRA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "While it may sound bizarre, I can definitively demonstrate that whenever I am present inside a car, the car become very unstable and bouncy and unsafe to operate. Not only does it not steer straight the car also becomes incapable of coasting smoothly and is constantly racing or aggressively slowing down. I can\u2019t be the only anomaly and whatever is causing this could be widespread and is certainly dangerous. I have found it to occur only with the cars which  I am inside. I would like to demonstrate this in person if possible to an investigator.",
+        "vin": "KMHLM4DG0RU"
+      },
+      {
+        "components": "ELECTRICAL SYSTEM,ENGINE,FUEL/PROPULSION SYSTEM",
+        "crash": false,
+        "dateComplaintFiled": "07/31/2025",
+        "dateOfIncident": "07/31/2025",
+        "fire": false,
+        "manufacturer": "Hyundai Motor America",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11677506,
+        "products": [
+          {
+            "manufacturer": "Hyundai Motor America",
+            "productMake": "HYUNDAI",
+            "productModel": "ELANTRA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "When you accelerate & let off the gas pedal, the vehicle still accelerated for 2 seconds after you release the gas pedal.  It is like there is a delay with drive by wire signal.  This situation can cause rear end collisions & hard panic braking.   Please recall this situation to prevent higher insurance cost & increased accidents!",
+        "vin": "KMHLM4DG6RU"
+      },
+      {
+        "components": "ENGINE",
+        "crash": false,
+        "dateComplaintFiled": "07/11/2025",
+        "dateOfIncident": "06/13/2025",
+        "fire": false,
+        "manufacturer": "Hyundai Motor America",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11672727,
+        "products": [
+          {
+            "manufacturer": "Hyundai Motor America",
+            "productMake": "HYUNDAI",
+            "productModel": "ELANTRA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "My oil plug fell out causing engine damage. They are saying it is fault of wal mart who did last oil change but 2 months and 12,000 miles have passed since oil change and they will not cover under warranty",
+        "vin": "KMHLM4DG8RU"
+      },
+      {
+        "components": "UNKNOWN OR OTHER",
+        "crash": false,
+        "dateComplaintFiled": "06/22/2025",
+        "dateOfIncident": "06/22/2025",
+        "fire": false,
+        "manufacturer": "Hyundai Motor America",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11668485,
+        "products": [
+          {
+            "manufacturer": "Hyundai Motor America",
+            "productMake": "HYUNDAI",
+            "productModel": "ELANTRA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "I\u2019m writing as a concerned consumer to flag a serious flaw in current vehicle VIN labeling standards. Specifically, the use of tamper-evident paper VIN stickers on body panels (such as rear doors) is unnecessarily fragile, outdated, and punitive \u2014 with no warning or protection for normal car owners.  I recently purchased a 2024 vehicle and accidentally peeled part of a VIN sticker located on the rear door jamb while cleaning the interior. There was no visible warning on the label, no digital alert, and no indication that this sticker had legal or resale significance. After researching, I learned that this small, unprotected sticker can: \u2022Invalidate Certified Pre-Owned (CPO) eligibility \u2022Flag the car during future inspections, even if there\u2019s zero damage \u2022Require a complicated and expensive ($100\u2013$300) process to replace \u2022Create suspicion over a vehicle\u2019s history despite clean title and ownership  This is unacceptable in 2025. We are in an era of digital keys, over-the-air updates, and software-based identity systems \u2014 and yet a fragile, unmarked paper sticker can still materially harm a consumer\u2019s vehicle value.  My ask: Please consider updating FMVSS 115 or 567 to allow for: \u2022Laser-etched, permanent VIN identifiers on all major body panels \u2022Digital VIN linking through ECU or OEM ownership systems \u2022Elimination or redundancy of peel-sensitive stickers that have no protection or warning  A normal consumer performing normal maintenance or cleaning should not be able to accidentally reduce the value of their car or disqualify it from certification.  I urge you to take this issue seriously and consider this as part of ongoing vehicle identification modernization efforts.",
+        "vin": "KMHLM4DG8RU"
+      },
+      {
+        "components": "STEERING,ELECTRICAL SYSTEM,FORWARD COLLISION AVOIDANCE",
+        "crash": false,
+        "dateComplaintFiled": "06/15/2025",
+        "dateOfIncident": "06/14/2025",
+        "fire": false,
+        "manufacturer": "Hyundai Motor America",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11666981,
+        "products": [
+          {
+            "manufacturer": "Hyundai Motor America",
+            "productMake": "HYUNDAI",
+            "productModel": "ELANTRA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "This is a repeat incident. While driving, the speedometer stops working, tachometer, all of the collision warning systems start going through a self test, the check engine light comes on, and most concerning is the power steering. It becomes heavy, as if it is working at half power. The dealer kept the car for over a week recently, and they said that they were unable to duplicate the issue. It happened again while I was on a road trip , and I stopped by five star Hyundai in Albany ga. The service advisor was aware of similar issues have occurred on Hyundai's, but that they were too busy to look at it. She wouldn't even come out of the building to look at the car and wasn't interested in looking at my video. I tried to upload video to this form, but was unable to do so",
+        "vin": "KMHLL4DG9RU"
+      }
+    ],
+    "make": "Hyundai",
+    "model": "Elantra",
+    "recall_count": 1,
+    "recalls": [
+      {
+        "Component": "ENGINE AND ENGINE COOLING:EXHAUST SYSTEM:EMISSION CONTROL:GAS RECIRCULATION VALVE (EGR VALVE)",
+        "Consequence": "A loss of drive power increases the risk of a crash.",
+        "Make": "HYUNDAI",
+        "Manufacturer": "Hyundai Motor America",
+        "Model": "ELANTRA",
+        "ModelYear": "2024",
+        "NHTSACampaignNumber": "24V308000",
+        "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153), or go to www.nhtsa.gov.",
+        "Remedy": "Dealers will replace the exhaust gas recirculation valve assembly, free of charge.  Owner notification letters were mailed June 28, 2024.  Owners may contact Hyundai customer service at 1-855-371-9460.  Hyundai's number for this recall is 260.",
+        "ReportReceivedDate": "01/05/2024",
+        "Summary": "Hyundai Motor America (Hyundai) is recalling certain 2024 Elantra, Venue, and Kona vehicles.  An electrical short circuit may occur in the exhaust gas recirculation (EGR) valve assembly, which can result in a loss of drive power.",
+        "overTheAirUpdate": false,
+        "parkIt": false,
+        "parkOutSide": false
+      }
+    ],
+    "source_lineage": [
+      "NHTSA recalls",
+      "NHTSA complaints"
+    ],
+    "vehicle_key": "2024-hyundai-elantra",
+    "year": 2024
+  }
+]

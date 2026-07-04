@@ -1,0 +1,36 @@
+{
+  "payload": {
+    "Count": 1,
+    "Message": "Results returned successfully",
+    "results": [
+      {
+        "Component": "SEATS",
+        "Consequence": "A head restraint bracket that is insufficiently welded may not properly restrain an occupant during a crash, increasing the risk of injury.",
+        "Make": "TOYOTA",
+        "Manufacturer": "Toyota Motor Engineering & Manufacturing",
+        "Model": "CAMRY",
+        "ModelYear": "2024",
+        "NHTSACampaignNumber": "24V128000",
+        "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153), or go to www.nhtsa.gov.",
+        "Remedy": "Dealers will replace the 60% rear seat-back frame sub-assembly, free of charge.  Owner notification letters were mailed April 19, 2024.  Owners may contact Toyota customer service at 1-800-331-4331.  Toyota's numbers for this recall are 24TB04 and 24TA04.",
+        "ReportReceivedDate": "21/02/2024",
+        "Summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023-2024 Camry and Camry Hybrid vehicles. The second-row center and right-side seats may have insufficiently welded head restraint brackets.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 202, \"Head Restraints.\"",
+        "overTheAirUpdate": false,
+        "parkIt": false,
+        "parkOutSide": false
+      }
+    ]
+  },
+  "seed_vehicle": {
+    "make": "Toyota",
+    "model": "Camry",
+    "year": 2024
+  },
+  "source": {
+    "content_type": "application/json;charset=UTF-8",
+    "fetched_at": "2026-07-04T05:57:51+00:00",
+    "sha256": "b5ab72f3f19f7e06bfaa29210978245ccfd6cc98ca2112207c8fcc0d15e7d603",
+    "status": 200,
+    "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=Toyota&model=Camry&modelYear=2024"
+  }
+}

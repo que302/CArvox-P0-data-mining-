@@ -1,0 +1,9 @@
+{
+  "name": "carvox-p0-data-mining",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "ingest:public-p0": "python scripts/ingest-public-p0.py"
+  }
+}

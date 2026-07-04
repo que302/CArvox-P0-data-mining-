@@ -1,0 +1,129 @@
+{
+  "payload": {
+    "Count": 18,
+    "Message": "Results returned successfully",
+    "Results": [
+      {
+        "Make_ID": 498,
+        "Make_Name": "HYUNDAI",
+        "Model_ID": 2057,
+        "Model_Name": "Santa Fe"
+      },
+      {
+        "Make_ID": 498,
+        "Make_Name": "HYUNDAI",
+        "Model_ID": 2058,
+        "Model_Name": "Tucson"
+      },
+      {
+        "Make_ID": 498,
+        "Make_Name": "HYUNDAI",
+        "Model_ID": 2459,
+        "Model_Name": "Sonata"
+      },
+      {
+        "Make_ID": 498,
+        "Make_Name": "HYUNDAI",
+        "Model_ID": 2735,
+        "Model_Name": "Elantra"
+      },
+      {
+        "Make_ID": 498,
+        "Make_Name": "HYUNDAI",
+        "Model_ID": 2773,
+        "Model_Name": "Accent"
+      },
+      {
+        "Make_ID": 498,
+        "Make_Name": "HYUNDAI",
+        "Model_ID": 22249,
+        "Model_Name": "Kona"
+      },
+      {
+        "Make_ID": 498,
+        "Make_Name": "HYUNDAI",
+        "Model_ID": 24770,
+        "Model_Name": "Santa Fe XL"
+      },
+      {
+        "Make_ID": 498,
+        "Make_Name": "HYUNDAI",
+        "Model_ID": 25183,
+        "Model_Name": "Nexo"
+      },
+      {
+        "Make_ID": 498,
+        "Make_Name": "HYUNDAI",
+        "Model_ID": 25847,
+        "Model_Name": "Palisade"
+      },
+      {
+        "Make_ID": 498,
+        "Make_Name": "HYUNDAI",
+        "Model_ID": 26441,
+        "Model_Name": "Venue"
+      },
+      {
+        "Make_ID": 498,
+        "Make_Name": "HYUNDAI",
+        "Model_ID": 28816,
+        "Model_Name": "Santa Cruz"
+      },
+      {
+        "Make_ID": 498,
+        "Make_Name": "HYUNDAI",
+        "Model_ID": 28983,
+        "Model_Name": "Ioniq 5"
+      },
+      {
+        "Make_ID": 498,
+        "Make_Name": "HYUNDAI",
+        "Model_ID": 29258,
+        "Model_Name": "Elantra N"
+      },
+      {
+        "Make_ID": 498,
+        "Make_Name": "HYUNDAI",
+        "Model_ID": 30756,
+        "Model_Name": "Xcient"
+      },
+      {
+        "Make_ID": 498,
+        "Make_Name": "HYUNDAI",
+        "Model_ID": 31360,
+        "Model_Name": "Ioniq 6"
+      },
+      {
+        "Make_ID": 498,
+        "Make_Name": "HYUNDAI",
+        "Model_ID": 32348,
+        "Model_Name": "Kona N"
+      },
+      {
+        "Make_ID": 5048,
+        "Make_Name": "HYUNDAI STEEL INDUSTRIES, INC.",
+        "Model_ID": 12435,
+        "Model_Name": "Hyundai Steel Industries, Inc."
+      },
+      {
+        "Make_ID": 4876,
+        "Make_Name": "HYUNDAI TRANSLEAD TRAILERS",
+        "Model_ID": 11496,
+        "Model_Name": "Hyundai Translead Trailers"
+      }
+    ],
+    "SearchCriteria": "Make:Hyundai | ModelYear:2024"
+  },
+  "seed_vehicle": {
+    "make": "Hyundai",
+    "model": "Elantra",
+    "year": 2024
+  },
+  "source": {
+    "content_type": "application/json",
+    "fetched_at": "2026-07-04T05:57:59+00:00",
+    "sha256": "a1476070fa865dac117cd737202f1cba7d196e96e31c711ac61e51470289dade",
+    "status": 200,
+    "url": "https://vpic.nhtsa.dot.gov/api/vehicles/GetModelsForMakeYear/make/Hyundai/modelyear/2024?format=json"
+  }
+}

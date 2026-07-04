@@ -1,0 +1,30 @@
+{
+  "payload": {
+    "menuItem": [
+      {
+        "text": "Auto (AM-S7), 4 cyl, 1.6 L, Turbo, SIDI",
+        "value": "47570"
+      },
+      {
+        "text": "Auto (AV-S1), 4 cyl, 2.0 L",
+        "value": "47074"
+      },
+      {
+        "text": "Auto (AV-S1), 4 cyl, 2.0 L",
+        "value": "47075"
+      }
+    ]
+  },
+  "seed_vehicle": {
+    "make": "Hyundai",
+    "model": "Elantra",
+    "year": 2024
+  },
+  "source": {
+    "content_type": "application/json",
+    "fetched_at": "2026-07-04T05:58:00+00:00",
+    "sha256": "e9ac4ce5ed67dab6f683592c6a6c20efea5572fa6f8dbdb61f91074e80aeb2e5",
+    "status": 200,
+    "url": "https://www.fueleconomy.gov/ws/rest/vehicle/menu/options?year=2024&make=Hyundai&model=Elantra"
+  }
+}

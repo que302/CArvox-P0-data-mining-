@@ -1,0 +1,64 @@
+{
+  "payload": {
+    "count": 2,
+    "message": "Results returned successfully",
+    "results": [
+      {
+        "components": "EQUIPMENT",
+        "crash": false,
+        "dateComplaintFiled": "10/21/2024",
+        "dateOfIncident": "10/21/2024",
+        "fire": false,
+        "manufacturer": "Subaru of America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11621051,
+        "products": [
+          {
+            "manufacturer": "Subaru of America, Inc.",
+            "productMake": "SUBARU",
+            "productModel": "OUTBACK",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The contact owns a 2024 Subaru Outback. The contact stated that after the purchase of the vehicle, the dealer informed the contact to schedule an appointment to install the trailer hitch harness. The contact was informed by the dealer that the vehicle could tow a capacity of 3,500 lbs. The contact wanted to attach a camper to the trailer hitch. The contact was then informed by the dealer when the dealer attempted to install the hitch harness that the vehicle did not have any trailer brakes to which the tow harness could not be installed. The vehicle was not diagnosed or repaired. The manufacturer was made aware of the failure and informed the contact that the dealer would not install the trailer brakes and referred the contact to an independent mechanic for further assistance. The approximate failure mileage was 3,395.",
+        "vin": "4S4BTGUD5R3"
+      },
+      {
+        "components": "VISIBILITY/WIPER",
+        "crash": false,
+        "dateComplaintFiled": "05/27/2023",
+        "dateOfIncident": "05/27/2023",
+        "fire": false,
+        "manufacturer": "Subaru of America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11524134,
+        "products": [
+          {
+            "manufacturer": "Subaru of America, Inc.",
+            "productMake": "SUBARU",
+            "productModel": "OUTBACK",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The moon roof shattered.  Have not even had the vehicle two days yet.  It was fine yesterday (5/26/2023).  Went out this afternoon (5/27/2023) and found the moon roof completely shattered and fractured.  There is a hole near the rear center and fractures covering the entire moon roof window.  We had not even operated the moon roof.  This vehicle has less than 100 miles on it.  Called the dealership and was told to call my insurance company because I could not prove it was caused by a defect.",
+        "vin": "4S4BTGLDXR3"
+      }
+    ]
+  },
+  "seed_vehicle": {
+    "make": "Subaru",
+    "model": "Outback",
+    "year": 2024
+  },
+  "source": {
+    "content_type": "application/json;charset=UTF-8",
+    "fetched_at": "2026-07-04T05:57:58+00:00",
+    "sha256": "1084e1e93f4bbfbf8f6f61650b7244ec83ff1965358f3a84901452daae72d6f8",
+    "status": 200,
+    "url": "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=Subaru&model=Outback&modelYear=2024"
+  }
+}

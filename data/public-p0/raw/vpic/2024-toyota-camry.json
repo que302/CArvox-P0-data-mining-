@@ -1,0 +1,183 @@
+{
+  "payload": {
+    "Count": 27,
+    "Message": "Results returned successfully",
+    "Results": [
+      {
+        "Make_ID": 448,
+        "Make_Name": "TOYOTA",
+        "Model_ID": 2208,
+        "Model_Name": "Corolla"
+      },
+      {
+        "Make_ID": 448,
+        "Make_Name": "TOYOTA",
+        "Model_ID": 2209,
+        "Model_Name": "Prius"
+      },
+      {
+        "Make_ID": 448,
+        "Make_Name": "TOYOTA",
+        "Model_ID": 2211,
+        "Model_Name": "Land Cruiser"
+      },
+      {
+        "Make_ID": 448,
+        "Make_Name": "TOYOTA",
+        "Model_ID": 2213,
+        "Model_Name": "Highlander"
+      },
+      {
+        "Make_ID": 448,
+        "Make_Name": "TOYOTA",
+        "Model_ID": 2216,
+        "Model_Name": "4Runner"
+      },
+      {
+        "Make_ID": 448,
+        "Make_Name": "TOYOTA",
+        "Model_ID": 2217,
+        "Model_Name": "RAV4"
+      },
+      {
+        "Make_ID": 448,
+        "Make_Name": "TOYOTA",
+        "Model_ID": 2223,
+        "Model_Name": "Tacoma"
+      },
+      {
+        "Make_ID": 448,
+        "Make_Name": "TOYOTA",
+        "Model_ID": 2464,
+        "Model_Name": "Yaris"
+      },
+      {
+        "Make_ID": 448,
+        "Make_Name": "TOYOTA",
+        "Model_ID": 2467,
+        "Model_Name": "Tundra"
+      },
+      {
+        "Make_ID": 448,
+        "Make_Name": "TOYOTA",
+        "Model_ID": 2468,
+        "Model_Name": "Sienna"
+      },
+      {
+        "Make_ID": 448,
+        "Make_Name": "TOYOTA",
+        "Model_ID": 2469,
+        "Model_Name": "Camry"
+      },
+      {
+        "Make_ID": 448,
+        "Make_Name": "TOYOTA",
+        "Model_ID": 2827,
+        "Model_Name": "Sequoia"
+      },
+      {
+        "Make_ID": 448,
+        "Make_Name": "TOYOTA",
+        "Model_ID": 3005,
+        "Model_Name": "Venza"
+      },
+      {
+        "Make_ID": 448,
+        "Make_Name": "TOYOTA",
+        "Model_ID": 3155,
+        "Model_Name": "FCHV-adv"
+      },
+      {
+        "Make_ID": 448,
+        "Make_Name": "TOYOTA",
+        "Model_ID": 3645,
+        "Model_Name": "Celica"
+      },
+      {
+        "Make_ID": 448,
+        "Make_Name": "TOYOTA",
+        "Model_ID": 3647,
+        "Model_Name": "Supra"
+      },
+      {
+        "Make_ID": 448,
+        "Make_Name": "TOYOTA",
+        "Model_ID": 3649,
+        "Model_Name": "Paseo"
+      },
+      {
+        "Make_ID": 448,
+        "Make_Name": "TOYOTA",
+        "Model_ID": 10198,
+        "Model_Name": "Mirai"
+      },
+      {
+        "Make_ID": 448,
+        "Make_Name": "TOYOTA",
+        "Model_ID": 17213,
+        "Model_Name": "C-HR"
+      },
+      {
+        "Make_ID": 448,
+        "Make_Name": "TOYOTA",
+        "Model_ID": 21950,
+        "Model_Name": "Prius Prime (PHEV)"
+      },
+      {
+        "Make_ID": 448,
+        "Make_Name": "TOYOTA",
+        "Model_ID": 28070,
+        "Model_Name": "RAV4 Prime (PHEV)"
+      },
+      {
+        "Make_ID": 448,
+        "Make_Name": "TOYOTA",
+        "Model_ID": 29274,
+        "Model_Name": "Corolla Cross"
+      },
+      {
+        "Make_ID": 448,
+        "Make_Name": "TOYOTA",
+        "Model_ID": 29364,
+        "Model_Name": "GR86"
+      },
+      {
+        "Make_ID": 448,
+        "Make_Name": "TOYOTA",
+        "Model_ID": 30041,
+        "Model_Name": "bZ4X"
+      },
+      {
+        "Make_ID": 448,
+        "Make_Name": "TOYOTA",
+        "Model_ID": 31077,
+        "Model_Name": "Crown"
+      },
+      {
+        "Make_ID": 448,
+        "Make_Name": "TOYOTA",
+        "Model_ID": 31079,
+        "Model_Name": "GR Corolla"
+      },
+      {
+        "Make_ID": 448,
+        "Make_Name": "TOYOTA",
+        "Model_ID": 32304,
+        "Model_Name": "Grand Highlander"
+      }
+    ],
+    "SearchCriteria": "Make:Toyota | ModelYear:2024"
+  },
+  "seed_vehicle": {
+    "make": "Toyota",
+    "model": "Camry",
+    "year": 2024
+  },
+  "source": {
+    "content_type": "application/json",
+    "fetched_at": "2026-07-04T05:57:50+00:00",
+    "sha256": "c072316b9f1ecbfc578a0354f334136510358032dd338203db36a9b0214fe08a",
+    "status": 200,
+    "url": "https://vpic.nhtsa.dot.gov/api/vehicles/GetModelsForMakeYear/make/Toyota/modelyear/2024?format=json"
+  }
+}

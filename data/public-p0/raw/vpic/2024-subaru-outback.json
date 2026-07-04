@@ -1,0 +1,75 @@
+{
+  "payload": {
+    "Count": 9,
+    "Message": "Results returned successfully",
+    "Results": [
+      {
+        "Make_ID": 523,
+        "Make_Name": "SUBARU",
+        "Model_ID": 2232,
+        "Model_Name": "Legacy"
+      },
+      {
+        "Make_ID": 523,
+        "Make_Name": "SUBARU",
+        "Model_ID": 2233,
+        "Model_Name": "Outback"
+      },
+      {
+        "Make_ID": 523,
+        "Make_Name": "SUBARU",
+        "Model_ID": 2234,
+        "Model_Name": "Forester"
+      },
+      {
+        "Make_ID": 523,
+        "Make_Name": "SUBARU",
+        "Model_ID": 2235,
+        "Model_Name": "Impreza"
+      },
+      {
+        "Make_ID": 523,
+        "Make_Name": "SUBARU",
+        "Model_ID": 2237,
+        "Model_Name": "WRX"
+      },
+      {
+        "Make_ID": 523,
+        "Make_Name": "SUBARU",
+        "Model_ID": 2238,
+        "Model_Name": "BRZ"
+      },
+      {
+        "Make_ID": 523,
+        "Make_Name": "SUBARU",
+        "Model_ID": 13580,
+        "Model_Name": "Crosstrek"
+      },
+      {
+        "Make_ID": 523,
+        "Make_Name": "SUBARU",
+        "Model_ID": 24836,
+        "Model_Name": "Ascent"
+      },
+      {
+        "Make_ID": 523,
+        "Make_Name": "SUBARU",
+        "Model_ID": 30191,
+        "Model_Name": "Solterra"
+      }
+    ],
+    "SearchCriteria": "Make:Subaru | ModelYear:2024"
+  },
+  "seed_vehicle": {
+    "make": "Subaru",
+    "model": "Outback",
+    "year": 2024
+  },
+  "source": {
+    "content_type": "application/json",
+    "fetched_at": "2026-07-04T05:57:57+00:00",
+    "sha256": "7363129bb04f70c8aa4b21a75cfc3ca86756bba1c43d800cea31c7543665896c",
+    "status": 200,
+    "url": "https://vpic.nhtsa.dot.gov/api/vehicles/GetModelsForMakeYear/make/Subaru/modelyear/2024?format=json"
+  }
+}

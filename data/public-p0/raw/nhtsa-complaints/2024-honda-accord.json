@@ -1,0 +1,17 @@
+{
+  "payload": {},
+  "seed_vehicle": {
+    "make": "Honda",
+    "model": "Accord",
+    "year": 2024
+  },
+  "source": {
+    "body_excerpt": "{\"count\":0,\"message\":\"Results returned successfully\",\"results\":[]}",
+    "content_type": "application/json;charset=UTF-8",
+    "error": "HTTP 400: Bad Request",
+    "fetched_at": "2026-07-04T05:57:53+00:00",
+    "sha256": "14614809c0b6f8c0eae087cf0f0e1f7e825b00bae8f60d5e26cbf06415e89334",
+    "status": 400,
+    "url": "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=Honda&model=Accord&modelYear=2024"
+  }
+}

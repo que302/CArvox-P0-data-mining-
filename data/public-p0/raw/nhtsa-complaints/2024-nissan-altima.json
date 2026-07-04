@@ -1,0 +1,894 @@
+{
+  "payload": {
+    "count": 39,
+    "message": "Results returned successfully",
+    "results": [
+      {
+        "components": "SEATS",
+        "crash": false,
+        "dateComplaintFiled": "06/02/2026",
+        "dateOfIncident": "04/21/2026",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11741526,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "Component/System Failure: Front driver's seatback cover assembly (Nissan Part Number: 87650-9HB2B). The factory structural stitching on the center backrest panel is actively unraveling and separating. The component is available for inspection upon request. \u200b Safety Risk: The seatback cover serves as the structural envelope for the Supplemental Restraint System (SRS) Side-Impact Airbag. Because the structural factory stitching has failed, the engineered tension of the airbag housing unit is compromised. A unravelling cover cannot ensure the precise breakaway path required for the side airbag to deploy correctly. This structural defect poses a severe safety liability, risking delayed deployment, non-deployment, or improper trajectory of a critical safety restraint during a collision.  \u200bInspections by Others & Dealer Confirmation: The physical separation of the stitching was presented to and verified by an authorized manufacturer dealership (Hubler Nissan) on April 21, 2026. The dealership acknowledged the physical failure of the stitching but refused to perform a factory-certified repair. Nissan's warranty claims the restraint system is covered for 60,000 miles, yet the dealership officially advised me to take the vehicle to a third-party, non-certified local shop (\"Dr. Vinyl\") to repair the structural housing of an active explosive device. This creates an unacceptable safety liability for both the vehicle occupants and Nissan. \u200b Warning Lamps & Prior History: No active dashboard SRS warning lamps are illuminated, as the fault is a physical structural breakdown rather than an electrical failure. The issue first appeared prior to 36,000 miles and continues to progressively worsen.",
+        "vin": "1N4BL4EV9RN"
+      },
+      {
+        "components": "VISIBILITY/WIPER",
+        "crash": false,
+        "dateComplaintFiled": "06/02/2026",
+        "dateOfIncident": "05/29/2026",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11741615,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "I came home to the glass shattered on the rear windshield of the car.  It was buckled up but in pieces. Some of the class has been removed.  If driving and this happened it could have caused an accident.  Called dealer they said to file a case with Nissan",
+        "vin": "1N4BL4DV3RN"
+      },
+      {
+        "components": "BACK OVER PREVENTION",
+        "crash": false,
+        "dateComplaintFiled": "05/14/2026",
+        "dateOfIncident": "08/01/2025",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11737880,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "When the vehicle is put in reverse, the screen for the rear camera goes completely blank. This is a known defect with many Nissan vehicles, to which Nissan has issued numerous recalls to address this exact issue. However, the year, make, and model of my vehicle has not been included in any of Nissan\u2019s recalls.",
+        "vin": "1n4bl4ew2rn"
+      },
+      {
+        "components": "SEATS",
+        "crash": false,
+        "dateComplaintFiled": "04/16/2026",
+        "dateOfIncident": "04/11/2026",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 1,
+        "odiNumber": 11731594,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The contact owns a 2024 Nissan Altima. The contact stated that while driving at 65 MPH, the contact received third-degree burns to the buttocks from the driver\u2019s side seat warmer. The contact was in a wheelchair due to the burns, and medical attention was required. A dealer was contacted and requested to open the vehicle seats. The vehicle was not taken to an independent mechanic or dealer to be diagnosed or repaired. The manufacturer was not notified of the failure. The approximate failure mileage was 15,073.",
+        "vin": "1N4BL4CW7RN"
+      },
+      {
+        "components": "FORWARD COLLISION AVOIDANCE",
+        "crash": false,
+        "dateComplaintFiled": "04/13/2026",
+        "dateOfIncident": "04/06/2026",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11730742,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The contact owns a 2024 Nissan Altima. The contact stated that while her daughter was driving at undisclosed speeds, the brakes erroneously activated, and the vehicle felt as if it was sliding while driving in the rain. The Forward Collision Avoidance warning light was illuminated. The local dealer was not contacted. The vehicle was not diagnosed or repaired. The manufacturer was contacted, but no assistance was provided due to the address. The failure mileage was unknown.",
+        "vin": "1N4BL4DV8RN"
+      },
+      {
+        "components": "SERVICE BRAKES,FORWARD COLLISION AVOIDANCE",
+        "crash": true,
+        "dateComplaintFiled": "03/09/2026",
+        "dateOfIncident": "02/02/2025",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11723152,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The vehicle was unknowingly purchased with an improperly assembled braking system from which is formally known as Koeppel Nissan. The braking assembly failed during operation, resulting in loss of proper braking capability and causing a collision. The braking failure created a serious safety risk to the myself (the driver) and others on the roadway.  There were no warning lights, dashboard messages, or other indicators prior to the braking failure.  The issue with the braking assembly was not identified at the time of purchase and when the vehicle was returned to Koeppel Nissan to have cosmetic damages fixed. A request was made to thoroughly check of the braking system. After repairs, Koeppel Nissan assured there were no issues with braking system.  It was discovered months afterward by Thruway Nissan dealership that the rear rotor pads were mismatched and the driver rear pad was installed upside down. The issue was viewed by a Thruway Nissan service technician, who identified the improper braking assembly.  The vehicle has not yet been inspected by Nissan Motor Corporation Consumer Affairs for this issue but has been reported.   The vehicle and the braking system components are available for inspection upon request.",
+        "vin": "1N4BL4CW0RN"
+      },
+      {
+        "components": "ELECTRICAL SYSTEM",
+        "crash": false,
+        "dateComplaintFiled": "03/09/2026",
+        "dateOfIncident": "01/02/2026",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11723155,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The driver\u2019s seat heater malfunctioned and produced excessive heat while activated during normal vehicle operation. The heat became extremely intense at a low temperature and resulted in burns to the driver\u2019s midsection, lower back, and upper buttocks.  I, the driver sustained physical injuries including burning sensations, skin irritation, and visible discoloration marks in the affected areas. The excessive heat occurred without warning and created a safety hazard to the driver while operating the vehicle.  There were no warning lights, messages, or alerts indicating a problem with the seat heating system prior to the incident.  The vehicle has not yet been inspected by Nissan Motor Corporation Consumer Affairs. An inspection appointment originally scheduled for February 24, 2026 was rescheduled to March 12, 2026.  The vehicle and seat heating components are available for inspection upon request.",
+        "vin": "1N4BL4CW0RN"
+      },
+      {
+        "components": "STRUCTURE,WHEELS",
+        "crash": false,
+        "dateComplaintFiled": "03/02/2026",
+        "dateOfIncident": "03/01/2026",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11721602,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "Yesterday at around 9:10 AM I was driving home southbound on the New Jersey Parkway around exit 89. It was a clear day. It was about 43\u00b0, the sun was out. I was doing the speed limit which was 65 mph. I heard a loud bang and then my moonroof spontaneously exploded and all of the glass fell on me and in the car, luckily I was not hurt. I leased this vehicle a little over two years ago. Ever since I have driven it, I have stated to the dealership in writing and on the phone that I feel it is not right and unsafe. I have had three Popped tires in under a year , granted they were from potholes, but I have been complaining about the tires. I have said repeatedly they don\u2019t feel right there is something wrong with them and they\u2019re not even safe for the road because if you hit anything, it immediately pops out the side wall. They are clearly too thin, and not safe for driving even locally. There is a class action lawsuit against Nissan for spontaneous moonroof explosions and there are tons of people talking about online the inadequacies of the Bridgestone tires on the 2024 Nissan Altima.",
+        "vin": "1N4BL4CV2RN"
+      },
+      {
+        "components": "SEAT BELTS,STRUCTURE,SEATS",
+        "crash": false,
+        "dateComplaintFiled": "02/10/2026",
+        "dateOfIncident": "03/04/2024",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11717034,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "On [XXX] I purchased a brand-new 2024 Nissan Altima SR from Vaden Nissan located at 10421 Abercorn Street, Savannah, GA 31419, Phone 912-920-5600; with approximately 25 miles on the odometer. On the day of purchase, the vehicle emitted a noticeable mold odor inside the cabin.  The vehicle was returned to the dealership on March 11, 2024, due to the mold odor. It was again returned on March 13, 2024, after water was discovered inside the trunk area of the vehicle.  At the time of sale and shortly thereafter, water was present inside the trunk area, and the vehicle continued to exhibit water intrusion. The water intrusion appears to be associated with defective weatherstripping or sealing, which allowed moisture to enter the vehicle.   On March 19, 2024, the dealership returned the vehicle to me with visible mold present inside the vehicle. The mold condition was observable at the time it was returned to consumer use. The vehicle was not professionally remediated for mold contaminated before being released back to consumer possession.  A professional mold inspection later identified over 100,000 mold spores and at least ten (10) different types of mold inside the vehicle.  Although the source of water intrusion was reportedly repaired on October 25, 2024, the vehicle remains inoperative and unsafe due to mold contamination. The mold condition persists despite repair attempts.  I remain in possession of the vehicle, which cannot be safely driven or occupied.  The manufacturer was notified of the water intrusion and mold contamination; however, the safety issue remains unresolved.  I respectfully request that NHTSA review this matter to determine whether the water intrusion and resulting mold contamination present a broader safety concern and whether the handling and return of the vehicle to consumer use was appropriate given the visible mold condition.INFORMATION REDACTED PURSUANT TO THE FREEDOM OF INFORMATION ACT (FOIA), 5 U.S.C. 552(B)(6)",
+        "vin": "1N4AL4CV5RN"
+      },
+      {
+        "components": "ELECTRICAL SYSTEM,SERVICE BRAKES,ENGINE",
+        "crash": false,
+        "dateComplaintFiled": "01/24/2026",
+        "dateOfIncident": "01/24/2026",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11713144,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "MY 2024 Nissan Altima, with approximately 13,000 miles stalled while driving in 10 degree Fahrenheit weather with snow on the road. My speed was around 45 MPH. The vehicle immediately stalled and all the lights on the dashboard went on. The warning flashed something about an engine error. The brakes seized up while in snowy weather and with cars very close behind me. Easily could have caused an accident and was a pretty scary event. The car is maintained well and have very low mileage and is taken care of well. I slowed down and then another error screen popped up saying to immediately take care for service. While I was attempted to slow down with brake pedal super hard to push; I attempted to put car in neutral with my hazard lights on by now. Car started again while I was coasting about 20 mph, with engine light showing. I immediately took it to the closest dealership to me for service and left it there. This is completely unacceptable behavior for a new car of this type and I never experience anything ever like this with my old 2012 Nissan Altima. This could have caused a very bad accident had I not been driving and my wife or something else not as calm as me were to be driving. I suggest investigating this because I have read about recalls for this type of thing on previous models of Nissans. Currently vehicle is parked at dealership for service on 1-24-2026.",
+        "vin": "1N4BL4BV2RN"
+      },
+      {
+        "components": "POWER TRAIN,ENGINE",
+        "crash": false,
+        "dateComplaintFiled": "12/06/2025",
+        "dateOfIncident": "11/22/2025",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11703430,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "Problems with the engine and transmission.",
+        "vin": "1N4BL4CV9RN"
+      },
+      {
+        "components": "SERVICE BRAKES,ENGINE",
+        "crash": true,
+        "dateComplaintFiled": "12/04/2025",
+        "dateOfIncident": "11/26/2025",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11702955,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "This incident happened twice in one week first with 2023 Nissan Sentra then replaced with a 2024 Nissan Altima both rented from Enterprise. I was traveling down the street from my house, a two-lane, steep hillside road, which I\u2019ve traveled up and down for 30 years. I stopped behind a parked car on the right side of the road to let another car come up the hill and pass by before I continued down.   As I continued down the hill, the car just began to accelerate and I could not stop it, I tried to break, but no response and the car kept accelerating for about 50 feet before crashing into.  the granite hillside, lifting the car so it landed perpendicular to the road, setting off all airbags and blocking all traffic completely. Thankfully there was no other damage to other cars, homes or people, which was a minor miracle.To reach such an impact speed in such short distance suggests some kind of mechanical failure.  My insurance paid for a replacement rental, a 2024 Altima and on my first drive down the hill, in the exact same spot, the steepest of the road, the exact thing happened, rapid acceleration and no breaks.",
+        "vin": "1N4BL4DV8RN"
+      },
+      {
+        "components": "BACK OVER PREVENTION",
+        "crash": false,
+        "dateComplaintFiled": "11/01/2025",
+        "dateOfIncident": "09/02/2025",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11696924,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The rear back up camera will go blank at times, or it will display in pink or orange.  It is not reliable as sometimes it works and other times it does not.",
+        "vin": "1N4BL4EW8RN"
+      },
+      {
+        "components": "UNKNOWN OR OTHER,ENGINE",
+        "crash": false,
+        "dateComplaintFiled": "09/30/2025",
+        "dateOfIncident": "09/21/2025",
+        "fire": true,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11690465,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "Driving on the freeway and I noticed smoke coming from under the hood so I pulled over and didn't know what caused the fire",
+        "vin": "1N4BL4BV2RN"
+      },
+      {
+        "components": "TIRES",
+        "crash": false,
+        "dateComplaintFiled": "09/28/2025",
+        "dateOfIncident": "06/03/2025",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11690138,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          },
+          {
+            "manufacturer": "Hankook Tire America Corp.",
+            "productMake": "HANKOOK",
+            "productModel": "KINERGY GT",
+            "productYear": "9999",
+            "size": "235/50R19H",
+            "type": "Tire"
+          }
+        ],
+        "summary": "The tire got only 20000 miles the first tire got bubble the  other 3 tire after 5000 miles got bubble to on the sidewall. The date on the tire is 0324 . The tire look brand new. But the problem with the side wall looks like air got between the layers of the tire.",
+        "vin": "1N4BL4EW2RN"
+      },
+      {
+        "components": "STEERING",
+        "crash": false,
+        "dateComplaintFiled": "09/06/2025",
+        "dateOfIncident": "08/19/2025",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11685504,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "Just purchased a pre-owned 2024 Nissan Altima SR mileage 23637. Driving home from the dealership, steering wheel had intermittent vibration which continues to this day. Brought to dealership on September 3, 2025 and they were unable to duplicate problem at that time. Rescheduled new appointment to re-evaluate problem for September 11, 2025. Our safety is compromised by the strong possibility of the collapse of the steering wheel while driving as other recalled Altima cars in 2024 models. Trying to prevent a potential accident and loss of life.  Respectfully, concerned driver",
+        "vin": "1N4BL4CW2RN"
+      },
+      {
+        "components": "SEAT BELTS,SEATS",
+        "crash": false,
+        "dateComplaintFiled": "07/07/2025",
+        "dateOfIncident": "04/12/2025",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11671783,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "Rear seatbelt sensors in my 2024 Nissan Altima repeatedly beep and show an unbuckled warning, even when the back seat is unoccupied and with zero belongings. This started around 2 months ago. This causes a distraction while driving and may indicate a malfunctioning occupant detection system.",
+        "vin": "1N4BL4CV9RN"
+      },
+      {
+        "components": "STRUCTURE",
+        "crash": false,
+        "dateComplaintFiled": "06/04/2025",
+        "dateOfIncident": "03/01/2025",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11664855,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The contact owns a 2024 Nissan Altima. The contact stated that on several occasions while the vehicle was parked, the contact observed water draining from the driver\u2019s side door when the door was opened. The vehicle was taken to a dealer where it was diagnosed that the there was a leak in the driver's rear seat through the seat belt and possible the door weld body. The contact stated that the carpet floor, front spacer, and trim assembly needed to be replaced. The vehicle was repaired but the failure persisted. The manufacturer was notified of the failure. The failure mileage was unknown.",
+        "vin": "1N4BL4CV2RN"
+      },
+      {
+        "components": "STEERING,SUSPENSION",
+        "crash": false,
+        "dateComplaintFiled": "05/16/2025",
+        "dateOfIncident": "05/16/2025",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11661441,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "I have a 2024 Nissan Altima and I have having a problem when I turn that there is a click on the a passenger side.  Before I go to the car shop, I believe this may be the recall the was issued for certain vehicles and I would like my car reviewed for the recall.  Please advise how I can how my car looked at for the recall.  [XXX] , Raleigh NC [XXX]  INFORMATION REDACTED PURSUANT TO THE FREEDOM OF INFORMATION ACT (FOIA), 5 U.S.C. 552(B)(6)",
+        "vin": "1N4BL4DV2RN"
+      },
+      {
+        "components": "AIR BAGS",
+        "crash": true,
+        "dateComplaintFiled": "05/13/2025",
+        "dateOfIncident": "05/08/2025",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11660779,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "On [XXX], I was involved in a major accident while driving my 2024 Nissan Altima SV. I was traveling at approximately 20 mph when another vehicle hit my vehicle from front right coming at a speed of not less than 80 mph. The impact was significant enough that it totaled my car. The accident took place near [XXX] .   Despite the severity of the collision, none of the airbags deployed\u2014including the front and side curtain airbags. I and front passenger were wearing seatbelts at the time. The lack of airbag deployment in a crash of this magnitude presents a serious safety concern and a potential defect in the SRS.   The vehicle is still under its original factory warranty, and there were no warning lights or prior faults reported in the airbag system before the crash. This raises serious concerns about the reliability of the vehicle\u2019s safety systems. It is still not yet inspected by Nissan yet.   I\u2019m reporting this in the interest of public safety and to urge investigation into the possibility of a defective airbag system in this vehicle. I am also in communication with Nissan, for this. I believe this matter deserves full investigation and potential recall action if other vehicles may be affected. INFORMATION REDACTED PURSUANT TO THE FREEDOM OF INFORMATION ACT (FOIA), 5 U.S.C. 552(B)(6)",
+        "vin": "1N4BL4DV7RN"
+      },
+      {
+        "components": "STEERING,UNKNOWN OR OTHER,FUEL/PROPULSION SYSTEM",
+        "crash": false,
+        "dateComplaintFiled": "02/27/2025",
+        "dateOfIncident": "08/01/2024",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11645313,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "When I first start the car the engine revs and the tachometer or the RPM reader stays above 2 while reving for over a minute which is too long.   The needle eventually goes to 1 but it seems like when I change gears to drive it \"hits hard\" then almost skids out and almost glides at times.  It doesn't happen every single time but it happens often enough where I don't feel safe driving.  The steering when I back out of a space also feels like it is \"skipping\".  I don't know how to really describe it but it is worrisome",
+        "vin": "1N4BL4DV0RN"
+      },
+      {
+        "components": "UNKNOWN OR OTHER",
+        "crash": false,
+        "dateComplaintFiled": "01/08/2025",
+        "dateOfIncident": "01/07/2025",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11634995,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "Yesterday, halfway through the freeway, I stopped speeding up and the troubleshooting lights turned on at the CVT at Lus from Check Engine, I was able to step aside and the transmission box stopped working and I had to request towing service to the dealership and today they called me to tell me they need to replace the transmission.",
+        "vin": "1N4BL4CW3RN"
+      },
+      {
+        "components": "STEERING",
+        "crash": true,
+        "dateComplaintFiled": "12/23/2024",
+        "dateOfIncident": "12/14/2024",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 1,
+        "odiNumber": 11632195,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "Steering becomes tight and \u201cfeels to lock up\u201d with no control. Happened 2 times previously, 3rd time resulted in a crash.",
+        "vin": "1N4BL4CV6RN"
+      },
+      {
+        "components": "TIRES",
+        "crash": false,
+        "dateComplaintFiled": "12/09/2024",
+        "dateOfIncident": "12/09/2024",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11629796,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          },
+          {
+            "manufacturer": "UNKNOWN MANUFACTURER",
+            "productMake": "UNKNOWN",
+            "productModel": "UNKNOWN",
+            "productYear": "9999",
+            "size": null,
+            "type": "Tire"
+          }
+        ],
+        "summary": "Small hair leak from side wall of back passenger tire",
+        "vin": "1N4BL4DV7RN"
+      },
+      {
+        "components": "UNKNOWN OR OTHER",
+        "crash": false,
+        "dateComplaintFiled": "12/01/2024",
+        "dateOfIncident": "11/07/2024",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11628161,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The sound of the horn is so low/faint that it can be barely be heard which can ultimately lead to a \u201cmajor\u201d accident.  I implore you to issue a recall in order for the manufacturer to replace the inferior horns.",
+        "vin": "1N4BL4CV5RN"
+      },
+      {
+        "components": "ENGINE,FUEL/PROPULSION SYSTEM",
+        "crash": false,
+        "dateComplaintFiled": "08/24/2024",
+        "dateOfIncident": "08/21/2024",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11610653,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "On Wednesday 08/21/2024, at approximately 6:30 pm, my 2024 Nissan Altima completely shut off whiile my wife was driving the car down a very busy road. She narrowly miss being struck by another while attempting to navigate to the center lane of a busy highway with no power. Vehicle still had lights and dashboard display but would not move. After coming to a stop she turned the vehicle off completely, waited for a moment and then, attempted to start the vehicle. The vehicle started and she was  able to continue traveling down the road. As of this Saturday (08/24/202), the vehicle has not duplicated the event.",
+        "vin": "1N4BL4CV6RN"
+      },
+      {
+        "components": "STRUCTURE",
+        "crash": false,
+        "dateComplaintFiled": "08/14/2024",
+        "dateOfIncident": "02/12/2024",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11608612,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "There is an obvious gap in the lining of the rear upper left corner of the trim that attaches the back windshield to the top and the car and rear door. I have photos included the dealership admitted to it not existing on their other models from that year and that I was correct although they could do nothing about it because it was an obvious manufacturing defect. I have photos included... Called national Nissan help line for assistance and they called me once and never responded to my emails after that.",
+        "vin": "1N4BL4BV2RN"
+      },
+      {
+        "components": "BACK OVER PREVENTION",
+        "crash": false,
+        "dateComplaintFiled": "07/10/2024",
+        "dateOfIncident": "07/10/2024",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11600941,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The dashboard camera screen on all 2024 Altima models displays a white foggy haze, which worsens at night and obstructs and distorts image view.  The issue worsens in low light (garages, nighttime) where it is difficult to recognize or identify objects.  On 7/10/2024, a Nissan dealership master mechanic reported to us that all 2024 Nissan Altimas suffer from this issue; however, when asked, Nissan corporate has no remedy, repair, or replacement for the component(s), causing this white fog haze that obscures the driver's view. We were told by the dealership where we purchased the vehicle that this issue only affects the 2024 Nissan Altimas.  Especially at nighttime, the white foggy haze reduces our ability to identify people and objects, posing a safety concern. There have been two incidents at night where the Cross Traffic Warning and Parking Collision Warning were activated, but the driver could not identify the warning when viewing the camera screen due to poor clarity.  Our family has a different 2024 model Nissan and it does not have this camera screen obstruction issue.",
+        "vin": "1N4BL4EV7RN"
+      },
+      {
+        "components": "STEERING,POWER TRAIN,WHEELS",
+        "crash": true,
+        "dateComplaintFiled": "07/08/2024",
+        "dateOfIncident": "06/09/2024",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 1,
+        "odiNumber": 11600072,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "This request is due to my concern that a possible manufacturing or other defect in the 2024 Nissan Altima\u2019s steering and/or wheel mechanisms caused a sudden loss of steering control and resulted in a collision and serious injuries. The car was taken possession by National Car Rental. I am unsure if the vehicle or component been inspected by the manufacturer, police, insurance representatives or others, but it has been reported to the manufacturer (Nissan), my insurance company (State Farm), and the car rental company (National). I don't think there were any warning lights. The following is what I experienced. I was driving, passengers were in the front and rear right seats. The car was in the right lane on [XXX]  heading into an underpass when the Altima experienced a sudden jolt in the steering wheel with smoke coming out of the steering wheel; steering turned very stiff as if it had lost power and the car pulled to the right and off the road. I struggled to maintain control over the vehicle; nonetheless, given the narrow shoulder of the underpass and the sudden difficult steering, the car collided lengthwise along the passenger side against a cement barrier and metal guardrail. The front and back passenger-side airbags deployed, striking both passengers; rear seat passenger was seriously injured; driver and front passenger were bruised.   INFORMATION REDACTED PURSUANT TO THE FREEDOM OF INFORMATION ACT (FOIA), 5 U.S.C. 552(B)(6)",
+        "vin": "1N4BL4CV3RN"
+      },
+      {
+        "components": "POWER TRAIN",
+        "crash": false,
+        "dateComplaintFiled": "07/05/2024",
+        "dateOfIncident": "06/30/2024",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11599261,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "Bolt is transmission housing was not installed at manufacture plant, causing other bolt to fail, causing drive shaft to follow out and into the catalytic converter, regarding vehicle undriveable",
+        "vin": "1N4BL4EW1RN"
+      },
+      {
+        "components": "POWER TRAIN",
+        "crash": false,
+        "dateComplaintFiled": "07/02/2024",
+        "dateOfIncident": "06/30/2024",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11598374,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "While driving vehicle down residential street at approximately 15 mph, vehicle all of a sudden made a long noise and began to shake. Per repair facility, a bolt in the transmission housing was not installed at manufacturing plant.  The single bolt (should have been two bolts), sheared off, cause the drive shaft to drop into the catalytic converter.  If I had been traveling on the highway at high speed the drive shaft dropping to the highway surface could have caused catastrophic accident.  Peoria Nissan has component that failed Drive shaft dropping out of drive train could have cause and accident with my vehicle and others Manufacturer has been notified, they have inspected No warnings or symptoms prior to failure",
+        "vin": "1N4BL4EW1RN"
+      },
+      {
+        "components": "AIR BAGS",
+        "crash": true,
+        "dateComplaintFiled": "06/27/2024",
+        "dateOfIncident": "06/22/2024",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 2,
+        "odiNumber": 11597191,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The contact owned a 2024 Nissan Altima. The contact stated that while driving approximately 20 MPH a second vehicle traveling at speeds above 80 MPH crashed into the rear end of the vehicle. During the crash no air bags inside the vehicle deployed. The front driver sustained injuries to the back, neck, and right wrist and the front passenger sustained injuries to the back, neck, and left wrist. Both required medical treatment. During the crash, the vehicle was destroyed and later towed away. A police report was taken at the scene. The cause of the failure was not determined. The manufacturer and local dealer were notified of the failure. The failure mileage was 3,200.",
+        "vin": "1N4BL4CV5RN"
+      },
+      {
+        "components": "FORWARD COLLISION AVOIDANCE",
+        "crash": false,
+        "dateComplaintFiled": "05/31/2024",
+        "dateOfIncident": "05/17/2024",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11591768,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "The contact owns a 2024 Nissan Altima. The contact stated that while his son was driving 35 MPH, the vehicle experienced Phantom braking. The contact stated that his son depressed the accelerator pedal and the vehicle continued to drive with no additional failure. The vehicle was taken to the dealer where the failure was diagnosed as a sensor with the Automatic Emergency Braking (AEB) system and a fractured bracket. The AEB sensor was replaced; however, the contact was waiting for the bracket to be replaced because the bracket was on backorder. The contact stated that the AEB system was deactivated as per the Service Manager's advice since the dealer was waiting for the bracket to be received. The contact provided part number: 28438-5FA6A (Sensory Assemble DIST) and part number: 62310-9HF8E (Grille Radiator). The manufacturer was not notified of the failure. The approximate failure mileage was 21,000.",
+        "vin": "1N4BL4CV5RN"
+      },
+      {
+        "components": "UNKNOWN OR OTHER",
+        "crash": false,
+        "dateComplaintFiled": "05/13/2024",
+        "dateOfIncident": "01/11/2024",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11588531,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "Recently purchased a new 2024 Nissan Altima SL in December 2023. Found the backup camera safety component display to have a poor-quality, low resolution, distorted image. Guidelines are not sharp and objects in the backup path are obscured and practically invisible.  In the evening the view is so bad the camera is practically useless...even without bad weather.  Especially at night, this can be a hinderance rather than an aid to safety. I took the vehicle in for service at the dealer in January and again in May. I was told there was no fault with the camera or display. Another same model vehicle was shown to me, but it was in the daytime and although the image was also of poor quality, they said this was normal. I was also shown a Rogue and there was an absolutely perfect image. They admitted something was different but still said the image on my car had NO FAULT. They could not do anything not even trying another camera. They said I needed to contact NISSAN. This poor-quality image was also present on the front and side cameras. My previous car was a 2019 Altima Platinum which had great camera clarity as it should be. I am beginning to believe the manufacturer received defective cameras or chose to use a lower cost camera in their vehicles. I paid a premium price for a high-tech vehicle with many safety features but received a poor-quality unsafe feature that should not be ignored.",
+        "vin": "1N4BL4EW8RN"
+      },
+      {
+        "components": "ELECTRICAL SYSTEM,SERVICE BRAKES,FORWARD COLLISION AVOIDANCE",
+        "crash": false,
+        "dateComplaintFiled": "03/09/2024",
+        "dateOfIncident": "12/19/2023",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11576378,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "While driving, the auto spontaneously without warning has a near catastrophic failure of all systems (e.g. anti-lock brakes, emissions, control, automatic windows etc.) All warning icon lights are on the driver\u2019s front video are displayed while a central scrolling message reports all the major systems malfunctioning (as mentioned above). The auto immediately decelerates and now can no longer go faster than 20 mph. This has twice caused the car behind me to nearly read end me. When pressing on the gas pedal (which feels like pushing down on mashed potatoes) you can not affect acceleration. At any pressure the car accelerates on its own very slowly until it reaches maximum speed. It takes about 30 \u2013 45 seconds to go from 0-20 mph.  According to invoice of the repairs  the \u201cChannel Can Gateway Internal\u201d is faulty. Yet they have failed three times to fix it. This car has been out of service up to this date 57 days and is once again back at the service department. The auto has malfunctioned identically on Dec. 19. 2023, Dec. 27, 2023, Feb. 2, 2024 and March 8, 2024",
+        "vin": "1N4AL4CV3RN"
+      },
+      {
+        "components": "UNKNOWN OR OTHER",
+        "crash": false,
+        "dateComplaintFiled": "02/27/2024",
+        "dateOfIncident": "01/15/2024",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11574216,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "Recently purchased a NISSAN Altima 2024. Found the backup/camera safety component as well as front and side cameras extremely cloudy whether its in the day or night. Not to mention during inclement weather it gets worse. It is to the point I cannot see clearly behind or my surroundings with these cameras. Sun reflection blinds every thing making it impossible to see. Brought it up to the sales person the same day I purchased it. He mentioned it was only the protection film on the dash screen. Once removed the images would be clear. Which was not the case. Now comparing to a Sentra 2021, I previously had. The images were so much clearer. Upon taking it in to the dealership after my 1st month of purchase; the advisor straight up told me they would be unable to do anything regarding this matter. As it was due to a new manufacturer nissan was working with and not the same as before. He also mentioned i was not the only one to show the same concern. He explained whether they changed the cameras, it wouldn't make a difference at all. I would still be dissatisfied. To be quiet honest, I wonder whether these cameras even meet the Proper Safety Standards. Where I live, I depend on the cameras on a daily basis due to tight squeeze areas. Unfortunately at this time, I'm now considering buying extra cameras to help the situation I'm in. As I am now concerned that it may pose a safety. This should not be the case.",
+        "vin": "1N4BL4EW7RN"
+      },
+      {
+        "components": "UNKNOWN OR OTHER",
+        "crash": false,
+        "dateComplaintFiled": "01/26/2024",
+        "dateOfIncident": "12/30/2023",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11568012,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "Backup camera is subpar.  Had 2022 Nissan Pathfinder and that camera was great.  My nieces 2021 Nissan Versa back up camera is better quality than mine.",
+        "vin": "1N4BL4EW2RN"
+      },
+      {
+        "components": "SERVICE BRAKES,LANE DEPARTURE,FORWARD COLLISION AVOIDANCE",
+        "crash": true,
+        "dateComplaintFiled": "12/08/2023",
+        "dateOfIncident": "12/08/2023",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 1,
+        "odiNumber": 11559220,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "I went to stop at a stop sign and the breaks didn\u2019t not work causing a collision, prior to I heard a loud clinking noise and my car smelled like burning rubber. Blind spot didn\u2019t not light up accurately or notify me correctly.",
+        "vin": "1N4BL4DV4RN"
+      },
+      {
+        "components": "UNKNOWN OR OTHER",
+        "crash": false,
+        "dateComplaintFiled": "10/16/2023",
+        "dateOfIncident": "10/15/2023",
+        "fire": false,
+        "manufacturer": "Nissan North America, Inc.",
+        "numberOfDeaths": 0,
+        "numberOfInjuries": 0,
+        "odiNumber": 11550305,
+        "products": [
+          {
+            "manufacturer": "Nissan North America, Inc.",
+            "productMake": "NISSAN",
+            "productModel": "ALTIMA",
+            "productYear": "2024",
+            "type": "Vehicle"
+          }
+        ],
+        "summary": "Recently purchased said vehicle.  Found the back up/camera/safety component substandard, especially when compared to other makes/models including their own Sentry.  The resolution is so low that images are hard to discern; are mottled gray like a 1950 black and white movie.  When backing up in low light (i.e. garage, overcast, rainy), it is nearly impossible to discern objects.    I actually took vehicle in and asked them to check the camera as I thought there was something wrong with it.  On line reviews of this make/model confirm the poor camera quality.   This leads to the question \"Does this back up camera/images even meet required safety standards?\"  Since the vehicle is so new, there may not be many, if any, complaints, yet.   Other Nissan models (i.e. Sentry) have the expected quality camera image (i.e. discern objects and color clarity).  What went amiss here and why was this important feature quality omitted from the Altima?  I rely heavily on the image, especially in parking lots and where there is heavy pedestrian traffic as many other people probably do.",
+        "vin": "1N4BL4EV1RN"
+      }
+    ]
+  },
+  "seed_vehicle": {
+    "make": "Nissan",
+    "model": "Altima",
+    "year": 2024
+  },
+  "source": {
+    "content_type": "application/json;charset=UTF-8",
+    "fetched_at": "2026-07-04T05:57:56+00:00",
+    "sha256": "88302997e0076206f3bbf32388357e33aa5c1d7e80899c138b02da0fa6ac5b17",
+    "status": 200,
+    "url": "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=Nissan&model=Altima&modelYear=2024"
+  }
+}

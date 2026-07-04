@@ -1,0 +1,68 @@
+{
+  "payload": {
+    "Count": 3,
+    "Message": "Results returned successfully",
+    "results": [
+      {
+        "Component": "SEAT BELTS:FRONT",
+        "Consequence": "A seat belt pretensioner missing a rivet will not properly restrain the occupant, increasing the risk of injury during a crash.",
+        "Make": "HONDA",
+        "Manufacturer": "Honda (American Honda Motor Co.)",
+        "Model": "ACCORD",
+        "ModelYear": "2024",
+        "NHTSACampaignNumber": "23V782000",
+        "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153), or go to www.nhtsa.gov.",
+        "Remedy": "Dealers will inspect and replace the seat belt pretensioner assemblies as necessary, free of charge.  Owner notification letters were mailed January 8, 2024.  Owners may contact Honda customer service at 1-888-234-2138.  Honda's numbers for this recall are MG7 and NG5.",
+        "ReportReceivedDate": "21/11/2023",
+        "Summary": "Honda (American Honda Motor Co.) is recalling certain 2023-2024 Accord and HR-V vehicles.  The front seat belt pretensioners may be missing the rivet that secures the quick connector and wire plate.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard numbers 208, \"Occupant Crash Protection,\" 209, \"Seat Belt Assembles,\" and 210, \"Seat Belt Assembly Anchorages.\"",
+        "overTheAirUpdate": false,
+        "parkIt": false,
+        "parkOutSide": false
+      },
+      {
+        "Component": "FUEL SYSTEM, GASOLINE:DELIVERY:FUEL PUMP",
+        "Consequence": "A fuel leak in the presence of an ignition source can increase the risk of a fire.",
+        "Make": "HONDA",
+        "Manufacturer": "Honda (American Honda Motor Co.)",
+        "Model": "ACCORD",
+        "ModelYear": "2024",
+        "NHTSACampaignNumber": "24V763000",
+        "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153) or go to nhtsa.gov.",
+        "Remedy": "Dealers will inspect and replace the high-pressure fuel pump as necessary, free of charge.  Owner letters were mailed February 20, 2025.  Owners may contact Honda customer service at 1-888-234-2138.  Honda's number for this recall is PJW.",
+        "ReportReceivedDate": "14/10/2024",
+        "Summary": "Honda (American Honda Motor Co.) is recalling certain 2023-2024 Honda Accord, Accord Hybrid, 2023-2025 Honda CR-V Hybrid, and 2025 Honda Civic and Civic Hybrid vehicles.  The high-pressure fuel pump may crack and leak fuel.",
+        "overTheAirUpdate": false,
+        "parkIt": false,
+        "parkOutSide": false
+      },
+      {
+        "Component": "SEATS:CRITICAL FASTENERS",
+        "Consequence": "An unsecured driver's seat may not adequately restrain the driver during a crash, increasing the risk of injury.",
+        "Make": "HONDA",
+        "Manufacturer": "Honda (American Honda Motor Co.)",
+        "Model": "ACCORD",
+        "ModelYear": "2024",
+        "NHTSACampaignNumber": "24V859000",
+        "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153) or go to nhtsa.gov.",
+        "Remedy": "Dealers will replace the driver's seat cushion frame, free of charge.  Owner notification letters were mailed January 6, 2025.  Owners may contact Honda customer service at 1-888-234-2138.",
+        "ReportReceivedDate": "14/11/2024",
+        "Summary": "Honda (American Honda Motor Co.) is recalling certain 2023-2024 Honda Accord, Accord Hybrid, Civic Sedan, Civic Hatchback, Pilot, and 2024 HR-V, Acura Integra and Acura Integra Type S vehicles.  The driver's seat cushion frame may not have been tightened properly, which can result in an unsecured seat.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 207, \"Seating Systems.\"",
+        "overTheAirUpdate": false,
+        "parkIt": false,
+        "parkOutSide": false
+      }
+    ]
+  },
+  "seed_vehicle": {
+    "make": "Honda",
+    "model": "Accord",
+    "year": 2024
+  },
+  "source": {
+    "content_type": "application/json;charset=UTF-8",
+    "fetched_at": "2026-07-04T05:57:53+00:00",
+    "sha256": "bc62325b09aebb37a19fb25c15f07888296797970aadce34c8d2f987939757e5",
+    "status": 200,
+    "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=Honda&model=Accord&modelYear=2024"
+  }
+}

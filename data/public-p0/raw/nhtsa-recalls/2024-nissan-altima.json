@@ -1,0 +1,36 @@
+{
+  "payload": {
+    "Count": 1,
+    "Message": "Results returned successfully",
+    "results": [
+      {
+        "Component": "STEERING:RACK AND PINION",
+        "Consequence": "A loss of steering control or steering lock-up can increase the risk of a crash.",
+        "Make": "NISSAN",
+        "Manufacturer": "Nissan North America, Inc.",
+        "Model": "ALTIMA",
+        "ModelYear": "2024",
+        "NHTSACampaignNumber": "23V882000",
+        "Notes": "Owners may also contact the National Highway Traffic Safety Administration Vehicle Safety Hotline at 1-888-327-4236 (TTY 1-800-424-9153), or go to www.nhtsa.gov.",
+        "Remedy": "Dealers will replace the steering gear assembly, free of charge.  Owner notification letters were mailed February 9, 2024.  Owners may contact Nissan customer service at 1-800-867-7669.  Nissan's number for this recall is PC997.",
+        "ReportReceivedDate": "21/12/2023",
+        "Summary": "Nissan North America, Inc. (Nissan) is recalling certain 2024 Altima vehicles.  The bolts connecting the electronic power steering unit to the steering rack may loosen, resulting in a loss of steering control or steering lock-up.",
+        "overTheAirUpdate": false,
+        "parkIt": false,
+        "parkOutSide": false
+      }
+    ]
+  },
+  "seed_vehicle": {
+    "make": "Nissan",
+    "model": "Altima",
+    "year": 2024
+  },
+  "source": {
+    "content_type": "application/json;charset=UTF-8",
+    "fetched_at": "2026-07-04T05:57:55+00:00",
+    "sha256": "1b78260fb49ee5bcb5efb93aedaacea47b56d7b43fa45d1a2bdfc90d034667a2",
+    "status": 200,
+    "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=Nissan&model=Altima&modelYear=2024"
+  }
+}

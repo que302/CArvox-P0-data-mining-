@@ -1,0 +1,129 @@
+{
+  "payload": {
+    "Count": 18,
+    "Message": "Results returned successfully",
+    "Results": [
+      {
+        "Make_ID": 478,
+        "Make_Name": "NISSAN",
+        "Model_ID": 1890,
+        "Model_Name": "GT-R"
+      },
+      {
+        "Make_ID": 478,
+        "Make_Name": "NISSAN",
+        "Model_ID": 1894,
+        "Model_Name": "Versa"
+      },
+      {
+        "Make_ID": 478,
+        "Make_Name": "NISSAN",
+        "Model_ID": 1904,
+        "Model_Name": "Altima"
+      },
+      {
+        "Make_ID": 478,
+        "Make_Name": "NISSAN",
+        "Model_ID": 1905,
+        "Model_Name": "Leaf"
+      },
+      {
+        "Make_ID": 478,
+        "Make_Name": "NISSAN",
+        "Model_ID": 1907,
+        "Model_Name": "Sentra"
+      },
+      {
+        "Make_ID": 478,
+        "Make_Name": "NISSAN",
+        "Model_ID": 1911,
+        "Model_Name": "Pathfinder"
+      },
+      {
+        "Make_ID": 478,
+        "Make_Name": "NISSAN",
+        "Model_ID": 1913,
+        "Model_Name": "Rogue"
+      },
+      {
+        "Make_ID": 478,
+        "Make_Name": "NISSAN",
+        "Model_ID": 1914,
+        "Model_Name": "Murano"
+      },
+      {
+        "Make_ID": 478,
+        "Make_Name": "NISSAN",
+        "Model_ID": 1915,
+        "Model_Name": "Armada"
+      },
+      {
+        "Make_ID": 478,
+        "Make_Name": "NISSAN",
+        "Model_ID": 1918,
+        "Model_Name": "NV200"
+      },
+      {
+        "Make_ID": 478,
+        "Make_Name": "NISSAN",
+        "Model_ID": 1918,
+        "Model_Name": "NV200"
+      },
+      {
+        "Make_ID": 478,
+        "Make_Name": "NISSAN",
+        "Model_ID": 1919,
+        "Model_Name": "Frontier"
+      },
+      {
+        "Make_ID": 478,
+        "Make_Name": "NISSAN",
+        "Model_ID": 1920,
+        "Model_Name": "Titan"
+      },
+      {
+        "Make_ID": 478,
+        "Make_Name": "NISSAN",
+        "Model_ID": 1922,
+        "Model_Name": "NV"
+      },
+      {
+        "Make_ID": 478,
+        "Make_Name": "NISSAN",
+        "Model_ID": 1922,
+        "Model_Name": "NV"
+      },
+      {
+        "Make_ID": 478,
+        "Make_Name": "NISSAN",
+        "Model_ID": 22791,
+        "Model_Name": "Kicks"
+      },
+      {
+        "Make_ID": 478,
+        "Make_Name": "NISSAN",
+        "Model_ID": 30039,
+        "Model_Name": "Nissan Z"
+      },
+      {
+        "Make_ID": 478,
+        "Make_Name": "NISSAN",
+        "Model_ID": 30884,
+        "Model_Name": "Ariya Hatchback"
+      }
+    ],
+    "SearchCriteria": "Make:Nissan | ModelYear:2024"
+  },
+  "seed_vehicle": {
+    "make": "Nissan",
+    "model": "Altima",
+    "year": 2024
+  },
+  "source": {
+    "content_type": "application/json",
+    "fetched_at": "2026-07-04T05:57:55+00:00",
+    "sha256": "530973ac04059fe633ce598b91e208ca3fc5948fa33e89249bd3589fde621c92",
+    "status": 200,
+    "url": "https://vpic.nhtsa.dot.gov/api/vehicles/GetModelsForMakeYear/make/Nissan/modelyear/2024?format=json"
+  }
+}

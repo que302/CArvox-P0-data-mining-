@@ -1,0 +1,20 @@
+{
+  "payload": {
+    "menuItem": {
+      "text": "Auto (S8), 6 cyl, 3.5 L",
+      "value": "47085"
+    }
+  },
+  "seed_vehicle": {
+    "make": "Toyota",
+    "model": "Camry",
+    "year": 2024
+  },
+  "source": {
+    "content_type": "application/json",
+    "fetched_at": "2026-07-04T05:57:51+00:00",
+    "sha256": "ddc5e32149931de9851e8c237e9ee98076f69df5a2707851add5078f6cebea41",
+    "status": 200,
+    "url": "https://www.fueleconomy.gov/ws/rest/vehicle/menu/options?year=2024&make=Toyota&model=Camry"
+  }
+}

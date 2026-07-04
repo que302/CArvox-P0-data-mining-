@@ -1,0 +1,146 @@
+[
+  {
+    "fuel_economy_detail_count": 1,
+    "fuel_economy_option_count": 1,
+    "fuel_economy_options": [
+      {
+        "text": "Auto (S8), 6 cyl, 3.5 L",
+        "value": "47085"
+      }
+    ],
+    "make": "Toyota",
+    "model": "Camry",
+    "source_lineage": [
+      "NHTSA vPIC",
+      "FuelEconomy.gov"
+    ],
+    "vehicle_key": "2024-toyota-camry",
+    "vpic_matching_models": [
+      {
+        "Make_ID": 448,
+        "Make_Name": "TOYOTA",
+        "Model_ID": 2469,
+        "Model_Name": "Camry"
+      }
+    ],
+    "vpic_model_count_for_make_year": 27,
+    "year": 2024
+  },
+  {
+    "fuel_economy_detail_count": 1,
+    "fuel_economy_option_count": 1,
+    "fuel_economy_options": [
+      {
+        "text": "Auto (variable gear ratios), 4 cyl, 1.5 L, Turbo",
+        "value": "47103"
+      }
+    ],
+    "make": "Honda",
+    "model": "Accord",
+    "source_lineage": [
+      "NHTSA vPIC",
+      "FuelEconomy.gov"
+    ],
+    "vehicle_key": "2024-honda-accord",
+    "vpic_matching_models": [
+      {
+        "Make_ID": 474,
+        "Make_Name": "HONDA",
+        "Model_ID": 1861,
+        "Model_Name": "Accord"
+      }
+    ],
+    "vpic_model_count_for_make_year": 104,
+    "year": 2024
+  },
+  {
+    "fuel_economy_detail_count": 1,
+    "fuel_economy_option_count": 1,
+    "fuel_economy_options": [
+      {
+        "text": "Auto (variable gear ratios), 4 cyl, 2.5 L",
+        "value": "47081"
+      }
+    ],
+    "make": "Nissan",
+    "model": "Altima",
+    "source_lineage": [
+      "NHTSA vPIC",
+      "FuelEconomy.gov"
+    ],
+    "vehicle_key": "2024-nissan-altima",
+    "vpic_matching_models": [
+      {
+        "Make_ID": 478,
+        "Make_Name": "NISSAN",
+        "Model_ID": 1904,
+        "Model_Name": "Altima"
+      }
+    ],
+    "vpic_model_count_for_make_year": 18,
+    "year": 2024
+  },
+  {
+    "fuel_economy_detail_count": 0,
+    "fuel_economy_option_count": 0,
+    "fuel_economy_options": [],
+    "make": "Subaru",
+    "model": "Outback",
+    "source_lineage": [
+      "NHTSA vPIC",
+      "FuelEconomy.gov"
+    ],
+    "vehicle_key": "2024-subaru-outback",
+    "vpic_matching_models": [
+      {
+        "Make_ID": 523,
+        "Make_Name": "SUBARU",
+        "Model_ID": 2233,
+        "Model_Name": "Outback"
+      }
+    ],
+    "vpic_model_count_for_make_year": 9,
+    "year": 2024
+  },
+  {
+    "fuel_economy_detail_count": 3,
+    "fuel_economy_option_count": 3,
+    "fuel_economy_options": [
+      {
+        "text": "Auto (AM-S7), 4 cyl, 1.6 L, Turbo, SIDI",
+        "value": "47570"
+      },
+      {
+        "text": "Auto (AV-S1), 4 cyl, 2.0 L",
+        "value": "47074"
+      },
+      {
+        "text": "Auto (AV-S1), 4 cyl, 2.0 L",
+        "value": "47075"
+      }
+    ],
+    "make": "Hyundai",
+    "model": "Elantra",
+    "source_lineage": [
+      "NHTSA vPIC",
+      "FuelEconomy.gov"
+    ],
+    "vehicle_key": "2024-hyundai-elantra",
+    "vpic_matching_models": [
+      {
+        "Make_ID": 498,
+        "Make_Name": "HYUNDAI",
+        "Model_ID": 2735,
+        "Model_Name": "Elantra"
+      },
+      {
+        "Make_ID": 498,
+        "Make_Name": "HYUNDAI",
+        "Model_ID": 29258,
+        "Model_Name": "Elantra N"
+      }
+    ],
+    "vpic_model_count_for_make_year": 18,
+    "year": 2024
+  }
+]

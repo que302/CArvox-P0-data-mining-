@@ -1,0 +1,33 @@
+{
+  "approval": "Data collection operating model approved by user request; public P0 ingestion started.",
+  "counts": {
+    "epa_filtered_rows": 26,
+    "safety_signal_records": 5,
+    "seed_vehicle_count": 5,
+    "source_errors": 2,
+    "source_fetches": 27,
+    "vehicle_identity_records": 5
+  },
+  "gate_status": {
+    "G0_authority": "PASS",
+    "G1_license_consent": "PASS",
+    "G2_schema": "PASS-LIMITED",
+    "G3_normalization": "PASS-LIMITED",
+    "G4_accuracy": "PENDING",
+    "G5_freshness": "PASS-LIMITED",
+    "G6_product_readiness": "PASS-LIMITED"
+  },
+  "generated_at": "2026-07-04T05:57:50+00:00",
+  "limits": [
+    "This is a launch seed, not a complete vehicle identity master.",
+    "The output may be used for internal/admin validation and source-backed demos.",
+    "Customer-facing claims still require normalization samples, accuracy checks, freshness automation, and release signoff."
+  ],
+  "required_next_checks": [
+    "Review model-name normalization mismatches between vPIC, NHTSA safety endpoints, and FuelEconomy/EPA labels.",
+    "Sample raw records against source pages or API responses before customer-facing use.",
+    "Schedule refresh cadence and stale-data suppression for G5.",
+    "Promote a larger make/model/year coverage set after seed validation passes."
+  ],
+  "scope": "Launch seed ingestion for NHTSA vPIC, NHTSA recalls/complaints, FuelEconomy.gov, and EPA vehicle test data."
+}

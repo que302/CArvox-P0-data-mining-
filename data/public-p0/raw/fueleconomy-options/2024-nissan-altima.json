@@ -1,0 +1,20 @@
+{
+  "payload": {
+    "menuItem": {
+      "text": "Auto (variable gear ratios), 4 cyl, 2.5 L",
+      "value": "47081"
+    }
+  },
+  "seed_vehicle": {
+    "make": "Nissan",
+    "model": "Altima",
+    "year": 2024
+  },
+  "source": {
+    "content_type": "application/json",
+    "fetched_at": "2026-07-04T05:57:56+00:00",
+    "sha256": "13a553e40ef4c99e2335dacd4e8ab29950cd23019417dfe9b5332fca130d4d8d",
+    "status": 200,
+    "url": "https://www.fueleconomy.gov/ws/rest/vehicle/menu/options?year=2024&make=Nissan&model=Altima"
+  }
+}

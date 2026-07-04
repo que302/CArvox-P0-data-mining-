@@ -1,0 +1,17 @@
+{
+  "payload": {},
+  "seed_vehicle": {
+    "make": "Subaru",
+    "model": "Outback",
+    "year": 2024
+  },
+  "source": {
+    "body_excerpt": "{\"Count\":0,\"Message\":\"Results returned successfully\",\"results\":[]}",
+    "content_type": "application/json;charset=UTF-8",
+    "error": "HTTP 400: Bad Request",
+    "fetched_at": "2026-07-04T05:57:58+00:00",
+    "sha256": "74147c27e8c00a68fa4708025f0aa95a3dbb3bea68b4d5417efb2bef19d1e786",
+    "status": 400,
+    "url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=Subaru&model=Outback&modelYear=2024"
+  }
+}
